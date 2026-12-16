@@ -1,0 +1,294 @@
+# Медюкейшн (Meducation) · Открытая библиотека для врачей
+
+> Бесплатные клинические ответы, практические памятки и лекции для врачей. Открытая библиотека Медюкейшн, образовательной платформы Клиники Фомина.
+
+## Разделы
+
+- [Короткие ответы](https://meducation-ru.github.io/open-library/answers/)
+- [Памятки](https://meducation-ru.github.io/open-library/guides/)
+- [Специальности](https://meducation-ru.github.io/open-library/directions/)
+- [Лекции](https://meducation-ru.github.io/open-library/lectures/)
+- [Инструменты](https://meducation-ru.github.io/open-library/tools/)
+- [О библиотеке](https://meducation-ru.github.io/open-library/editorial/)
+
+## Акушерство и гинекология
+
+- [Обильные менструации. Как описать влияние кровотечения на повседневную жизнь](https://meducation-ru.github.io/open-library/guides/obgyn/menstrual-impact/)
+- [Как разобрать дневник тазовой боли при подозрении на эндометриоз](https://meducation-ru.github.io/open-library/guides/obgyn/pelvic-pain-diary/)
+- [Нужно ли лечить Candida в посеве из влагалища, если нет жалоб?](https://meducation-ru.github.io/open-library/answers/obgyn/candida-without-symptoms/)
+- [Сколько фолиевой кислоты принимать при планировании беременности?](https://meducation-ru.github.io/open-library/answers/obgyn/folic-acid/)
+- [Можно ли поставить диагноз бактериального вагиноза по результату ПАП-теста?](https://meducation-ru.github.io/open-library/answers/obgyn/pap-test-vaginosis/)
+- [Исключает ли отрицательная микроскопия мазка вульвовагинальный кандидоз?](https://meducation-ru.github.io/open-library/answers/obgyn/candida-negative-microscopy/)
+
+## Аллергология и иммунология
+
+- [Как записать подозрение на лекарственную аллергию в анамнезе](https://meducation-ru.github.io/open-library/guides/allergy/drug-reaction-history/)
+- [Реакция на еду у ребёнка. Как восстановить состав блюда и ход событий](https://meducation-ru.github.io/open-library/guides/allergy/food-reaction-child/)
+- [Нужны ли панели IgG к продуктам для диагностики пищевой аллергии или непереносимости?](https://meducation-ru.github.io/open-library/answers/allergy/food-igg/)
+- [Означает ли аллергия на креветки «аллергию на йод» и противопоказание к КТ с контрастом?](https://meducation-ru.github.io/open-library/answers/allergy/seafood-contrast/)
+- [Означает ли положительный анализ на специфический IgE к продукту пищевую аллергию?](https://meducation-ru.github.io/open-library/answers/allergy/specific-ige-food/)
+- [Могут ли антигистаминные препараты повлиять на результат кожных прик-тестов?](https://meducation-ru.github.io/open-library/answers/allergy/antihistamines-prick-tests/)
+
+## Гастроэнтерология
+
+- [Как разобрать дневник стула при жалобе на запор](https://meducation-ru.github.io/open-library/guides/gastroenterology/bowel-diary/)
+- [Что уточнить о питании перед разбором обследования на целиакию](https://meducation-ru.github.io/open-library/guides/gastroenterology/celiac-test-context/)
+- [Можно ли начинать безглютеновую диету до обследования на целиакию?](https://meducation-ru.github.io/open-library/answers/gastroenterology/gluten-before-testing/)
+- [Нужно ли исключать все молочные продукты при непереносимости лактозы?](https://meducation-ru.github.io/open-library/answers/gastroenterology/lactose-dairy/)
+- [Обязательна ли колоноскопия для подтверждения синдрома раздражённого кишечника?](https://meducation-ru.github.io/open-library/answers/gastroenterology/ibs-colonoscopy/)
+- [Нужно ли проверять эрадикацию Helicobacter pylori, если жалобы прошли?](https://meducation-ru.github.io/open-library/answers/gastroenterology/helicobacter-eradication-check/)
+
+## Гематология
+
+- [Как собрать анамнез кровоточивости перед консультацией гематолога](https://meducation-ru.github.io/open-library/guides/hematology/bleeding-history/)
+- [Как сопоставить результаты ферритина из разных выписок](https://meducation-ru.github.io/open-library/guides/hematology/ferritin-context/)
+- [Всегда ли повышенный ферритин означает перегрузку железом?](https://meducation-ru.github.io/open-library/answers/hematology/ferritin-iron-overload/)
+- [Бывает ли наследственная гемофилия у женщин?](https://meducation-ru.github.io/open-library/answers/hematology/hemophilia-women/)
+- [Может ли быть дефицит железа при нормальном гемоглобине?](https://meducation-ru.github.io/open-library/answers/hematology/iron-normal-haemoglobin/)
+- [Исключает ли нормальный ферритин дефицит железа при хроническом воспалении?](https://meducation-ru.github.io/open-library/answers/hematology/ferritin-inflammation/)
+
+## Генетика
+
+- [Как записать семейный анамнез перед консультацией генетика](https://meducation-ru.github.io/open-library/guides/genetics/family-pedigree/)
+- [Как объяснить пациенту вариант неопределённого значения в генетическом заключении](https://meducation-ru.github.io/open-library/guides/genetics/uncertain-variant/)
+- [Можно ли унаследовать патогенный вариант BRCA1 или BRCA2 от отца?](https://meducation-ru.github.io/open-library/answers/genetics/brca-paternal/)
+- [Исключает ли отрицательный генетический тест наследственную предрасположенность к раку?](https://meducation-ru.github.io/open-library/answers/genetics/hereditary-cancer-negative/)
+- [Что означает вариант неопределённой значимости (VUS) в анализе на наследственный рак?](https://meducation-ru.github.io/open-library/answers/genetics/cancer-variant-uncertain/)
+- [Кого в семье обследовать первым при подозрении на наследственный рак?](https://meducation-ru.github.io/open-library/answers/genetics/cancer-family-first/)
+
+## Дерматология
+
+- [Как описать кожные высыпания для консультации дерматолога](https://meducation-ru.github.io/open-library/guides/dermatology/lesion-description/)
+- [Какие фотографии кожи попросить для дистанционной консультации](https://meducation-ru.github.io/open-library/guides/dermatology/skin-photography/)
+- [Помогают ли скрабы и интенсивное очищение кожи при акне?](https://meducation-ru.github.io/open-library/answers/dermatology/acne-scrubbing/)
+- [Бывает ли псориаз в кожных складках без выраженного шелушения?](https://meducation-ru.github.io/open-library/answers/dermatology/flexural-psoriasis/)
+- [Можно ли назначить противогрибковые таблетки только по внешнему виду ногтя?](https://meducation-ru.github.io/open-library/answers/dermatology/onychomycosis-confirmation/)
+- [Нужен ли антибиотик при мокнутии и корках на фоне экземы?](https://meducation-ru.github.io/open-library/answers/dermatology/eczema-crusting-antibiotics/)
+
+## Диетология
+
+- [Как восстановить рацион за прошедший день на консультации диетолога](https://meducation-ru.github.io/open-library/guides/nutrition/diet-recall/)
+- [Как сверить порцию на этикетке с записью в пищевом дневнике](https://meducation-ru.github.io/open-library/guides/nutrition/label-serving/)
+- [Учитывать ли фруктовый сок без добавленного сахара как источник свободных сахаров?](https://meducation-ru.github.io/open-library/answers/nutrition/free-sugars-juice/)
+- [Стоит ли рекомендовать некалорийные подсластители для долгосрочного контроля веса?](https://meducation-ru.github.io/open-library/answers/nutrition/sweeteners-weight/)
+- [Можно ли учитывать замороженные и консервированные овощи в ежедневном рационе?](https://meducation-ru.github.io/open-library/answers/nutrition/frozen-vegetables/)
+- [Стоит ли заменять сливочное масло кокосовым, чтобы уменьшить долю насыщенных жиров?](https://meducation-ru.github.io/open-library/answers/nutrition/coconut-oil/)
+
+## Кардиология
+
+- [Как сопоставить дневник сердцебиений с холтеровским мониторированием ЭКГ](https://meducation-ru.github.io/open-library/guides/cardiology/holter-symptom-log/)
+- [Как проверить дневник давления и технику измерения плечевым тонометром](https://meducation-ru.github.io/open-library/guides/cardiology/home-pressure-log/)
+- [Можно ли исключить артериальную гипертензию, если голова не болит и самочувствие хорошее?](https://meducation-ru.github.io/open-library/answers/cardiology/hypertension-symptoms/)
+- [Исключает ли нормальная ЭКГ пароксизмальную фибрилляцию предсердий?](https://meducation-ru.github.io/open-library/answers/cardiology/normal-ecg-af/)
+- [На какой руке измерять давление при первом обследовании по поводу гипертензии?](https://meducation-ru.github.io/open-library/answers/cardiology/pressure-both-arms/)
+- [Что делать, если при вставании кружится голова, но измерения сидя и стоя не выявили падения давления?](https://meducation-ru.github.io/open-library/answers/cardiology/dizziness-on-standing/)
+
+## Медицинская коммуникация
+
+- [Как объяснить пациенту разницу между относительным и абсолютным риском](https://meducation-ru.github.io/open-library/guides/communication/absolute-risk/)
+- [Как проверить, что пациент понял план после приёма](https://meducation-ru.github.io/open-library/guides/communication/teach-back/)
+- [Как обсудить с пациентом вариант пока ничего не менять в лечении?](https://meducation-ru.github.io/open-library/answers/communication/discuss-options/)
+- [Как объяснить пациенту, что побочный эффект бывает редко?](https://meducation-ru.github.io/open-library/answers/communication/rare-side-effect/)
+- [Как проверить, что пациент понял назначения врача?](https://meducation-ru.github.io/open-library/answers/communication/teach-back/)
+- [Как вовлечь близкого человека в обсуждение лечения на приёме?](https://meducation-ru.github.io/open-library/answers/communication/relative-visit/)
+
+## Междисциплинарное обучение
+
+- [Как проследить путь направления от консультации до ответа пациенту](https://meducation-ru.github.io/open-library/guides/interdisciplinary/referral-follow-up/)
+- [Как передать коллеге клинический вопрос по схеме SBAR](https://meducation-ru.github.io/open-library/guides/interdisciplinary/sbar/)
+- [Можно ли делать прививку ребёнку с лёгким насморком?](https://meducation-ru.github.io/open-library/answers/interdisciplinary/cold-vaccination/)
+- [Тошнота после антибиотика считается аллергией?](https://meducation-ru.github.io/open-library/answers/interdisciplinary/nausea-drug-allergy/)
+- [Нужно ли вносить безрецептурные препараты в список лекарств при госпитализации?](https://meducation-ru.github.io/open-library/answers/interdisciplinary/reconcile-medicines/)
+- [Что записать в карте при подозрении на лекарственную аллергию?](https://meducation-ru.github.io/open-library/answers/interdisciplinary/document-drug-allergy/)
+
+## Неврология
+
+- [Как разобрать дневник головной боли, если в нём записаны только таблетки](https://meducation-ru.github.io/open-library/guides/neurology/headache-diary/)
+- [Что уточнить при утомляемости у взрослого с рассеянным склерозом](https://meducation-ru.github.io/open-library/guides/neurology/ms-fatigue/)
+- [Нужна ли МРТ головного мозга при типичной мигрени у взрослого?](https://meducation-ru.github.io/open-library/answers/neurology/migraine-mri/)
+- [Исключает ли нормальная ЭЭГ эпилепсию?](https://meducation-ru.github.io/open-library/answers/neurology/normal-eeg/)
+- [Можно ли отменить вызов скорой помощи, если речь и сила в руке уже восстановились?](https://meducation-ru.github.io/open-library/answers/neurology/transient-stroke-symptoms/)
+- [Что делать, если внезапная головная боль почти сразу достигла максимума?](https://meducation-ru.github.io/open-library/answers/neurology/thunderclap-headache/)
+
+## Нефрология
+
+- [Как сравнить расчётную СКФ в бланках из разных лабораторий](https://meducation-ru.github.io/open-library/guides/nephrology/egfr-trend/)
+- [Как проверить результат анализа мочи на альбумин перед сравнением с предыдущим](https://meducation-ru.github.io/open-library/guides/nephrology/urine-albumin/)
+- [Всем ли пациентам с хронической болезнью почек нужно ограничивать калий в питании?](https://meducation-ru.github.io/open-library/answers/nephrology/potassium-restriction/)
+- [Достаточно ли однократного снижения расчётной СКФ для диагноза хронической болезни почек?](https://meducation-ru.github.io/open-library/answers/nephrology/single-egfr/)
+- [Обязательно ли собирать суточную мочу для оценки альбуминурии?](https://meducation-ru.github.io/open-library/answers/nephrology/albumin-spot-urine/)
+- [Может ли интенсивная тренировка повлиять на анализ мочи на альбумин?](https://meducation-ru.github.io/open-library/answers/nephrology/albumin-after-exercise/)
+
+## Онкология
+
+- [Как передать терапевту план наблюдения после противоопухолевого лечения](https://meducation-ru.github.io/open-library/guides/oncology/follow-up-summary/)
+- [Как сверить патолого-анатомическое заключение и дополнения к нему](https://meducation-ru.github.io/open-library/guides/oncology/pathology-report/)
+- [Зачем нужна биопсия, если опухоль уже видна на КТ?](https://meducation-ru.github.io/open-library/answers/oncology/biopsy-after-scan/)
+- [Означает ли повышенный онкомаркер в крови, что у человека рак?](https://meducation-ru.github.io/open-library/answers/oncology/tumor-marker/)
+- [Помогает ли отказ от сахара уменьшить злокачественную опухоль?](https://meducation-ru.github.io/open-library/answers/oncology/sugar-and-cancer/)
+- [Можно ли заразиться раком при бытовом контакте с пациентом?](https://meducation-ru.github.io/open-library/answers/oncology/cancer-contagious/)
+
+## Оториноларингология
+
+- [Что спросить у взрослого, который слышит речь, но плохо разбирает слова в шуме](https://meducation-ru.github.io/open-library/guides/ent/speech-in-noise/)
+- [Как оценить влияние шума в ушах на сон и повседневные дела](https://meducation-ru.github.io/open-library/guides/ent/tinnitus-impact/)
+- [Какой антибиотик назначают при остром среднем отите у ребёнка и когда нужна высокая доза?](https://meducation-ru.github.io/open-library/lor/ostryy-sredniy-otit/)
+- [Нужен ли антибиотик при экссудативном среднем отите у ребёнка?](https://meducation-ru.github.io/open-library/answers/ent/effusion-antibiotics/)
+- [Когда ребёнка с острым средним отитом можно наблюдать без антибиотика?](https://meducation-ru.github.io/open-library/answers/ent/otitis-observation/)
+- [Сколько дней длится курс антибиотика при остром среднем отите у ребёнка?](https://meducation-ru.github.io/open-library/answers/ent/otitis-antibiotic-duration/)
+- [Можно ли применять ушные капли с лидокаином и феназоном при выделениях из уха у ребёнка с отитом?](https://meducation-ru.github.io/open-library/answers/ent/otitis-analgesic-drops/)
+- [Помогают ли сосудосуживающие капли в нос при остром среднем отите у ребёнка?](https://meducation-ru.github.io/open-library/answers/ent/otitis-nasal-decongestants/)
+- [Когда после острого среднего отита у ребёнка нужно проверить, осталась ли жидкость за барабанной перепонкой?](https://meducation-ru.github.io/open-library/answers/ent/otitis-hearing-follow-up/)
+- [Когда у ребёнка с отитом нужно заподозрить мастоидит?](https://meducation-ru.github.io/open-library/answers/ent/otitis-mastoiditis-signs/)
+
+## Офтальмология
+
+- [Какие зрительные задачи обсудить с пациентом перед направлением на операцию по поводу катаракты](https://meducation-ru.github.io/open-library/guides/ophthalmology/cataract-goals/)
+- [Как сопоставить результаты периметрии при наблюдении за глаукомой](https://meducation-ru.github.io/open-library/guides/ophthalmology/visual-fields/)
+- [Нужна ли операция сразу после выявления возрастной катаракты?](https://meducation-ru.github.io/open-library/answers/ophthalmology/cataract-surgery/)
+- [Исключает ли нормальное внутриглазное давление глаукому?](https://meducation-ru.github.io/open-library/answers/ophthalmology/glaucoma-pressure/)
+- [Когда «мушки» перед глазами требуют срочного осмотра?](https://meducation-ru.github.io/open-library/answers/ophthalmology/new-floaters-flashes/)
+- [Что делать, если у пациента в контактных линзах покраснел и болит глаз?](https://meducation-ru.github.io/open-library/answers/ophthalmology/contact-lens-red-eye/)
+
+## Педиатрия
+
+- [Как расспросить ребёнка о дневных привычках при ночном недержании мочи](https://meducation-ru.github.io/open-library/guides/pediatrics/bedwetting-history/)
+- [Как уточнить характер стула у ребёнка, если родители говорят «ходит каждый день»](https://meducation-ru.github.io/open-library/guides/pediatrics/stool-history/)
+- [Нужны ли антибиотики при бронхиолите у детей?](https://meducation-ru.github.io/open-library/answers/pediatrics/bronchiolitis-antibiotics/)
+- [Нужно ли давать жаропонижающее ребёнку младше пяти лет только ради снижения температуры?](https://meducation-ru.github.io/open-library/answers/pediatrics/fever-discomfort/)
+- [Нужно ли делать рентген грудной клетки каждому ребёнку с бронхиолитом?](https://meducation-ru.github.io/open-library/answers/pediatrics/bronchiolitis-chest-xray/)
+- [Нужно ли прерывать грудное вскармливание на время отпаивания ребёнка при гастроэнтерите?](https://meducation-ru.github.io/open-library/answers/pediatrics/gastroenteritis-breastfeeding/)
+
+## Психиатрия
+
+- [Как собрать примеры невнимательности у взрослого при обсуждении СДВГ](https://meducation-ru.github.io/open-library/guides/psychiatry/attention-context/)
+- [Как обсудить социальную тревогу, если человек продолжает ходить на встречи](https://meducation-ru.github.io/open-library/guides/psychiatry/social-anxiety/)
+- [С какой психотерапии начать лечение социального тревожного расстройства у взрослого?](https://meducation-ru.github.io/open-library/answers/psychiatry/social-anxiety-cbt/)
+- [Можно ли резко отменить антидепрессант, если самочувствие улучшилось?](https://meducation-ru.github.io/open-library/answers/psychiatry/stopping-antidepressants/)
+- [Можно ли поставить диагноз СДВГ по результату опросника?](https://meducation-ru.github.io/open-library/answers/psychiatry/adhd-screening/)
+- [Зачем при жалобах на депрессию спрашивать о периодах подъёма настроения?](https://meducation-ru.github.io/open-library/answers/psychiatry/depression-elevated-mood/)
+
+## Пульмонология
+
+- [Как сравнить одышку при ходьбе на повторных визитах пациента с ХОБЛ](https://meducation-ru.github.io/open-library/guides/pulmonology/breathlessness-walk/)
+- [Как записать результат проверки техники ингаляции при астме](https://meducation-ru.github.io/open-library/guides/pulmonology/inhaler-review/)
+- [Нужен ли антибиотик при остром бронхите у взрослого?](https://meducation-ru.github.io/open-library/answers/pulmonology/bronchitis-antibiotic/)
+- [Можно ли поставить диагноз ХОБЛ по рентгенограмме грудной клетки?](https://meducation-ru.github.io/open-library/answers/pulmonology/copd-chest-xray/)
+- [Можно ли исключить бронхиальную астму, если на приёме у взрослого нет хрипов?](https://meducation-ru.github.io/open-library/answers/pulmonology/asthma-no-wheeze/)
+- [Что проверить перед усилением терапии, если астма плохо контролируется?](https://meducation-ru.github.io/open-library/answers/pulmonology/asthma-inhaler-check/)
+
+## Реабилитация
+
+- [Как поставить цель реабилитации после травмы вместе с пациентом](https://meducation-ru.github.io/open-library/guides/rehabilitation/home-goal/)
+- [Как обсудить возвращение к работе после травмы](https://meducation-ru.github.io/open-library/guides/rehabilitation/return-to-work/)
+- [Нужен ли поясничный корсет при неспецифической боли в пояснице?](https://meducation-ru.github.io/open-library/answers/rehabilitation/back-pain-corset/)
+- [Полезна ли лёгочная реабилитация при стабильном течении ХОБЛ?](https://meducation-ru.github.io/open-library/answers/rehabilitation/pulmonary-rehab/)
+- [Можно ли после инсульта проводить занятия по реабилитации дистанционно?](https://meducation-ru.github.io/open-library/answers/rehabilitation/stroke-remote-rehab/)
+- [Как объяснить план реабилитации пациенту с афазией после инсульта?](https://meducation-ru.github.io/open-library/answers/rehabilitation/stroke-aphasia-conversation/)
+
+## Ревматология
+
+- [Как оценить бытовые ограничения при ревматоидном артрите](https://meducation-ru.github.io/open-library/guides/rheumatology/daily-function/)
+- [Что уточнить на приёме после приступа подагры](https://meducation-ru.github.io/open-library/guides/rheumatology/gout-follow-up/)
+- [Всегда ли нужен рентген для диагностики остеоартрита?](https://meducation-ru.github.io/open-library/answers/rheumatology/osteoarthritis-imaging/)
+- [Подтверждает ли положительный анализ на антинуклеарные антитела системную красную волчанку?](https://meducation-ru.github.io/open-library/answers/rheumatology/positive-ana/)
+- [Исключает ли нормальная мочевая кислота во время приступа подагру?](https://meducation-ru.github.io/open-library/answers/rheumatology/gout-urate-during-flare/)
+- [Нужно ли направлять пациента к ревматологу при отрицательном ревматоидном факторе?](https://meducation-ru.github.io/open-library/answers/rheumatology/synovitis-seronegative/)
+
+## Репродуктология
+
+- [Как собрать историю попыток зачатия на первой консультации пары](https://meducation-ru.github.io/open-library/guides/reproductive-medicine/fertility-timeline/)
+- [Как объяснить паре, почему показатели успеха ЭКО различаются](https://meducation-ru.github.io/open-library/guides/reproductive-medicine/ivf-outcomes/)
+- [В какой день цикла сдавать кровь на антимюллеров гормон (АМГ)?](https://meducation-ru.github.io/open-library/answers/reproductive-medicine/amh-cycle/)
+- [Когда сдавать прогестерон, чтобы подтвердить овуляцию?](https://meducation-ru.github.io/open-library/answers/reproductive-medicine/progesterone-timing/)
+- [Исключает ли низкий АМГ возможность самостоятельной беременности?](https://meducation-ru.github.io/open-library/answers/reproductive-medicine/low-amh-conception/)
+- [Когда назначать спермограмму при обследовании пары по поводу бесплодия?](https://meducation-ru.github.io/open-library/answers/reproductive-medicine/semen-analysis-timing/)
+
+## Сексология
+
+- [Как уточнить жалобу «пропало желание» в период менопаузы](https://meducation-ru.github.io/open-library/guides/sexology/menopause-intimacy/)
+- [Как начать разговор о сексуальном здоровье на обычном приёме](https://meducation-ru.github.io/open-library/guides/sexology/sexual-history/)
+- [Могут ли антидепрессанты снижать либидо и затруднять оргазм?](https://meducation-ru.github.io/open-library/answers/sexology/antidepressants-libido/)
+- [Можно ли использовать вазелин как смазку с латексным презервативом?](https://meducation-ru.github.io/open-library/answers/sexology/latex-lubricant/)
+- [Полностью ли презерватив защищает от передачи генитального герпеса?](https://meducation-ru.github.io/open-library/answers/sexology/genital-herpes-condoms/)
+- [Что предложить при сухости влагалища в менопаузе после лечения рака молочной железы?](https://meducation-ru.github.io/open-library/answers/sexology/menopause-dryness-after-breast-cancer/)
+
+## Стоматология
+
+- [Как записать жалобу на зуб, если пациент не уверен в локализации](https://meducation-ru.github.io/open-library/guides/dentistry/dental-note/)
+- [Как уточнить жалобу на сухость во рту на стоматологическом приёме](https://meducation-ru.github.io/open-library/guides/dentistry/dry-mouth/)
+- [Можно ли остановить кариес без пломбы?](https://meducation-ru.github.io/open-library/answers/dentistry/early-decay/)
+- [Нужно ли полоскать рот водой после чистки зубов пастой с фтором?](https://meducation-ru.github.io/open-library/answers/dentistry/fluoride-rinse/)
+- [Нужен ли антибиотик взрослому с болью из-за пульпита?](https://meducation-ru.github.io/open-library/answers/dentistry/pulpitis-antibiotics/)
+- [Нужно ли откладывать лечение корневых каналов до родов?](https://meducation-ru.github.io/open-library/answers/dentistry/pregnancy-urgent-dental-care/)
+
+## Терапия
+
+- [Как сверить лекарства после выписки, если списки расходятся](https://meducation-ru.github.io/open-library/guides/internal-medicine/medication-reconciliation/)
+- [Как оценить нагрузку от лечения при нескольких хронических заболеваниях](https://meducation-ru.github.io/open-library/guides/internal-medicine/treatment-burden/)
+- [Обязательно ли сдавать липидограмму натощак?](https://meducation-ru.github.io/open-library/answers/internal-medicine/lipids-fasting/)
+- [Всем ли взрослым с болью в горле нужен стрептатест?](https://meducation-ru.github.io/open-library/answers/internal-medicine/strep-test/)
+- [Всем ли взрослым после выписки из стационара с пневмонией нужен контрольный рентген?](https://meducation-ru.github.io/open-library/answers/internal-medicine/pneumonia-follow-up-radiograph/)
+- [Нужен ли перерыв в приёме ингибиторов протонной помпы перед тестом на Helicobacter pylori?](https://meducation-ru.github.io/open-library/answers/internal-medicine/ppi-helicobacter-test/)
+
+## Ультразвуковая диагностика
+
+- [Как описать неполную визуализацию поджелудочной железы на УЗИ](https://meducation-ru.github.io/open-library/guides/ultrasound/limited-view/)
+- [Как сопоставить находку в области придатков с предыдущим УЗИ](https://meducation-ru.github.io/open-library/guides/ultrasound/prior-exams/)
+- [Исключает ли нормальное УЗИ малого таза эндометриоз?](https://meducation-ru.github.io/open-library/answers/ultrasound/endometriosis-normal-scan/)
+- [Нужно ли наполнять мочевой пузырь перед УЗИ малого таза у женщин?](https://meducation-ru.github.io/open-library/answers/ultrasound/pelvic-scan-preparation/)
+- [Какое исследование назначить первым при подозрении на почечную колику у беременной?](https://meducation-ru.github.io/open-library/answers/ultrasound/pregnancy-renal-colic/)
+- [Можно ли исключить камень общего жёлчного протока по отрицательному результату УЗИ?](https://meducation-ru.github.io/open-library/answers/ultrasound/bile-duct-stone-negative-scan/)
+
+## Урология
+
+- [Как разобрать дневник мочеиспусканий у мужчины с ночными позывами](https://meducation-ru.github.io/open-library/guides/urology/bladder-diary/)
+- [Как перенести результат анализа мочевого камня в выписку](https://meducation-ru.github.io/open-library/guides/urology/stone-analysis/)
+- [Нужно ли лечить бессимптомную бактериурию антибиотиками?](https://meducation-ru.github.io/open-library/answers/urology/asymptomatic-bacteriuria/)
+- [Всегда ли повышенный ПСА означает рак простаты?](https://meducation-ru.github.io/open-library/answers/urology/psa-result/)
+- [Всем ли мужчинам с нарушением мочеиспускания нужна цистоскопия на первом приёме?](https://meducation-ru.github.io/open-library/answers/urology/male-luts-cystoscopy/)
+- [Нужно ли сокращать количество кальция в пище после обнаружения камня в почке?](https://meducation-ru.github.io/open-library/answers/urology/stones-dietary-calcium/)
+
+## Функциональная диагностика
+
+- [Как сверить дневник СМАД с фактическим временем сна](https://meducation-ru.github.io/open-library/guides/functional-diagnostics/ambulatory-pressure/)
+- [Как описать причину завершения нагрузочной пробы с ЭКГ](https://meducation-ru.github.io/open-library/guides/functional-diagnostics/exercise-ecg/)
+- [Зачем назначают СМАД, если дома и на приёме давление разное?](https://meducation-ru.github.io/open-library/answers/functional-diagnostics/ambulatory-pressure/)
+- [Исключает ли нормальная ночная пульсоксиметрия обструктивное апноэ сна?](https://meducation-ru.github.io/open-library/answers/functional-diagnostics/sleep-oximetry/)
+- [Можно ли учитывать результат спирометрии, если пациент закашлялся в первую секунду выдоха?](https://meducation-ru.github.io/open-library/answers/functional-diagnostics/spirometry-cough/)
+- [Как измерить артериальное давление при нерегулярном пульсе?](https://meducation-ru.github.io/open-library/answers/functional-diagnostics/irregular-pulse-pressure/)
+
+## Хирургия
+
+- [Как записать обсуждение вариантов плановой операции с пациентом](https://meducation-ru.github.io/open-library/guides/surgery/operation-discussion/)
+- [Как сверить маркировку операционного материала перед передачей в лабораторию](https://meducation-ru.github.io/open-library/guides/surgery/specimen-handoff/)
+- [Обязательно ли сразу оперировать бессимптомную паховую грыжу у мужчины?](https://meducation-ru.github.io/open-library/answers/surgery/inguinal-hernia/)
+- [Нужно ли удалять жёлчный пузырь, если камни обнаружили случайно?](https://meducation-ru.github.io/open-library/answers/surgery/silent-gallstones/)
+- [Нужно ли брить кожу перед операцией для профилактики инфекции?](https://meducation-ru.github.io/open-library/answers/surgery/preoperative-shaving/)
+- [Нужно ли профилактически наносить мазь с антибиотиком на послеоперационный шов?](https://meducation-ru.github.io/open-library/answers/surgery/wound-topical-antibiotic/)
+
+## Эмбриология
+
+- [Как объяснить пациенту обозначения в эмбриологическом заключении](https://meducation-ru.github.io/open-library/guides/embryology/morphology-report/)
+- [Как обсудить мозаичный результат ПГТ-А и границы его интерпретации](https://meducation-ru.github.io/open-library/guides/embryology/pgt-report/)
+- [Повышает ли ИКСИ шансы на рождение ребёнка при ЭКО без мужского фактора?](https://meducation-ru.github.io/open-library/answers/embryology/icsi-live-birth/)
+- [Исключает ли ПГТ-А риск выкидыша после переноса эмбриона?](https://meducation-ru.github.io/open-library/answers/embryology/pgta-miscarriage/)
+- [Повышает ли покадровая съёмка эмбрионов при ЭКО вероятность рождения ребёнка?](https://meducation-ru.github.io/open-library/answers/embryology/time-lapse-birth/)
+- [Нужно ли делать вспомогательный хетчинг перед каждым переносом эмбриона?](https://meducation-ru.github.io/open-library/answers/embryology/assisted-hatching/)
+
+## Эндокринология
+
+- [Что проверить, если гликированный гемоглобин расходится с дневником глюкозы](https://meducation-ru.github.io/open-library/guides/endocrinology/glycated-hemoglobin/)
+- [Как уточнить приём биотина при неожиданных результатах анализов щитовидной железы](https://meducation-ru.github.io/open-library/guides/endocrinology/thyroid-biotin/)
+- [Нужно ли сразу сдавать ТТГ, свободные Т4 и Т3 при подозрении на нарушение функции щитовидной железы?](https://meducation-ru.github.io/open-library/answers/endocrinology/initial-thyroid-tests/)
+- [Нужно ли повторно сдавать антитела к ТПО при тиреоидите Хашимото?](https://meducation-ru.github.io/open-library/answers/endocrinology/thyroid-antibodies/)
+- [Стоит ли проверять ТТГ во время острого заболевания?](https://meducation-ru.github.io/open-library/answers/endocrinology/tsh-acute-illness/)
+- [Всем ли взрослым с тиреотоксикозом нужно УЗИ щитовидной железы?](https://meducation-ru.github.io/open-library/answers/endocrinology/thyrotoxicosis-ultrasound/)
+
+## Самостоятельное обучение
+
+- [Как тренироваться описывать отоскопические изображения](https://meducation-ru.github.io/open-library/guides/otoscopy/)
+- [Как тренироваться писать заключение по спирометрии](https://meducation-ru.github.io/open-library/guides/spirometry/)
+- [Как выбрать очный практикум по офисной гистероскопии](https://meducation-ru.github.io/open-library/guides/workshop/)
+- [Как превратить лекцию в задание для самопроверки](https://meducation-ru.github.io/open-library/guides/lecture/)
+- [Как получить конкретную обратную связь по учебной консультации](https://meducation-ru.github.io/open-library/guides/feedback/)
