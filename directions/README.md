@@ -12,6 +12,7 @@
 
 **Короткие ответы**
 
+- [Нужно ли сдавать половые гормоны при обильных менструациях?](../answers/obgyn/heavy-periods-hormones.md)
 - [Нужно ли лечить Candida в посеве из влагалища у небеременной пациентки без жалоб и признаков вагинита?](../answers/obgyn/candida-without-symptoms.md)
 - [Сколько фолиевой кислоты принимать при планировании беременности?](../answers/obgyn/folic-acid.md)
 - [Можно ли поставить диагноз бактериального вагиноза по результату ПАП-теста?](../answers/obgyn/pap-test-vaginosis.md)
@@ -19,6 +20,7 @@
 
 **Практические памятки**
 
+- [Обильные менструации. С каких анализов начать обследование](../guides/obgyn/heavy-periods-hormones.md)
 - [Обильные менструации. Как описать влияние кровотечения на повседневную жизнь](../guides/obgyn/menstrual-impact.md)
 - [Как разобрать дневник тазовой боли при подозрении на эндометриоз](../guides/obgyn/pelvic-pain-diary.md)
 
@@ -34,6 +36,7 @@
 
 **Короткие ответы**
 
+- [Нужны ли всем детям младше 12 лет с атопическим дерматитом анализы на пищевую аллергию?](../answers/allergy/eczema-food-allergy.md)
 - [Нужны ли панели IgG к продуктам для диагностики пищевой аллергии или непереносимости?](../answers/allergy/food-igg.md)
 - [Означает ли аллергия на креветки «аллергию на йод» и противопоказание к КТ с контрастом?](../answers/allergy/seafood-contrast.md)
 - [Означает ли положительный анализ на специфический IgE к продукту пищевую аллергию?](../answers/allergy/specific-ige-food.md)
@@ -41,6 +44,7 @@
 
 **Практические памятки**
 
+- [Атопический дерматит у ребёнка младше 12 лет. Когда искать пищевую аллергию](../guides/allergy/eczema-food-allergy.md)
 - [Как записать подозрение на лекарственную аллергию в анамнезе](../guides/allergy/drug-reaction-history.md)
 - [Реакция на еду у ребёнка. Как восстановить состав блюда и ход событий](../guides/allergy/food-reaction-child.md)
 
@@ -54,6 +58,7 @@
 
 **Короткие ответы**
 
+- [Нужно ли исключить орехи и семечки при дивертикулёзе?](../answers/gastroenterology/diverticulosis-diet.md)
 - [Можно ли начинать безглютеновую диету до обследования на целиакию?](../answers/gastroenterology/gluten-before-testing.md)
 - [Нужно ли исключать все молочные продукты при непереносимости лактозы?](../answers/gastroenterology/lactose-dairy.md)
 - [Обязательна ли колоноскопия для подтверждения синдрома раздражённого кишечника?](../answers/gastroenterology/ibs-colonoscopy.md)
@@ -61,6 +66,7 @@
 
 **Практические памятки**
 
+- [Случайная находка дивертикулов и питание без лишних ограничений](../guides/gastroenterology/diverticulosis-diet.md)
 - [Как разобрать дневник стула при жалобе на запор](../guides/gastroenterology/bowel-diary.md)
 - [Что уточнить о питании перед разбором обследования на целиакию](../guides/gastroenterology/celiac-test-context.md)
 
@@ -76,6 +82,7 @@
 
 **Короткие ответы**
 
+- [Нужны ли анализы на тромбофилию после тромбоза глубоких вен, спровоцированного операцией?](../answers/hematology/thrombophilia-after-surgery.md)
 - [Всегда ли повышенный ферритин означает перегрузку железом?](../answers/hematology/ferritin-iron-overload.md)
 - [Бывает ли наследственная гемофилия у женщин?](../answers/hematology/hemophilia-women.md)
 - [Может ли быть дефицит железа при нормальном гемоглобине?](../answers/hematology/iron-normal-haemoglobin.md)
@@ -83,6 +90,7 @@
 
 **Практические памятки**
 
+- [Когда после тромбоза глубоких вен стоит обсуждать анализы на тромбофилию](../guides/hematology/thrombophilia-after-surgery.md)
 - [Как собрать анамнез кровоточивости перед консультацией гематолога](../guides/hematology/bleeding-history.md)
 - [Как сопоставить результаты ферритина из разных выписок](../guides/hematology/ferritin-context.md)
 
@@ -96,6 +104,7 @@
 
 **Короткие ответы**
 
+- [Если в опухоли нашли патогенный вариант гена, передаётся ли он детям?](../answers/genetics/tumour-genetic-testing.md)
 - [Можно ли унаследовать патогенный вариант BRCA1 или BRCA2 от отца?](../answers/genetics/brca-paternal.md)
 - [Исключает ли отрицательный генетический тест наследственную предрасположенность к раку?](../answers/genetics/hereditary-cancer-negative.md)
 - [Что означает вариант неопределённой значимости (VUS) в анализе на наследственный рак?](../answers/genetics/cancer-variant-uncertain.md)
@@ -103,6 +112,7 @@
 
 **Практические памятки**
 
+- [Генетический анализ опухоли. Что результат означает для семьи](../guides/genetics/tumour-genetic-testing.md)
 - [Как записать семейный анамнез перед консультацией генетика](../guides/genetics/family-pedigree.md)
 - [Как объяснить пациенту вариант неопределённого значения в генетическом заключении](../guides/genetics/uncertain-variant.md)
 
@@ -116,6 +126,7 @@
 
 **Короткие ответы**
 
+- [Можно ли лечить акне одним гелем с клиндамицином?](../answers/dermatology/acne-clindamycin.md)
 - [Помогают ли скрабы и интенсивное очищение кожи при акне?](../answers/dermatology/acne-scrubbing.md)
 - [Бывает ли псориаз в кожных складках без выраженного шелушения?](../answers/dermatology/flexural-psoriasis.md)
 - [Можно ли назначить противогрибковые таблетки только по внешнему виду ногтя?](../answers/dermatology/onychomycosis-confirmation.md)
@@ -123,6 +134,7 @@
 
 **Практические памятки**
 
+- [Как выбрать наружную терапию акне без лишнего антибиотика](../guides/dermatology/acne-clindamycin.md)
 - [Как описать кожные высыпания для консультации дерматолога](../guides/dermatology/lesion-description.md)
 - [Какие фотографии кожи попросить для дистанционной консультации](../guides/dermatology/skin-photography.md)
 
@@ -136,6 +148,7 @@
 
 **Короткие ответы**
 
+- [Всем ли взрослым с гипертонией можно перейти на соль с хлоридом калия?](../answers/nutrition/potassium-salt.md)
 - [Учитывать ли фруктовый сок без добавленного сахара как источник свободных сахаров?](../answers/nutrition/free-sugars-juice.md)
 - [Стоит ли рекомендовать некалорийные подсластители для долгосрочного контроля веса?](../answers/nutrition/sweeteners-weight.md)
 - [Можно ли учитывать замороженные и консервированные овощи в ежедневном рационе?](../answers/nutrition/frozen-vegetables.md)
@@ -143,6 +156,7 @@
 
 **Практические памятки**
 
+- [Как снизить потребление натрия, если пациент хочет купить соль с калием](../guides/nutrition/potassium-salt.md)
 - [Как восстановить рацион за прошедший день на консультации диетолога](../guides/nutrition/diet-recall.md)
 - [Как сверить порцию на этикетке с записью в пищевом дневнике](../guides/nutrition/label-serving.md)
 
@@ -158,6 +172,7 @@
 
 **Короткие ответы**
 
+- [Можно ли заменить антикоагулянт аспирином при фибрилляции предсердий?](../answers/cardiology/atrial-fibrillation-aspirin.md)
 - [Можно ли исключить артериальную гипертензию, если голова не болит и самочувствие хорошее?](../answers/cardiology/hypertension-symptoms.md)
 - [Исключает ли нормальная ЭКГ пароксизмальную фибрилляцию предсердий?](../answers/cardiology/normal-ecg-af.md)
 - [На какой руке измерять давление при первом обследовании по поводу гипертензии?](../answers/cardiology/pressure-both-arms.md)
@@ -165,6 +180,7 @@
 
 **Практические памятки**
 
+- [Как обсудить профилактику инсульта с пациентом, который уже принимает аспирин](../guides/cardiology/atrial-fibrillation-aspirin.md)
 - [Как сопоставить дневник сердцебиений с холтеровским мониторированием ЭКГ](../guides/cardiology/holter-symptom-log.md)
 - [Как проверить дневник давления и технику измерения плечевым тонометром](../guides/cardiology/home-pressure-log.md)
 
@@ -178,6 +194,7 @@
 
 **Короткие ответы**
 
+- [Можно ли дать пациенту памятку и отложить решение до следующего приёма?](../answers/communication/time-to-decide.md)
 - [Как обсудить с пациентом вариант пока ничего не менять в лечении?](../answers/communication/discuss-options.md)
 - [Как объяснить пациенту, что побочный эффект бывает редко?](../answers/communication/rare-side-effect.md)
 - [Как проверить, что пациент понял назначения врача?](../answers/communication/teach-back.md)
@@ -185,6 +202,7 @@
 
 **Практические памятки**
 
+- [Пациент хочет подумать. Как завершить консультацию](../guides/communication/time-to-decide.md)
 - [Как объяснить пациенту разницу между относительным и абсолютным риском](../guides/communication/absolute-risk.md)
 - [Как проверить, что пациент понял план после приёма](../guides/communication/teach-back.md)
 
@@ -198,6 +216,7 @@
 
 **Короткие ответы**
 
+- [Можно ли измельчить таблетку, если пациенту трудно её проглотить?](../answers/interdisciplinary/crushing-tablets.md)
 - [Можно ли делать прививку ребёнку с лёгким насморком?](../answers/interdisciplinary/cold-vaccination.md)
 - [Тошнота после антибиотика считается аллергией?](../answers/interdisciplinary/nausea-drug-allergy.md)
 - [Нужно ли вносить безрецептурные препараты в список лекарств при госпитализации?](../answers/interdisciplinary/reconcile-medicines.md)
@@ -205,6 +224,7 @@
 
 **Практические памятки**
 
+- [Трудно глотать таблетки. Как проверить возможность измельчения](../guides/interdisciplinary/crushing-tablets.md)
 - [Как проследить путь направления от консультации до ответа пациенту](../guides/interdisciplinary/referral-follow-up.md)
 - [Как передать коллеге клинический вопрос по схеме SBAR](../guides/interdisciplinary/sbar.md)
 
@@ -218,6 +238,7 @@
 
 **Короткие ответы**
 
+- [Нужно ли сразу делать манёвр Эпли при головокружении во время поворота головы?](../answers/neurology/epley-manoeuvre.md)
 - [Нужна ли МРТ головного мозга при типичной мигрени у взрослого?](../answers/neurology/migraine-mri.md)
 - [Исключает ли нормальная ЭЭГ эпилепсию?](../answers/neurology/normal-eeg.md)
 - [Можно ли отменить вызов скорой помощи, если речь и сила в руке уже восстановились?](../answers/neurology/transient-stroke-symptoms.md)
@@ -225,6 +246,7 @@
 
 **Практические памятки**
 
+- [Как различить позиционные приступы и острое непрерывное головокружение](../guides/neurology/epley-manoeuvre.md)
 - [Как разобрать дневник головной боли, если в нём записаны только таблетки](../guides/neurology/headache-diary.md)
 - [Что уточнить при утомляемости у взрослого с рассеянным склерозом](../guides/neurology/ms-fatigue.md)
 
@@ -238,6 +260,7 @@
 
 **Короткие ответы**
 
+- [Может ли короткий курс НПВП ухудшить функцию почек при хронической болезни почек?](../answers/nephrology/nsaids-kidney-disease.md)
 - [Всем ли пациентам с хронической болезнью почек нужно ограничивать калий в питании?](../answers/nephrology/potassium-restriction.md)
 - [Достаточно ли однократного снижения расчётной СКФ для диагноза хронической болезни почек?](../answers/nephrology/single-egfr.md)
 - [Обязательно ли собирать суточную мочу для оценки альбуминурии?](../answers/nephrology/albumin-spot-urine.md)
@@ -245,6 +268,7 @@
 
 **Практические памятки**
 
+- [Как оценить риск для почек, если пациент с ХБП принимает НПВП](../guides/nephrology/nsaids-kidney-disease.md)
 - [Как сравнить расчётную СКФ в бланках из разных лабораторий](../guides/nephrology/egfr-trend.md)
 - [Как проверить результат анализа мочи на альбумин перед сравнением с предыдущим](../guides/nephrology/urine-albumin.md)
 
@@ -258,6 +282,7 @@
 
 **Короткие ответы**
 
+- [Означает ли положительная биопсия сторожевого лимфоузла, что есть отдалённые метастазы?](../answers/oncology/sentinel-node-biopsy.md)
 - [Зачем нужна биопсия, если опухоль уже видна на КТ?](../answers/oncology/biopsy-after-scan.md)
 - [Означает ли повышенный онкомаркер в крови, что у человека рак?](../answers/oncology/tumor-marker.md)
 - [Помогает ли отказ от сахара уменьшить злокачественную опухоль?](../answers/oncology/sugar-and-cancer.md)
@@ -265,6 +290,7 @@
 
 **Практические памятки**
 
+- [Биопсия сторожевого лимфоузла. Как объяснить пациенту результат](../guides/oncology/sentinel-node-biopsy.md)
 - [Как передать терапевту план наблюдения после противоопухолевого лечения](../guides/oncology/follow-up-summary.md)
 - [Как сверить патолого-анатомическое заключение и дополнения к нему](../guides/oncology/pathology-report.md)
 
@@ -278,6 +304,7 @@
 
 **Короткие ответы**
 
+- [У взрослого внезапно снизился слух. Можно ли ждать плановой аудиометрии?](../answers/ent/sudden-hearing-loss.md)
 - [Какой антибиотик назначают при остром среднем отите у ребёнка и когда нужна высокая доза?](../answers/ent/acute-otitis-amoxicillin.md)
 - [Нужен ли антибиотик при экссудативном среднем отите у ребёнка?](../answers/ent/effusion-antibiotics.md)
 - [Когда ребёнка с острым средним отитом можно наблюдать без антибиотика?](../answers/ent/otitis-observation.md)
@@ -289,6 +316,7 @@
 
 **Практические памятки**
 
+- [Внезапная потеря слуха у взрослого. Как выбрать срочность направления](../guides/ent/sudden-hearing-loss.md)
 - [Что спросить у взрослого, который слышит речь, но плохо разбирает слова в шуме](../guides/ent/speech-in-noise.md)
 - [Как оценить влияние шума в ушах на сон и повседневные дела](../guides/ent/tinnitus-impact.md)
 
@@ -304,6 +332,7 @@
 
 **Короткие ответы**
 
+- [Нужны ли капли с антибиотиком при вирусном конъюнктивите у взрослого?](../answers/ophthalmology/viral-conjunctivitis.md)
 - [Нужна ли операция сразу после выявления возрастной катаракты?](../answers/ophthalmology/cataract-surgery.md)
 - [Исключает ли нормальное внутриглазное давление глаукому?](../answers/ophthalmology/glaucoma-pressure.md)
 - [Когда «мушки» перед глазами требуют срочного осмотра?](../answers/ophthalmology/new-floaters-flashes.md)
@@ -311,6 +340,7 @@
 
 **Практические памятки**
 
+- [Конъюнктивит у взрослого. Когда можно обойтись без антибиотика](../guides/ophthalmology/viral-conjunctivitis.md)
 - [Какие зрительные задачи обсудить с пациентом перед направлением на операцию по поводу катаракты](../guides/ophthalmology/cataract-goals.md)
 - [Как сопоставить результаты периметрии при наблюдении за глаукомой](../guides/ophthalmology/visual-fields.md)
 
@@ -324,6 +354,7 @@
 
 **Короткие ответы**
 
+- [Нужно ли брать мочу до антибиотика при подозрении на инфекцию мочевых путей у ребёнка?](../answers/pediatrics/urine-before-antibiotics.md)
 - [Нужны ли антибиотики при бронхиолите у детей?](../answers/pediatrics/bronchiolitis-antibiotics.md)
 - [Нужно ли давать жаропонижающее ребёнку младше пяти лет только ради снижения температуры?](../answers/pediatrics/fever-discomfort.md)
 - [Нужно ли делать рентген грудной клетки каждому ребёнку с бронхиолитом?](../answers/pediatrics/bronchiolitis-chest-xray.md)
@@ -331,6 +362,7 @@
 
 **Практические памятки**
 
+- [Моча на анализ у ребёнка. Как не задержать лечение](../guides/pediatrics/urine-before-antibiotics.md)
 - [Как расспросить ребёнка о дневных привычках при ночном недержании мочи](../guides/pediatrics/bedwetting-history.md)
 - [Как уточнить характер стула у ребёнка, если родители говорят «ходит каждый день»](../guides/pediatrics/stool-history.md)
 
@@ -346,6 +378,7 @@
 
 **Короткие ответы**
 
+- [Нужен ли антидепрессант при каждом новом эпизоде лёгкой депрессии у взрослого?](../answers/psychiatry/mild-depression.md)
 - [С какой психотерапии начать лечение социального тревожного расстройства у взрослого?](../answers/psychiatry/social-anxiety-cbt.md)
 - [Можно ли резко отменить антидепрессант, если самочувствие улучшилось?](../answers/psychiatry/stopping-antidepressants.md)
 - [Можно ли поставить диагноз СДВГ по результату опросника?](../answers/psychiatry/adhd-screening.md)
@@ -353,6 +386,7 @@
 
 **Практические памятки**
 
+- [Лёгкая депрессия у взрослого. Как обсудить начало лечения](../guides/psychiatry/mild-depression.md)
 - [Как собрать примеры невнимательности у взрослого при обсуждении СДВГ](../guides/psychiatry/attention-context.md)
 - [Как обсудить социальную тревогу, если человек продолжает ходить на встречи](../guides/psychiatry/social-anxiety.md)
 
@@ -366,6 +400,7 @@
 
 **Короткие ответы**
 
+- [Достаточно ли взрослому с астмой одного сальбутамола по потребности?](../answers/pulmonology/salbutamol-alone.md)
 - [Нужен ли антибиотик при остром бронхите у взрослого?](../answers/pulmonology/bronchitis-antibiotic.md)
 - [Можно ли поставить диагноз ХОБЛ по рентгенограмме грудной клетки?](../answers/pulmonology/copd-chest-xray.md)
 - [Можно ли исключить бронхиальную астму, если на приёме у взрослого нет хрипов?](../answers/pulmonology/asthma-no-wheeze.md)
@@ -373,6 +408,7 @@
 
 **Практические памятки**
 
+- [Пациент с астмой пользуется только сальбутамолом. Что пересмотреть](../guides/pulmonology/salbutamol-alone.md)
 - [Как сравнить одышку при ходьбе на повторных визитах пациента с ХОБЛ](../guides/pulmonology/breathlessness-walk.md)
 - [Как записать результат проверки техники ингаляции при астме](../guides/pulmonology/inhaler-review.md)
 
@@ -386,6 +422,7 @@
 
 **Короткие ответы**
 
+- [Когда можно вставать после операции по поводу перелома шейки бедра?](../answers/rehabilitation/hip-fracture-mobilisation.md)
 - [Нужен ли поясничный корсет при неспецифической боли в пояснице?](../answers/rehabilitation/back-pain-corset.md)
 - [Полезна ли лёгочная реабилитация при стабильном течении ХОБЛ?](../answers/rehabilitation/pulmonary-rehab.md)
 - [Можно ли после инсульта проводить занятия по реабилитации дистанционно?](../answers/rehabilitation/stroke-remote-rehab.md)
@@ -393,6 +430,7 @@
 
 **Практические памятки**
 
+- [Первые шаги после операции по поводу перелома шейки бедра](../guides/rehabilitation/hip-fracture-mobilisation.md)
 - [Как поставить цель реабилитации после травмы вместе с пациентом](../guides/rehabilitation/home-goal.md)
 - [Как обсудить возвращение к работе после травмы](../guides/rehabilitation/return-to-work.md)
 
@@ -406,6 +444,7 @@
 
 **Короткие ответы**
 
+- [Нужно ли отменять упражнения, если в начале занятий при артрозе колена усилилась боль?](../answers/rheumatology/exercise-knee-osteoarthritis.md)
 - [Всегда ли нужен рентген для диагностики остеоартрита?](../answers/rheumatology/osteoarthritis-imaging.md)
 - [Подтверждает ли положительный анализ на антинуклеарные антитела системную красную волчанку?](../answers/rheumatology/positive-ana.md)
 - [Исключает ли нормальная мочевая кислота во время приступа подагру?](../answers/rheumatology/gout-urate-during-flare.md)
@@ -413,6 +452,7 @@
 
 **Практические памятки**
 
+- [Как продолжить упражнения при артрозе колена, если пациенту стало больнее](../guides/rheumatology/exercise-knee-osteoarthritis.md)
 - [Как оценить бытовые ограничения при ревматоидном артрите](../guides/rheumatology/daily-function.md)
 - [Что уточнить на приёме после приступа подагры](../guides/rheumatology/gout-follow-up.md)
 
@@ -426,6 +466,7 @@
 
 **Короткие ответы**
 
+- [Нужно ли лежать после полового акта, чтобы повысить шанс зачатия?](../answers/reproductive-medicine/rest-after-intercourse.md)
 - [В какой день цикла сдавать кровь на антимюллеров гормон (АМГ)?](../answers/reproductive-medicine/amh-cycle.md)
 - [Когда сдавать прогестерон, чтобы подтвердить овуляцию?](../answers/reproductive-medicine/progesterone-timing.md)
 - [Исключает ли низкий АМГ возможность самостоятельной беременности?](../answers/reproductive-medicine/low-amh-conception.md)
@@ -433,6 +474,7 @@
 
 **Практические памятки**
 
+- [Планирование беременности. Поза, вытекание спермы и день овуляции](../guides/reproductive-medicine/rest-after-intercourse.md)
 - [Как собрать историю попыток зачатия на первой консультации пары](../guides/reproductive-medicine/fertility-timeline.md)
 - [Как объяснить паре, почему показатели успеха ЭКО различаются](../guides/reproductive-medicine/ivf-outcomes.md)
 
@@ -448,6 +490,7 @@
 
 **Короткие ответы**
 
+- [Нужно ли обследовать партнёра на ВПЧ, если у женщины положительный тест?](../answers/sexology/hpv-partner-testing.md)
 - [Могут ли антидепрессанты снижать либидо и затруднять оргазм?](../answers/sexology/antidepressants-libido.md)
 - [Можно ли использовать вазелин как смазку с латексным презервативом?](../answers/sexology/latex-lubricant.md)
 - [Полностью ли презерватив защищает от передачи генитального герпеса?](../answers/sexology/genital-herpes-condoms.md)
@@ -455,6 +498,7 @@
 
 **Практические памятки**
 
+- [Положительный тест на ВПЧ. Как ответить на вопросы пары](../guides/sexology/hpv-partner-testing.md)
 - [Как уточнить жалобу «пропало желание» в период менопаузы](../guides/sexology/menopause-intimacy.md)
 - [Как начать разговор о сексуальном здоровье на обычном приёме](../guides/sexology/sexual-history.md)
 
@@ -468,6 +512,7 @@
 
 **Короткие ответы**
 
+- [Нужно ли сразу чистить зубы после кислого напитка?](../answers/dentistry/acidic-drinks.md)
 - [Можно ли остановить кариес без пломбы?](../answers/dentistry/early-decay.md)
 - [Нужно ли полоскать рот водой после чистки зубов пастой с фтором?](../answers/dentistry/fluoride-rinse.md)
 - [Нужен ли антибиотик взрослому с болью из-за пульпита?](../answers/dentistry/pulpitis-antibiotics.md)
@@ -475,6 +520,7 @@
 
 **Практические памятки**
 
+- [Эрозия эмали. Что уточнить о напитках и домашней гигиене](../guides/dentistry/acidic-drinks.md)
 - [Как записать жалобу на зуб, если пациент не уверен в локализации](../guides/dentistry/dental-note.md)
 - [Как уточнить жалобу на сухость во рту на стоматологическом приёме](../guides/dentistry/dry-mouth.md)
 
@@ -488,6 +534,7 @@
 
 **Короткие ответы**
 
+- [Исключают ли нормальные гемоглобин и средний объём эритроцита дефицит витамина B12?](../answers/internal-medicine/vitamin-b12-normal-cbc.md)
 - [Обязательно ли сдавать липидограмму натощак?](../answers/internal-medicine/lipids-fasting.md)
 - [Всем ли взрослым с болью в горле нужен стрептатест?](../answers/internal-medicine/strep-test.md)
 - [Всем ли взрослым после выписки из стационара с пневмонией нужен контрольный рентген?](../answers/internal-medicine/pneumonia-follow-up-radiograph.md)
@@ -495,6 +542,7 @@
 
 **Практические памятки**
 
+- [Когда проверять витамин B12 при нормальном общем анализе крови](../guides/internal-medicine/vitamin-b12-normal-cbc.md)
 - [Как сверить лекарства после выписки, если списки расходятся](../guides/internal-medicine/medication-reconciliation.md)
 - [Как оценить нагрузку от лечения при нескольких хронических заболеваниях](../guides/internal-medicine/treatment-burden.md)
 
@@ -508,6 +556,7 @@
 
 **Короткие ответы**
 
+- [Можно ли по уровню ХГЧ определить, где находится беременность, если на УЗИ её не видно?](../answers/ultrasound/pregnancy-unknown-location.md)
 - [Исключает ли нормальное УЗИ малого таза эндометриоз?](../answers/ultrasound/endometriosis-normal-scan.md)
 - [Нужно ли наполнять мочевой пузырь перед УЗИ малого таза у женщин?](../answers/ultrasound/pelvic-scan-preparation.md)
 - [Какое исследование назначить первым при подозрении на почечную колику у беременной?](../answers/ultrasound/pregnancy-renal-colic.md)
@@ -515,6 +564,7 @@
 
 **Практические памятки**
 
+- [Беременность неизвестной локализации. Что указать после УЗИ и когда действовать срочно](../guides/ultrasound/pregnancy-unknown-location.md)
 - [Как описать неполную визуализацию поджелудочной железы на УЗИ](../guides/ultrasound/limited-view.md)
 - [Как сопоставить находку в области придатков с предыдущим УЗИ](../guides/ultrasound/prior-exams.md)
 
@@ -528,6 +578,7 @@
 
 **Короткие ответы**
 
+- [Нужен ли контрольный посев мочи после лечения цистита?](../answers/urology/culture-after-cystitis.md)
 - [Нужно ли лечить бессимптомную бактериурию антибиотиками?](../answers/urology/asymptomatic-bacteriuria.md)
 - [Всегда ли повышенный ПСА означает рак простаты?](../answers/urology/psa-result.md)
 - [Всем ли мужчинам с нарушением мочеиспускания нужна цистоскопия на первом приёме?](../answers/urology/male-luts-cystoscopy.md)
@@ -535,6 +586,7 @@
 
 **Практические памятки**
 
+- [После лечения цистита. Когда повторять анализы мочи](../guides/urology/culture-after-cystitis.md)
 - [Как разобрать дневник мочеиспусканий у мужчины с ночными позывами](../guides/urology/bladder-diary.md)
 - [Как перенести результат анализа мочевого камня в выписку](../guides/urology/stone-analysis.md)
 
@@ -548,6 +600,7 @@
 
 **Короткие ответы**
 
+- [Исключает ли нормальная ЭКГ острый коронарный синдром при боли в груди?](../answers/functional-diagnostics/normal-ecg-chest-pain.md)
 - [Зачем назначают СМАД, если дома и на приёме давление разное?](../answers/functional-diagnostics/ambulatory-pressure.md)
 - [Исключает ли нормальная ночная пульсоксиметрия обструктивное апноэ сна?](../answers/functional-diagnostics/sleep-oximetry.md)
 - [Можно ли учитывать результат спирометрии, если пациент закашлялся в первую секунду выдоха?](../answers/functional-diagnostics/spirometry-cough.md)
@@ -555,6 +608,7 @@
 
 **Практические памятки**
 
+- [Как действовать при продолжающейся боли в груди, если первая ЭКГ без изменений](../guides/functional-diagnostics/normal-ecg-chest-pain.md)
 - [Как сверить дневник СМАД с фактическим временем сна](../guides/functional-diagnostics/ambulatory-pressure.md)
 - [Как описать причину завершения нагрузочной пробы с ЭКГ](../guides/functional-diagnostics/exercise-ecg.md)
 
@@ -568,6 +622,7 @@
 
 **Короткие ответы**
 
+- [Нужно ли всем взрослым делать ЭхоКГ перед плановой операцией?](../answers/surgery/preoperative-echo.md)
 - [Обязательно ли сразу оперировать бессимптомную паховую грыжу у мужчины?](../answers/surgery/inguinal-hernia.md)
 - [Нужно ли удалять жёлчный пузырь, если камни обнаружили случайно?](../answers/surgery/silent-gallstones.md)
 - [Нужно ли брить кожу перед операцией для профилактики инфекции?](../answers/surgery/preoperative-shaving.md)
@@ -575,6 +630,7 @@
 
 **Практические памятки**
 
+- [ЭхоКГ перед плановой операцией. Что влияет на решение](../guides/surgery/preoperative-echo.md)
 - [Как записать обсуждение вариантов плановой операции с пациентом](../guides/surgery/operation-discussion.md)
 - [Как сверить маркировку операционного материала перед передачей в лабораторию](../guides/surgery/specimen-handoff.md)
 
@@ -588,6 +644,7 @@
 
 **Короткие ответы**
 
+- [Повышает ли заморозка всех эмбрионов при ЭКО шанс рождения ребёнка?](../answers/embryology/freeze-all.md)
 - [Повышает ли ИКСИ шансы на рождение ребёнка при ЭКО без мужского фактора?](../answers/embryology/icsi-live-birth.md)
 - [Исключает ли ПГТ-А риск выкидыша после переноса эмбриона?](../answers/embryology/pgta-miscarriage.md)
 - [Повышает ли покадровая съёмка эмбрионов при ЭКО вероятность рождения ребёнка?](../answers/embryology/time-lapse-birth.md)
@@ -595,6 +652,7 @@
 
 **Практические памятки**
 
+- [Свежий перенос или заморозка всех эмбрионов. Как объяснить выбор](../guides/embryology/freeze-all.md)
 - [Как объяснить пациенту обозначения в эмбриологическом заключении](../guides/embryology/morphology-report.md)
 - [Как обсудить мозаичный результат ПГТ-А и границы его интерпретации](../guides/embryology/pgt-report.md)
 
@@ -610,6 +668,7 @@
 
 **Короткие ответы**
 
+- [Нужно ли лечить доброкачественный зоб, если функция щитовидной железы в норме?](../answers/endocrinology/euthyroid-goitre.md)
 - [Нужно ли сразу сдавать ТТГ, свободные Т4 и Т3 при подозрении на нарушение функции щитовидной железы?](../answers/endocrinology/initial-thyroid-tests.md)
 - [Нужно ли повторно сдавать антитела к ТПО при тиреоидите Хашимото?](../answers/endocrinology/thyroid-antibodies.md)
 - [Стоит ли проверять ТТГ во время острого заболевания?](../answers/endocrinology/tsh-acute-illness.md)
@@ -617,6 +676,7 @@
 
 **Практические памятки**
 
+- [Как наблюдать взрослого с доброкачественным зобом при нормальной функции щитовидной железы](../guides/endocrinology/euthyroid-goitre.md)
 - [Что проверить, если гликированный гемоглобин расходится с дневником глюкозы](../guides/endocrinology/glycated-hemoglobin.md)
 - [Как уточнить приём биотина при неожиданных результатах анализов щитовидной железы](../guides/endocrinology/thyroid-biotin.md)
 
