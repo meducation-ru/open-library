@@ -15,7 +15,7 @@
 
 - [Обильные менструации. Как описать влияние кровотечения на повседневную жизнь](https://meducation-ru.github.io/open-library/guides/obgyn/menstrual-impact/)
 - [Как разобрать дневник тазовой боли при подозрении на эндометриоз](https://meducation-ru.github.io/open-library/guides/obgyn/pelvic-pain-diary/)
-- [Нужно ли лечить Candida в посеве из влагалища, если нет жалоб?](https://meducation-ru.github.io/open-library/answers/obgyn/candida-without-symptoms/)
+- [Нужно ли лечить Candida в посеве из влагалища у небеременной пациентки без жалоб и признаков вагинита?](https://meducation-ru.github.io/open-library/answers/obgyn/candida-without-symptoms/)
 - [Сколько фолиевой кислоты принимать при планировании беременности?](https://meducation-ru.github.io/open-library/answers/obgyn/folic-acid/)
 - [Можно ли поставить диагноз бактериального вагиноза по результату ПАП-теста?](https://meducation-ru.github.io/open-library/answers/obgyn/pap-test-vaginosis/)
 - [Исключает ли отрицательная микроскопия мазка вульвовагинальный кандидоз?](https://meducation-ru.github.io/open-library/answers/obgyn/candida-negative-microscopy/)
