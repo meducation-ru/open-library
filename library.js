@@ -1,4 +1,9 @@
 "use strict";
+// Match the specialty itself, not the same letters inside an unrelated word.
+function topicMatches(word, isENT, text) {
+  if (word === 'лор' || word === 'ent') return isENT;
+  return text.includes(word);
+}
 const article = document.querySelector('article');
 const url = document.querySelector('link[rel="canonical"]').href;
 if (article) {
@@ -33,7 +38,7 @@ if (input) {
       const words = clean(input.value).split(' ').filter(w=>w && !skip.has(w)).map(stem);
       result.replaceChildren();
       if (!words.length) return;
-      const hits = rows.filter(r => words.every(w => r.key.includes(w)))
+      const hits = rows.filter(r => words.every(w => topicMatches(w, r.area === 'Оториноларингология', r.key)))
         .sort((a,b) => words.filter(w=>clean(b.title).includes(w)).length - words.filter(w=>clean(a.title).includes(w)).length);
       const hint = document.createElement('p');
       hint.textContent = hits.length ? 'Найдено материалов: '+hits.length : 'Совпадений нет. Попробуйте короткое название или выберите специальность ниже.';
@@ -50,4 +55,39 @@ if (input) {
     document.getElementById('find').hidden = false;
     match();
   }).catch(()=>{document.getElementById('find').hidden=true;});
+}
+
+const referenceCopy = document.getElementById('reference-copy');
+if (referenceCopy) {
+  referenceCopy.hidden = false;
+  referenceCopy.onclick = async () => {
+    const date = new Intl.DateTimeFormat('ru-RU').format(new Date());
+    const citation = document.getElementById('reference-text').textContent + ' (дата обращения ' + date + ').';
+    try {
+      await navigator.clipboard.writeText(citation);
+      document.getElementById('reference-status').textContent = 'Скопировано';
+    } catch {
+      window.prompt('Скопируйте ссылку для списка литературы', citation);
+    }
+  };
+}
+const editionQuery = document.getElementById('edition-query');
+if (editionQuery) {
+  const clean = text => text.toLowerCase().replaceAll('ё','е').replace(/[^а-яa-z0-9]+/g,' ').trim();
+  const cards = Array.from(document.querySelectorAll('.edition'), el =>
+    ({el, key: clean(el.textContent + ' ' + el.id)}));
+  function filterEditions() {
+    const words = clean(editionQuery.value).split(' ').filter(Boolean);
+    let n = 0;
+    for (const card of cards) {
+      card.el.hidden = !words.every(word => topicMatches(word, card.el.id === 'ent', card.key));
+      if (!card.el.hidden) n++;
+    }
+    document.getElementById('edition-count').textContent = n
+      ? 'Показано тем ' + n + ' из ' + cards.length
+      : 'Совпадений нет. Попробуйте часть названия или очистите поле.';
+  }
+  editionQuery.oninput = filterEditions;
+  document.getElementById('edition-filter').hidden = false;
+  filterEditions();
 }

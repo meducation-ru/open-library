@@ -4,6 +4,7 @@
 
 ## Разделы
 
+- [Памятки в PDF](https://meducation-ru.github.io/open-library/pairs/)
 - [Короткие ответы](https://meducation-ru.github.io/open-library/answers/)
 - [Памятки](https://meducation-ru.github.io/open-library/guides/)
 - [Специальности](https://meducation-ru.github.io/open-library/directions/)
