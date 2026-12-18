@@ -24,11 +24,19 @@
 - [Обильные менструации. Как описать влияние кровотечения на повседневную жизнь](../guides/obgyn/menstrual-impact.md)
 - [Как разобрать дневник тазовой боли при подозрении на эндометриоз](../guides/obgyn/pelvic-pain-diary.md)
 
+[Как описать кольпоскопический снимок](../guides/colposcopy.md)
+
+[Как выбрать очный практикум по офисной гистероскопии](../guides/workshop.md)
+
 [Практика. Кольпоскопия](../practice/colposcopy.md)
 
-[Практика. Офисная гистероскопия](../practice/hysteroscopy.md)
+[Практика. Гистероскопия](../practice/hysteroscopy.md)
 
 [Практика. Гинекологическая эндокринология](../practice/gynendo.md)
+
+[Практика. Кардиотокография (КТГ)](../practice/ctg.md)
+
+[Практика. УЗИ в гинекологии](../practice/gynus.md)
 
 **[Амбулаторная гинекология](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ambulatornaya-ginekologiya)**
 
@@ -144,6 +152,8 @@
 - [Как описать кожные высыпания для консультации дерматолога](../guides/dermatology/lesion-description.md)
 - [Какие фотографии кожи попросить для дистанционной консультации](../guides/dermatology/skin-photography.md)
 
+[Практика. Дерматоскопия](../practice/dermoscopy.md)
+
 **[Большой курс по дерматологии](https://www.mymeducation.ru/kursy-dlya-vrachey/dermatologiya/bolshoy-kurs-po-dermatologii)**
 
 Курс знакомит с частыми заболеваниями кожи и различиями между их проявлениями.
@@ -189,6 +199,8 @@
 - [Как обсудить профилактику инсульта с пациентом, который уже принимает аспирин](../guides/cardiology/atrial-fibrillation-aspirin.md)
 - [Как сопоставить дневник сердцебиений с холтеровским мониторированием ЭКГ](../guides/cardiology/holter-symptom-log.md)
 - [Как проверить дневник давления и технику измерения плечевым тонометром](../guides/cardiology/home-pressure-log.md)
+
+[Практика. Электрокардиография (ЭКГ)](../practice/ecg.md)
 
 **[Женское сердце](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/zhenskoe-serdcze)**
 
@@ -326,7 +338,11 @@
 - [Что спросить у взрослого, который слышит речь, но плохо разбирает слова в шуме](../guides/ent/speech-in-noise.md)
 - [Как оценить влияние шума в ушах на сон и повседневные дела](../guides/ent/tinnitus-impact.md)
 
+[Как тренироваться описывать отоскопические изображения](../guides/otoscopy.md)
+
 [Практика. Отоскопия](../practice/otoscopy.md)
+
+[Практика. Тимпанометрия](../practice/tympanometry.md)
 
 **[Основы оториноларингологии](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/osnovy-otorinolaringologii)**
 
@@ -374,6 +390,8 @@
 - [Как расспросить ребёнка о дневных привычках при ночном недержании мочи](../guides/pediatrics/bedwetting-history.md)
 - [Как уточнить характер стула у ребёнка, если родители говорят «ходит каждый день»](../guides/pediatrics/stool-history.md)
 
+[Практика. Отоскопия](../practice/otoscopy.md)
+
 **[Курс начинающего педиатра](https://www.mymeducation.ru/kursy-dlya-vrachey/pediatriya/kurs-nachinayushchego-pediatra)**
 
 В центре внимания первые самостоятельные консультации педиатра и вопросы родителей о питании ребёнка.
@@ -419,6 +437,8 @@
 - [Пациент с астмой пользуется только сальбутамолом. Что пересмотреть](../guides/pulmonology/salbutamol-alone.md)
 - [Как сравнить одышку при ходьбе на повторных визитах пациента с ХОБЛ](../guides/pulmonology/breathlessness-walk.md)
 - [Как записать результат проверки техники ингаляции при астме](../guides/pulmonology/inhaler-review.md)
+
+[Как тренироваться писать заключение по спирометрии](../guides/spirometry.md)
 
 [Практика. Спирометрия](../practice/spirometry.md)
 
@@ -487,6 +507,10 @@
 - [Планирование беременности. Поза, вытекание спермы и день овуляции](../guides/reproductive-medicine/rest-after-intercourse.md)
 - [Как собрать историю попыток зачатия на первой консультации пары](../guides/reproductive-medicine/fertility-timeline.md)
 - [Как объяснить паре, почему показатели успеха ЭКО различаются](../guides/reproductive-medicine/ivf-outcomes.md)
+
+[Практика. Гинекологическая эндокринология](../practice/gynendo.md)
+
+[Практика. УЗИ в гинекологии](../practice/gynus.md)
 
 **[Современные репродуктивные технологии](https://www.mymeducation.ru/kursy-dlya-vrachey/reproduktologiya/reproduktivnye-tehnologii)**
 
@@ -578,6 +602,8 @@
 - [Как описать неполную визуализацию поджелудочной железы на УЗИ](../guides/ultrasound/limited-view.md)
 - [Как сопоставить находку в области придатков с предыдущим УЗИ](../guides/ultrasound/prior-exams.md)
 
+[Практика. УЗИ в гинекологии](../practice/gynus.md)
+
 **[Ультразвуковая оценка рубца на матке](https://www.mymeducation.ru/uterus-scar-conf)**
 
 На конференции обсуждают роль УЗИ в оценке рубца после кесарева сечения.
@@ -621,6 +647,10 @@
 - [Как действовать при продолжающейся боли в груди, если первая ЭКГ без изменений](../guides/functional-diagnostics/normal-ecg-chest-pain.md)
 - [Как сверить дневник СМАД с фактическим временем сна](../guides/functional-diagnostics/ambulatory-pressure.md)
 - [Как описать причину завершения нагрузочной пробы с ЭКГ](../guides/functional-diagnostics/exercise-ecg.md)
+
+[Практика. Спирометрия](../practice/spirometry.md)
+
+[Практика. Электрокардиография (ЭКГ)](../practice/ecg.md)
 
 **[Заключение по спирометрии](https://www.mymeducation.ru/kursy-dlya-vrachey/pulmonologiya/spirometriya)**
 

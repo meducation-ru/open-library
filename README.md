@@ -4,7 +4,13 @@
 
 Короткие ответы на клинические вопросы и памятки по специальностям от образовательной платформы Клиники Фомина. Ссылки на первоисточники приведены в материалах. Тексты подготовлены с помощью ИИ. Статус врачебной рецензии указан на странице материала.
 
-**[Практика для врачей](practice/README.md)** · [Задания по отоскопии](https://meducation-ru.github.io/open-library/practice/otoscopy/) · [Задания по кольпоскопии](https://meducation-ru.github.io/open-library/practice/colposcopy/) · [Повторение по специальностям](https://meducation-ru.github.io/open-library/practice/#repeat)
+**[Тренажёры для врачей](practice/README.md)** · [Повторение по специальностям](https://meducation-ru.github.io/open-library/practice/#repeat) · [Преподаватели](teachers/README.md)
+
+- **Снимки и серии кадров** · [Отоскопия](practice/otoscopy.md) · [Кольпоскопия](practice/colposcopy.md) · [Гистероскопия](practice/hysteroscopy.md) · [Дерматоскопия](practice/dermoscopy.md) · [УЗИ в гинекологии](practice/gynus.md)
+- **Записи и учебные графики** · [КТГ](practice/ctg.md) · [ЭКГ](practice/ecg.md) · [Спирометрия](practice/spirometry.md) · [Тимпанометрия](practice/tympanometry.md)
+- **Клинические ситуации** · [Гинекологическая эндокринология](practice/gynendo.md)
+
+Чтобы вернуться к материалу без интернета, откройте его на сайте библиотеки, нажмите «В избранное» и дождитесь подтверждения. На главной в разделе «Избранное» есть инструкция по установке на телефон.
 
 **[Короткие ответы на вопросы врачей](answers/README.md)** · **[Практические памятки](guides/README.md)**
 
@@ -47,6 +53,7 @@
 
 ## Разделы библиотеки
 
+- [Преподаватели и занятия](teachers/README.md)
 - [Практика и карточки для повторения](practice/README.md)
 - [Короткие ответы для врачей](answers/README.md) · 154
 - [Памятки по специальностям](guides/README.md) · 90
