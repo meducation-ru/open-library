@@ -8,7 +8,7 @@
   const topics = new Set(['otoscopy','colposcopy','hysteroscopy','spirometry','gynendo',
                           'ctg','dermoscopy','ecg','tympanometry','gynus']);
   const channels = new Set(['share','qr','feed','calendar','teacher','mail','partner',
-                            'vk','lecture','clinic','search','tilda','daily','card']);
+                            'vk','lecture','clinic','search','tilda','daily','card','yandex','google','github','other']);
   const actions = new Set(['start','explanation','complete','case_complete','course_click',
                            'retry_start','retry_complete','due_start','due_complete',
                            'share','copy','qr','card','teacher','daily','subscribe','result']);
@@ -28,9 +28,18 @@
     const internal = ref?.origin === location.origin && ref.pathname.startsWith('/open-library/');
     if (!tags.length && ['https://www.mymeducation.ru','https://mymeducation.ru'].includes(ref?.origin))
       via = 'tilda';
+    if(!tags.length && !via && ref && !internal){
+      const host=ref.hostname;
+      if(/(^|\.)yandex\.(ru|com|kz|by)$/.test(host)||host==='ya.ru')via='yandex';
+      else if(/(^|\.)google\.(ru|com|kz|by|de|co\.uk)$/.test(host))via='google';
+      else if(host==='github.com')via='github';
+      else if(/(^|\.)vk\.(com|ru)$/.test(host))via='vk';
+      else via='other';
+    }
     try {
       // Keep the original channel when following the daily prompt inside the library.
-      if (internal && (!tags.length || via === 'daily')) {
+      if ((internal || (!ref && globalThis.performance?.getEntriesByType?.('navigation')?.[0]?.type==='reload'))
+          && (!tags.length || via === 'daily')) {
         const saved = sessionStorage.getItem(key);
         if (channels.has(saved)) via = saved;
       }

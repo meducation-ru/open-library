@@ -116,3 +116,13 @@ footer a:first-child{margin-right:auto}
 .other-format a{display:block;padding:14px 17px;border:1px solid var(--line);border-radius:12px;line-height:1.45}
 .other-format a:hover,.other-format a:focus-visible{background:var(--pale);border-color:var(--pink)}
 @media print{.other-format a{padding:0;border:none}}
+
+.privacy-box{display:flex;align-items:center;gap:18px;margin:18px auto 0;border:1px solid var(--line);border-radius:16px;padding:16px 20px;background:#fbf9fa;font-size:15px;line-height:1.42}
+.privacy-box p{margin:3px 0 5px;color:var(--gray)}
+.privacy-box summary,#privacy-manage{color:var(--pink);cursor:pointer}
+.privacy-actions{display:flex;gap:9px;flex-shrink:0}
+.privacy-actions button{background:white;color:var(--ink);font-weight:550;border:1px solid #cbbec6;padding:10px 15px;min-height:43px;border-radius:11px}
+.privacy-actions button:hover{color:var(--pink);border-color:var(--pink)}
+.privacy-box [role=status]:empty{display:none}
+@media(max-width:860px){.privacy-box{align-items:stretch;flex-direction:column;padding:13px;gap:10px;font-size:14px}.privacy-actions{flex-wrap:wrap}.privacy-actions button{flex:1 auto;font-size:14px;padding:9px}}
+@media print{.privacy-box,#privacy-manage{display:none!important}}
