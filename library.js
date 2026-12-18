@@ -31,15 +31,32 @@ if (input) {
     const prefix = word.replace(/(иями|ами|ями|ого|его|ому|ему|ыми|ими|ая|яя|ой|ей|ый|ий|ое|ее|ую|юю|ые|ие|ах|ях|ов|ев|ом|ем|ым|им|ых|их|ам|ям|а|я|ы|и|о|е|у|ю|ь)$/, '');
     return prefix.length < 4 ? word : prefix;
   }
+  // Form names and familiar abbreviations. Keep the original title for ranking.
+  const aliases = new Map();
+  for(const words of [
+    'тренажер тренажеры тренировка симулятор тест квиз упражнения задачи задания',
+    'фото снимок снимки фотоизображение фотография фотографии изображение изображения кадры',
+    'узи эхография ультразвук', 'экг электрокардиограмма электрокардиография ecg ekg',
+    'ктг кардиотокография кардиотокограмма ctg','отоскопия отлскопия отоскоп',
+    'тимпанометрия тимпанограмма импедансометрия','спирометрия спирография спирограмма фвд',
+    'гинекология гинеколог гинеколога','преподаватель преподаватели лектор автор спикер'
+  ]){
+    const [first,...others]=words.split(' ');
+    for(const word of [first,...others]) aliases.set(stem(word),stem(first));
+  }
+  const token=word=>aliases.get(stem(word))||stem(word);
   const result = document.getElementById('result');
   const filters = document.querySelector('.filters');
   let kind = '';
   const loadIndex = file => fetch(new URL(file, location.href)).then(r => r.json());
   Promise.all([loadIndex('search.json'), loadIndex('directory.json').catch(() => [])]).then(groups => {
     const items = groups.flat();
-    const rows = items.map(x=>({...x,key:clean(x.title+' '+x.area+' '+x.text+' '+x.kind)}));
+    const rows = items.map(x=>{
+      const text=clean(x.title+' '+x.area+' '+x.text+' '+x.kind);
+      return {...x,key:text+' '+text.split(' ').map(token).join(' ')};
+    });
     function match() {
-      const words = clean(input.value).split(' ').filter(w=>w && !skip.has(w)).map(stem);
+      const words = clean(input.value).split(' ').filter(w=>w && !skip.has(w)).map(token);
       result.replaceChildren();
       filters.hidden = !input.value.trim() && !kind;
       if (!words.length && !kind) return;
@@ -48,6 +65,10 @@ if (input) {
       const hint = document.createElement('p');
       hint.textContent = hits.length ? 'Найдено материалов: '+hits.length : 'Совпадений нет. Попробуйте короткое название или выберите специальность ниже.';
       result.append(hint);
+      if(!hits.length){
+        const direct=document.createElement('a');direct.href='./practice/';
+        direct.textContent='Посмотреть все тренажёры →';result.append(direct);
+      }
       for (const hit of hits) {
         const a = document.createElement('a'), area = document.createElement('small');
         a.href = hit.url;

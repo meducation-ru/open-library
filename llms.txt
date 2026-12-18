@@ -6,6 +6,7 @@
 
 - [Практика](https://meducation-ru.github.io/open-library/practice/)
 - [Памятки в PDF](https://meducation-ru.github.io/open-library/pairs/)
+- [Преподаватели](https://meducation-ru.github.io/open-library/teachers/)
 - [Короткие ответы](https://meducation-ru.github.io/open-library/answers/)
 - [Памятки](https://meducation-ru.github.io/open-library/guides/)
 - [Специальности](https://meducation-ru.github.io/open-library/directions/)
@@ -15,6 +16,8 @@
 
 ## Акушерство и гинекология
 
+- [Как описать кольпоскопический снимок](https://meducation-ru.github.io/open-library/guides/colposcopy/)
+- [Как выбрать очный практикум по офисной гистероскопии](https://meducation-ru.github.io/open-library/guides/workshop/)
 - [Нужно ли сдавать половые гормоны при обильных менструациях?](https://meducation-ru.github.io/open-library/answers/obgyn/heavy-periods-hormones/)
 - [Обильные менструации. С каких анализов начать обследование](https://meducation-ru.github.io/open-library/guides/obgyn/heavy-periods-hormones/)
 - [Обильные менструации. Как описать влияние кровотечения на повседневную жизнь](https://meducation-ru.github.io/open-library/guides/obgyn/menstrual-impact/)
@@ -24,8 +27,12 @@
 - [Можно ли поставить диагноз бактериального вагиноза по результату ПАП-теста?](https://meducation-ru.github.io/open-library/answers/obgyn/pap-test-vaginosis/)
 - [Исключает ли отрицательная микроскопия мазка вульвовагинальный кандидоз?](https://meducation-ru.github.io/open-library/answers/obgyn/candida-negative-microscopy/)
 - [Кольпоскопия](https://meducation-ru.github.io/open-library/practice/colposcopy/)
-- [Офисная гистероскопия](https://meducation-ru.github.io/open-library/practice/hysteroscopy/)
+- [Гистероскопия](https://meducation-ru.github.io/open-library/practice/hysteroscopy/)
 - [Гинекологическая эндокринология](https://meducation-ru.github.io/open-library/practice/gynendo/)
+- [Кардиотокография (КТГ)](https://meducation-ru.github.io/open-library/practice/ctg/)
+- [Юлия Глоба](https://meducation-ru.github.io/open-library/teachers/globa/)
+- [Анастасия Дегтева](https://meducation-ru.github.io/open-library/teachers/degteva/)
+- [Анастасия Минаева](https://meducation-ru.github.io/open-library/teachers/minaeva/)
 
 ## Аллергология и иммунология
 
@@ -81,6 +88,7 @@
 - [Бывает ли псориаз в кожных складках без выраженного шелушения?](https://meducation-ru.github.io/open-library/answers/dermatology/flexural-psoriasis/)
 - [Можно ли назначить противогрибковые таблетки только по внешнему виду ногтя?](https://meducation-ru.github.io/open-library/answers/dermatology/onychomycosis-confirmation/)
 - [Нужен ли антибиотик при мокнутии и корках на фоне экземы?](https://meducation-ru.github.io/open-library/answers/dermatology/eczema-crusting-antibiotics/)
+- [Дерматоскопия](https://meducation-ru.github.io/open-library/practice/dermoscopy/)
 
 ## Диетология
 
@@ -103,6 +111,7 @@
 - [Исключает ли нормальная ЭКГ пароксизмальную фибрилляцию предсердий?](https://meducation-ru.github.io/open-library/answers/cardiology/normal-ecg-af/)
 - [На какой руке измерять давление при первом обследовании по поводу гипертензии?](https://meducation-ru.github.io/open-library/answers/cardiology/pressure-both-arms/)
 - [Что делать, если при вставании кружится голова, но измерения сидя и стоя не выявили падения давления?](https://meducation-ru.github.io/open-library/answers/cardiology/dizziness-on-standing/)
+- [Электрокардиография (ЭКГ)](https://meducation-ru.github.io/open-library/practice/ecg/)
 
 ## Медицинская коммуникация
 
@@ -161,6 +170,7 @@
 
 ## Оториноларингология
 
+- [Как тренироваться описывать отоскопические изображения](https://meducation-ru.github.io/open-library/guides/otoscopy/)
 - [У взрослого внезапно снизился слух. Можно ли ждать плановой аудиометрии?](https://meducation-ru.github.io/open-library/answers/ent/sudden-hearing-loss/)
 - [Внезапная потеря слуха у взрослого. Как выбрать срочность направления](https://meducation-ru.github.io/open-library/guides/ent/sudden-hearing-loss/)
 - [Что спросить у взрослого, который слышит речь, но плохо разбирает слова в шуме](https://meducation-ru.github.io/open-library/guides/ent/speech-in-noise/)
@@ -174,6 +184,8 @@
 - [Когда после острого среднего отита у ребёнка нужно проверить, осталась ли жидкость за барабанной перепонкой?](https://meducation-ru.github.io/open-library/answers/ent/otitis-hearing-follow-up/)
 - [Когда у ребёнка с отитом нужно заподозрить мастоидит?](https://meducation-ru.github.io/open-library/answers/ent/otitis-mastoiditis-signs/)
 - [Отоскопия](https://meducation-ru.github.io/open-library/practice/otoscopy/)
+- [Тимпанометрия](https://meducation-ru.github.io/open-library/practice/tympanometry/)
+- [Лиана Рагонина](https://meducation-ru.github.io/open-library/teachers/ragonina/)
 
 ## Офтальмология
 
@@ -210,6 +222,7 @@
 
 ## Пульмонология
 
+- [Как тренироваться писать заключение по спирометрии](https://meducation-ru.github.io/open-library/guides/spirometry/)
 - [Достаточно ли взрослому с астмой одного сальбутамола по потребности?](https://meducation-ru.github.io/open-library/answers/pulmonology/salbutamol-alone/)
 - [Пациент с астмой пользуется только сальбутамолом. Что пересмотреть](https://meducation-ru.github.io/open-library/guides/pulmonology/salbutamol-alone/)
 - [Как сравнить одышку при ходьбе на повторных визитах пациента с ХОБЛ](https://meducation-ru.github.io/open-library/guides/pulmonology/breathlessness-walk/)
@@ -219,6 +232,7 @@
 - [Можно ли исключить бронхиальную астму, если на приёме у взрослого нет хрипов?](https://meducation-ru.github.io/open-library/answers/pulmonology/asthma-no-wheeze/)
 - [Что проверить перед усилением терапии, если астма плохо контролируется?](https://meducation-ru.github.io/open-library/answers/pulmonology/asthma-inhaler-check/)
 - [Спирометрия](https://meducation-ru.github.io/open-library/practice/spirometry/)
+- [Яна Исаева](https://meducation-ru.github.io/open-library/teachers/isaeva/)
 
 ## Реабилитация
 
@@ -296,6 +310,8 @@
 - [Нужно ли наполнять мочевой пузырь перед УЗИ малого таза у женщин?](https://meducation-ru.github.io/open-library/answers/ultrasound/pelvic-scan-preparation/)
 - [Какое исследование назначить первым при подозрении на почечную колику у беременной?](https://meducation-ru.github.io/open-library/answers/ultrasound/pregnancy-renal-colic/)
 - [Можно ли исключить камень общего жёлчного протока по отрицательному результату УЗИ?](https://meducation-ru.github.io/open-library/answers/ultrasound/bile-duct-stone-negative-scan/)
+- [УЗИ в гинекологии](https://meducation-ru.github.io/open-library/practice/gynus/)
+- [Анастасия Петренко](https://meducation-ru.github.io/open-library/teachers/petrenko/)
 
 ## Урология
 
@@ -354,9 +370,5 @@
 
 ## Самостоятельное обучение
 
-- [Как тренироваться описывать отоскопические изображения](https://meducation-ru.github.io/open-library/guides/otoscopy/)
-- [Как описать кольпоскопический снимок](https://meducation-ru.github.io/open-library/guides/colposcopy/)
-- [Как тренироваться писать заключение по спирометрии](https://meducation-ru.github.io/open-library/guides/spirometry/)
-- [Как выбрать очный практикум по офисной гистероскопии](https://meducation-ru.github.io/open-library/guides/workshop/)
 - [Как превратить лекцию в задание для самопроверки](https://meducation-ru.github.io/open-library/guides/lecture/)
 - [Как получить конкретную обратную связь по учебной консультации](https://meducation-ru.github.io/open-library/guides/feedback/)
