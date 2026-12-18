@@ -24,6 +24,10 @@
 - [Обильные менструации. Как описать влияние кровотечения на повседневную жизнь](../guides/obgyn/menstrual-impact.md)
 - [Как разобрать дневник тазовой боли при подозрении на эндометриоз](../guides/obgyn/pelvic-pain-diary.md)
 
+[Практика. Офисная гистероскопия](../practice/hysteroscopy.md)
+
+[Практика. Гинекологическая эндокринология](../practice/gynendo.md)
+
 **[Амбулаторная гинекология](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ambulatornaya-ginekologiya)**
 
 Курс посвящён вопросам, с которыми пациентки обращаются к гинекологу на амбулаторном приёме.
@@ -320,6 +324,8 @@
 - [Что спросить у взрослого, который слышит речь, но плохо разбирает слова в шуме](../guides/ent/speech-in-noise.md)
 - [Как оценить влияние шума в ушах на сон и повседневные дела](../guides/ent/tinnitus-impact.md)
 
+[Практика. Отоскопия](../practice/otoscopy.md)
+
 **[Основы оториноларингологии](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/osnovy-otorinolaringologii)**
 
 Курс знакомит с заболеваниями уха, носа и гортани в практике ЛОР-врача.
@@ -411,6 +417,8 @@
 - [Пациент с астмой пользуется только сальбутамолом. Что пересмотреть](../guides/pulmonology/salbutamol-alone.md)
 - [Как сравнить одышку при ходьбе на повторных визитах пациента с ХОБЛ](../guides/pulmonology/breathlessness-walk.md)
 - [Как записать результат проверки техники ингаляции при астме](../guides/pulmonology/inhaler-review.md)
+
+[Практика. Спирометрия](../practice/spirometry.md)
 
 **[Спирометрия в пульмонологии](https://www.mymeducation.ru/kursy-dlya-vrachey/pulmonologiya/spirometriya)**
 
