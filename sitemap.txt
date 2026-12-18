@@ -164,6 +164,7 @@ https://meducation-ru.github.io/open-library/guides/allergy/food-reaction-child/
 https://meducation-ru.github.io/open-library/guides/cardiology/atrial-fibrillation-aspirin/
 https://meducation-ru.github.io/open-library/guides/cardiology/holter-symptom-log/
 https://meducation-ru.github.io/open-library/guides/cardiology/home-pressure-log/
+https://meducation-ru.github.io/open-library/guides/colposcopy/
 https://meducation-ru.github.io/open-library/guides/communication/absolute-risk/
 https://meducation-ru.github.io/open-library/guides/communication/teach-back/
 https://meducation-ru.github.io/open-library/guides/communication/time-to-decide/
@@ -256,6 +257,7 @@ https://meducation-ru.github.io/open-library/guides/workshop/
 https://meducation-ru.github.io/open-library/lectures/
 https://meducation-ru.github.io/open-library/pairs/
 https://meducation-ru.github.io/open-library/practice/
+https://meducation-ru.github.io/open-library/practice/colposcopy/
 https://meducation-ru.github.io/open-library/practice/gynendo/
 https://meducation-ru.github.io/open-library/practice/hysteroscopy/
 https://meducation-ru.github.io/open-library/practice/otoscopy/

@@ -89,7 +89,13 @@
         radio.disabled = false;
         radio.parentNode.classList.remove('correct','wrong');
       }
-      if (focus) active.querySelector('h2').focus();
+      if (focus) {
+        active.querySelector('h2').focus({preventScroll:true});
+        // Align the next task after the previous explanation has collapsed.
+        requestAnimationFrame(() => {
+          if (!active.hidden) tracker.scrollIntoView({block:'start'});
+        });
+      }
     }
     for (const [i, task] of all.entries()) {
       const check = task.querySelector('.check');
