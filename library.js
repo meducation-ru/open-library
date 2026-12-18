@@ -32,13 +32,18 @@ if (input) {
     return prefix.length < 4 ? word : prefix;
   }
   const result = document.getElementById('result');
-  fetch(new URL('search.json', url)).then(r => r.json()).then(items => {
-    const rows = items.map(x=>({...x,key:clean(x.title+' '+x.area+' '+x.text)}));
+  const filters = document.querySelector('.filters');
+  let kind = '';
+  const loadIndex = file => fetch(new URL(file, location.href)).then(r => r.json());
+  Promise.all([loadIndex('search.json'), loadIndex('directory.json').catch(() => [])]).then(groups => {
+    const items = groups.flat();
+    const rows = items.map(x=>({...x,key:clean(x.title+' '+x.area+' '+x.text+' '+x.kind)}));
     function match() {
       const words = clean(input.value).split(' ').filter(w=>w && !skip.has(w)).map(stem);
       result.replaceChildren();
-      if (!words.length) return;
-      const hits = rows.filter(r => words.every(w => topicMatches(w, r.area === 'Оториноларингология', r.key)))
+      filters.hidden = !input.value.trim() && !kind;
+      if (!words.length && !kind) return;
+      const hits = rows.filter(r => (!kind || r.kind === kind) && words.every(w => topicMatches(w, r.area === 'Оториноларингология', r.key)))
         .sort((a,b) => words.filter(w=>clean(b.title).includes(w)).length - words.filter(w=>clean(a.title).includes(w)).length);
       const hint = document.createElement('p');
       hint.textContent = hits.length ? 'Найдено материалов: '+hits.length : 'Совпадений нет. Попробуйте короткое название или выберите специальность ниже.';
@@ -46,12 +51,28 @@ if (input) {
       for (const hit of hits) {
         const a = document.createElement('a'), area = document.createElement('small');
         a.href = hit.url;
+        if (hit.kind === 'Программа' || hit.kind === 'Бесплатная лекция') {
+          const target = new URL(hit.url);
+          target.search = new URLSearchParams({utm_source:'meducation_library', utm_medium:'referral',
+            utm_campaign:'education', utm_content:'search-'+target.pathname.split('/').pop()});
+          a.href = target.href;
+        }
         area.textContent = hit.area+' · '+hit.kind;
         a.append(area,document.createTextNode(hit.title));
         result.append(a);
       }
     }
-    input.oninput = match;
+    function setKind(next) {
+      kind = next;
+      for (const button of filters.children) button.setAttribute('aria-pressed', String(button.dataset.kind === kind));
+      match();
+    }
+    filters.onclick = event => {
+      if (event.target.matches('button')) setKind(event.target.dataset.kind);
+    };
+    input.oninput = () => setKind(input.value.trim() ? kind : '');
+    input.onfocus = () => {filters.hidden = false;};
+    setKind('');
     document.getElementById('find').hidden = false;
     match();
   }).catch(()=>{document.getElementById('find').hidden=true;});

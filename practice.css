@@ -1,0 +1,72 @@
+/* Практика использует палитру и типографику библиотеки. */
+nav{column-gap:18px}
+nav a{white-space:nowrap}
+.filters,.row,.related,.tracker,.tile-top,.continue{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.filters{gap:7px;margin:14px 0}
+.filters button,.action.light{border:1px solid var(--line);border-radius:22px;padding:7px 13px;font-size:15px;background:#fff;color:var(--ink)}
+.filters [aria-pressed=true],.filters button:hover,.action.light:hover{background:var(--pale);border-color:var(--pink);color:var(--pink)}
+.practice-index,.lesson{max-width:990px}
+.practice-index>p,.lesson>p{max-width:770px}
+.drill-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:25px 0}
+.drill-grid.mini{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:0}
+.drill-grid>a{display:flex;flex-direction:column;gap:12px;line-height:1.38;min-width:0;padding:23px;border:1px solid var(--line);border-radius:18px;text-decoration:none;color:var(--ink)}
+.drill-grid>a:hover{border-color:var(--pink);background:#fff9fc}
+.tile-top{justify-content:space-between;color:var(--gray);font-size:14px}
+.drill-grid strong{font-weight:600;font-size:23px;line-height:1.2;letter-spacing:-.025em}
+.drill-grid .intro{font-size:17px;color:var(--gray)}
+.drill-grid .go{margin-top:auto;color:var(--pink);font-size:16px;font-weight:550}
+.drill-grid svg{fill:none;stroke:var(--pink);stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;width:44px;height:44px;border-radius:13px;padding:8px;background:var(--pale)}
+.mini strong{font-size:clamp(17px,1.58vw,21px);margin:2px 0 10px}
+.mini>a{padding:19px}
+.action,.action.light,.try{display:inline-block;text-align:center;border-radius:12px;padding:12px 19px;font-size:16px;font-weight:600;text-decoration:none;line-height:1.4}
+.action{background:var(--pink);color:white}
+.action:hover,.try:hover{background:#940049;color:white;text-decoration:none}
+.action:disabled{background:#ebe9ea;color:#6f6970;cursor:default}
+.try{background:var(--pale);margin:0 0 24px}
+.tracker{font-size:15px;font-weight:550;color:var(--pink);margin:18px 0 10px}
+.tracker progress{flex:1;min-width:80px;width:0;height:10px;accent-color:var(--pink)}
+.task,#summary,.recall-body{border:1px solid var(--line);border-radius:20px;padding:clamp(16px,3vw,32px)}
+.task h2,#summary h2{margin:0 0 20px;font-size:clamp(23px,3vw,31px)}
+.task h2 small{display:block;font-size:15px;letter-spacing:0;color:var(--pink);margin-bottom:.5em}
+.tracker:not([hidden]) ~ .task h2 small{display:none}
+.task+.task{margin-top:16px}
+.situation:has(figure){display:grid;grid-template-columns:minmax(0, .95fr) minmax(0, 1.15fr);gap:clamp(16px,2vw,32px)}
+.situation figure{margin:0;align-self:start}
+.situation figure>a{display:block;background:#19151d;border-radius:14px}
+.situation img{display:block;width:100%;max-height:420px;object-fit:contain;border-radius:14px;cursor:zoom-in}
+.situation figcaption{font-size:13px;line-height:1.45;margin-top:9px;color:var(--gray)}
+.situation figcaption a{color:inherit}
+.task fieldset{border:none;padding:0;min-width:0;margin:0}
+.task legend{padding:0;margin-bottom:13px;line-height:1.4;font-weight:550}
+.task label{display:flex;gap:11px;align-items:flex-start;padding:12px 14px;font-size:16px;line-height:1.45;cursor:pointer;border:1px solid var(--line);border-radius:12px;margin-bottom:9px}
+.task input{margin:3px 0 0;accent-color:var(--pink);height:17px;flex:0 0 17px}
+.task label:has(:checked),.task label:has(:enabled):hover{background:var(--pale);border-color:var(--pink)}
+.task label:focus-within{outline:2px solid var(--pink)}
+.task label:has(:disabled){cursor:auto}
+.task label.correct{background:#eef9f3;border-color:#20754d;color:#155c3b}
+.task label.wrong{background:#fff5ee;border-color:#ab5631;color:#883f1f}
+.task summary,.restart,#clear-practice{cursor:pointer;color:var(--pink);font-weight:550}
+.task details{margin-top:8px}
+.task details:not([hidden]) .feedback{font-size:16px;margin-top:13px;line-height:1.5}
+.task .check{margin-top:7px}
+.row.steps{margin-block:18px}
+.restart{font-size:15px}
+#repeat{max-width:790px}
+#recall label{font-weight:550;display:block;font-size:15px}
+#deck{margin:6px 0 16px;color:var(--ink);font:inherit;font-size:16px;max-width:100%;border:1px solid #c7c3c8;background:#fff;border-radius:9px;padding:12px}
+#remaining{font-size:15px;color:var(--pink)}
+#ask{margin:.6em 0 1em;font-size:1.26em;line-height:1.32}
+#answer{font-size:17px}
+#original,.related,.continue a{font-size:16px}
+#original:not([hidden]){display:block;margin-top:20px}
+.related{margin:23px 0;justify-content:space-between}
+.continue{background:#f7f4fc;border-radius:15px;padding:18px 22px;gap:5px 20px;margin:20px 0 24px}
+.continue h2{margin:0;width:100%;font-size:18px;line-height:1.5}
+.continue a{padding:4px 0;font-weight:550}
+#progress-note{margin:20px 0}
+#progress-note button{text-decoration:underline}
+#summary p{margin-bottom:0}
+@media(max-width:1170px){.drill-grid.mini{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.situation:has(figure){grid-template-columns:100%}.situation figure{max-width:460px;margin:auto}.situation img{max-height:44vh}}
+@media(max-width:640px){.drill-grid,.drill-grid.mini{grid-template-columns:100%;gap:10px}.drill-grid>a{padding:18px}.mini>a{display:grid;align-items:center;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;padding:14px}.mini .tile-top{grid-row:span 2}.mini strong{margin:0}.mini .count{display:none}.mini .go{font-size:14px}.task legend{font-size:16px}.lesson .controls{margin-bottom:14px}.lesson h1{font-size:30px}.lesson>p.lead{font-size:17px}.task h2{font-size:21px;margin-bottom:14px}.steps button{width:100%}.related{gap:7px}.drill-grid strong{overflow-wrap:anywhere}}
+@media print{.try,.continue,.tracker,.steps,.related,#progress-note,.check,.row,#summary,.filters,.task details summary{display:none!important}.task[hidden],.task details[hidden],.task .feedback{display:block!important}.task details::details-content{content-visibility:visible}.task{break-inside:avoid;padding:12px}.situation img{max-height:170px}.situation:has(figure){grid-template-columns:30% 66%}.task label{padding:5px;font-size:10pt}.task input{display:none}}

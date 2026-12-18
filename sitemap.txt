@@ -255,4 +255,9 @@ https://meducation-ru.github.io/open-library/guides/urology/stone-analysis/
 https://meducation-ru.github.io/open-library/guides/workshop/
 https://meducation-ru.github.io/open-library/lectures/
 https://meducation-ru.github.io/open-library/pairs/
+https://meducation-ru.github.io/open-library/practice/
+https://meducation-ru.github.io/open-library/practice/gynendo/
+https://meducation-ru.github.io/open-library/practice/hysteroscopy/
+https://meducation-ru.github.io/open-library/practice/otoscopy/
+https://meducation-ru.github.io/open-library/practice/spirometry/
 https://meducation-ru.github.io/open-library/tools/

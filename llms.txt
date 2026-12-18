@@ -4,6 +4,7 @@
 
 ## Разделы
 
+- [Практика](https://meducation-ru.github.io/open-library/practice/)
 - [Памятки в PDF](https://meducation-ru.github.io/open-library/pairs/)
 - [Короткие ответы](https://meducation-ru.github.io/open-library/answers/)
 - [Памятки](https://meducation-ru.github.io/open-library/guides/)
@@ -22,6 +23,8 @@
 - [Сколько фолиевой кислоты принимать при планировании беременности?](https://meducation-ru.github.io/open-library/answers/obgyn/folic-acid/)
 - [Можно ли поставить диагноз бактериального вагиноза по результату ПАП-теста?](https://meducation-ru.github.io/open-library/answers/obgyn/pap-test-vaginosis/)
 - [Исключает ли отрицательная микроскопия мазка вульвовагинальный кандидоз?](https://meducation-ru.github.io/open-library/answers/obgyn/candida-negative-microscopy/)
+- [Офисная гистероскопия](https://meducation-ru.github.io/open-library/practice/hysteroscopy/)
+- [Гинекологическая эндокринология](https://meducation-ru.github.io/open-library/practice/gynendo/)
 
 ## Аллергология и иммунология
 
@@ -169,6 +172,7 @@
 - [Помогают ли сосудосуживающие капли в нос при остром среднем отите у ребёнка?](https://meducation-ru.github.io/open-library/answers/ent/otitis-nasal-decongestants/)
 - [Когда после острого среднего отита у ребёнка нужно проверить, осталась ли жидкость за барабанной перепонкой?](https://meducation-ru.github.io/open-library/answers/ent/otitis-hearing-follow-up/)
 - [Когда у ребёнка с отитом нужно заподозрить мастоидит?](https://meducation-ru.github.io/open-library/answers/ent/otitis-mastoiditis-signs/)
+- [Отоскопия](https://meducation-ru.github.io/open-library/practice/otoscopy/)
 
 ## Офтальмология
 
@@ -213,6 +217,7 @@
 - [Можно ли поставить диагноз ХОБЛ по рентгенограмме грудной клетки?](https://meducation-ru.github.io/open-library/answers/pulmonology/copd-chest-xray/)
 - [Можно ли исключить бронхиальную астму, если на приёме у взрослого нет хрипов?](https://meducation-ru.github.io/open-library/answers/pulmonology/asthma-no-wheeze/)
 - [Что проверить перед усилением терапии, если астма плохо контролируется?](https://meducation-ru.github.io/open-library/answers/pulmonology/asthma-inhaler-check/)
+- [Спирометрия](https://meducation-ru.github.io/open-library/practice/spirometry/)
 
 ## Реабилитация
 
