@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ru">
+  <title>Кольпоскопия · Задания Медюкейшн</title>
+  <author>
+    <name>Медюкейшн</name>
+  </author>
+  <id>https://meducation-ru.github.io/open-library/practice/colposcopy/feed.xml</id>
+  <link rel="self" href="https://meducation-ru.github.io/open-library/practice/colposcopy/feed.xml" type="application/atom+xml" />
+  <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/colposcopy/" type="text/html" />
+  <updated>2026-12-18T12:00:00Z</updated>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/colposcopy/case/colpo-border/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Граница участка</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/colposcopy/case/colpo-border/?via=feed" type="text/html" />
+    <summary>Сравните кадры B и C. Как на кадре C выглядит участок, на который указывает стрелка?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/colposcopy/case/colpo-pattern/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Рисунок эпителия</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/colposcopy/case/colpo-pattern/?via=feed" type="text/html" />
+    <summary>Посмотрите на светлый участок вокруг наружного зева. Какой рисунок авторы описали на границе с эктопией?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/colposcopy/case/colpo-limit/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Видимость границы</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/colposcopy/case/colpo-limit/?via=feed" type="text/html" />
+    <summary>Проследите белый участок на передней губе в сторону цервикального канала. Что можно написать о его границе со стороны канала?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/colposcopy/case/colpo-junction/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Стык эпителиев</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/colposcopy/case/colpo-junction/?via=feed" type="text/html" />
+    <summary>Авторы отдельно оценивали видимость стыка многослойного плоского и цилиндрического эпителия. Как виден стык на этом снимке?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/colposcopy/case/colpo-relief/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Рельеф поверхности</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/colposcopy/case/colpo-relief/?via=feed" type="text/html" />
+    <summary>Где расположены сосочковые разрастания и как распределяется ацетобелый эпителий?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/colposcopy/case/colpo-stages/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Один участок на разных этапах</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/colposcopy/case/colpo-stages/?via=feed" type="text/html" />
+    <summary>На каких кадрах этой серии авторы описали приподнятый ацетобелый эпителий и мозаику в трёх квадрантах?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/colposcopy/case/colpo-vessels/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Сочетание признаков</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/colposcopy/case/colpo-vessels/?via=feed" type="text/html" />
+    <summary>Это увеличенный фрагмент. Какое сочетание признаков авторы отметили в секторе, который в описании обозначили как 11 часов?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/colposcopy/case/colpo-crypts/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Детали на задней губе</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/colposcopy/case/colpo-crypts/?via=feed" type="text/html" />
+    <summary>Какие детали авторы отметили на задней губе помимо плотного ацетобелого эпителия?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/colposcopy/case/colpo-vascular/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Сосудистый рисунок</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/colposcopy/case/colpo-vascular/?via=feed" type="text/html" />
+    <summary>Как в публикации описаны сосуды в ацетобелом участке на 7 часах?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/colposcopy/case/colpo-lugol/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Сравнение двух проб</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/colposcopy/case/colpo-lugol/?via=feed" type="text/html" />
+    <summary>Сравните кадры B, C и D. Что стало отчётливо видно на кадре D после нанесения раствора Люголя?</summary>
+  </entry>
+</feed>

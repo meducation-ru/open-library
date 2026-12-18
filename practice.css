@@ -150,3 +150,99 @@ nav a{white-space:nowrap}
  .mini>a{grid-template-columns:48px minmax(0,1fr)}
 }
 @media(max-width:360px){#sections{font-size:13px}#saved-count{display:none}}
+
+/* Standalone cases, sharing and classroom presentation */
+.today,.practice-tools,.lesson-actions,.case-tools,.single-nav,.popup-head,.lecture-toolbar{
+  display:flex;align-items:center;flex-wrap:wrap;gap:12px 22px
+}
+.today{padding:22px 24px;margin-top:26px;background:var(--pale);border-radius:18px}
+.today h2{font-size:24px;margin:0 0 4px}
+.today p{font-size:16px;line-height:1.45;margin:0;color:var(--gray)}
+.today>div{flex:1 1 300px}
+.today select,.lecture-toolbar select{max-width:100%;min-width:0;padding:11px 13px;border:1px solid #c8bec5;background:white;
+  font:inherit;font-size:16px;color:var(--ink);border-radius:12px}
+.today select{flex:1 1 250px}
+.practice-tools,.case-tools,.single-nav,.practice-link{font-size:16px;line-height:1.4}
+.practice-tools,.single-nav{margin:16px 0 20px}
+.practice-tools,.lesson-actions{gap:10px}
+.practice-tools summary,.lesson-actions>*{border:1px solid var(--line);background:white;border-radius:12px;padding:10px 15px;cursor:pointer;
+  font-weight:550;text-decoration:none;color:var(--ink)}
+.lesson-actions a,.day-badge{color:var(--pink);background:var(--pale);border-color:var(--pale)}
+.lesson-actions a:before{content:"";display:inline-block;width:.55em;height:.55em;margin-right:9px;border-radius:50%;vertical-align:.08em;background:var(--pink)}
+.practice-tools summary:hover,.lesson-actions>*:hover{border-color:var(--pink);color:var(--pink)}
+.case-list[open]{flex:0 0 100%}
+.case-list ol{columns:2;padding-left:30px;font-size:16px}
+.case-list li{padding:5px 10px 5px 4px;break-inside:avoid}
+.day-badge{border-radius:9px;padding:6px 10px}
+.case-tools{border-top:1px solid var(--line);padding-top:16px;margin-top:24px;font-size:15px;gap:10px 18px}
+.case-tools button,.practice-link,.popup-close{color:var(--pink);font-weight:550}
+.case-tools button:hover,.practice-link:hover,.popup-close:hover{text-decoration:underline}
+.case-tools a,.single-nav a{text-decoration:none}
+.case-tools a:hover,.single-nav a:hover{text-decoration:underline}
+.case-tools span:empty{display:none}
+.follow{margin:20px 0;padding:16px 20px;border-radius:15px;background:#f8f7f8;font-size:16px}
+.follow summary{font-weight:600;cursor:pointer}
+.follow .row{margin:10px 0}
+.follow .fine{margin:6px 0 10px}
+.follow p{margin:16px 0 0}
+#follow:target details{outline:2px solid var(--pink)}
+body.presenting{overflow:hidden}
+.practice-popup{padding:0;border:none;border-radius:20px;width:min(94%,650px);max-height:92dvh;color:var(--ink);box-shadow:0 20px 90px #15001538}
+.practice-popup::backdrop{background:rgba(29,21,29,.68)}
+.popup-head{justify-content:space-between;padding:16px 24px;border-bottom:1px solid var(--line)}
+.popup-close{font-size:16px;min-height:36px}
+.popup-body{padding:20px 24px}
+.score-preview canvas,.qr-popup img{width:100%;display:block;border-radius:12px}
+.qr-popup{max-width:500px;text-align:center}
+.qr-popup img{max-width:310px;margin:0 auto}
+.qr-popup p{line-height:1.45;margin:12px 0 16px}
+.lecture-screen{width:96%;max-width:1720px;max-height:96dvh}
+.lecture-screen .popup-body{padding:0 2.3vw 24px;overflow:auto;max-height:calc(96dvh - 74px);background:white}
+.lecture-screen .popup-body:fullscreen{max-height:none}
+.lecture-toolbar{position:sticky;top:0;background:white;z-index:3;padding:15px 0;gap:10px;border-bottom:1px solid var(--line)}
+.lecture-toolbar select{flex:1}
+.lecture-stage{display:grid;grid-template-columns:minmax(0,1fr) clamp(200px,20vw,340px);gap:3vw;align-items:start;margin-top:22px}
+.lecture-stage aside{grid-column:2;text-align:center}
+.lecture-stage aside img{display:block;width:100%;max-width:330px;margin:auto}
+.lecture-stage aside .fine{margin:6px auto 14px;max-width:250px}
+.projector{grid-row:1;grid-column:1}
+.projector h2{font-size:clamp(23px,2vw,40px);letter-spacing:-.02em;line-height:1.25;margin:0 0 24px}
+.lecture-question:has(figure){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:1.8vw}
+.lecture-question figure{margin:0}
+.lecture-question img{width:100%;max-height:53vh;object-fit:contain;background:#19151d;border-radius:14px}
+.lecture-question figcaption,.lecture-question .zoom-label{font-size:14px;color:var(--gray);line-height:1.4}
+.lecture-question ol{margin:0;padding:0;list-style-position:inside}
+.lecture-question li,.projector .feedback{padding:12px 18px;font-size:clamp(18px,1.4vw,30px);line-height:1.35;
+  border-radius:14px;border:1px solid var(--line);margin:0 0 12px}
+.lecture-question li::marker{color:var(--pink);font-weight:bold}
+.lecture-question li.chosen,.projector .feedback{background:#ecf9f2;border-color:#7aa48a}
+.projector .feedback{margin:16px 0 0}
+.projector .feedback p{margin:8px 0}
+@media(max-width:1000px){
+ .lecture-question:has(figure){grid-template-columns:minmax(0,1fr)}
+ .lecture-toolbar select{flex-basis:40%}
+ .lecture-toolbar{position:static}
+}
+@media(max-width:680px){
+ .case-list ol{columns:1}
+ .lesson-actions,.practice-tools{gap:8px}
+ .lesson-actions>*:not([hidden]),.practice-tools summary{padding:9px 11px;font-size:14px}
+ .case-tools{gap:12px 15px}
+ .case-tools button,.case-tools a{min-height:32px;display:inline-flex;align-items:center;text-align:left}
+ .today select,.lecture-toolbar select{min-height:44px}
+ .today{padding:18px}.today select,.today .action{flex-basis:100%}
+ .practice-popup,.lecture-screen{width:96%;max-width:96%;border-radius:15px}
+ .popup-head,.popup-body{padding:14px}
+ .popup-head{gap:6px;font-size:16px}
+ .popup-head strong{max-width:65%}
+ .lecture-stage{display:flex;flex-direction:column;gap:18px}
+ .lecture-stage aside{align-self:center;order:2}
+ .lecture-stage aside img{max-width:220px}
+ .lecture-screen .popup-body{max-height:none;padding:0 14px 14px;overflow:visible}
+ .lecture-toolbar select{order:-1;flex-basis:100%}
+ .lecture-toolbar .action{font-size:15px;padding:10px 12px}
+ .lecture-question li,.projector .feedback{padding:11px 13px}
+}
+@media print{
+ .practice-tools,.today,.case-tools,.single-nav,.follow,.practice-popup{display:none!important}
+}

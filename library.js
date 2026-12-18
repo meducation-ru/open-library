@@ -15,7 +15,7 @@ if (article) {
     try {
       await navigator.clipboard.writeText(url);
       button.textContent = 'Ссылка скопирована';
-      setTimeout(() => button.textContent = 'Скопировать ссылку', 2500);
+      setTimeout(() => button.textContent = document.getElementById('session') ? 'Ссылка на тему' : 'Скопировать ссылку', 2500);
     } catch {
       window.prompt('Скопируйте адрес страницы', url);
     }

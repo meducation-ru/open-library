@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ru">
+  <title>Гинекологическая эндокринология · Задания Медюкейшн</title>
+  <author>
+    <name>Медюкейшн</name>
+  </author>
+  <id>https://meducation-ru.github.io/open-library/practice/gynendo/feed.xml</id>
+  <link rel="self" href="https://meducation-ru.github.io/open-library/practice/gynendo/feed.xml" type="application/atom+xml" />
+  <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynendo/" type="text/html" />
+  <updated>2026-12-18T12:00:00Z</updated>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-amh/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Разговор об овариальном резерве</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-amh/?via=feed" type="text/html" />
+    <summary>Пациентка спрашивает, означает ли низкий уровень антимюллерова гормона (АМГ), что самостоятельная беременность невозможна. Что можно обоснованно обсудить по этому результату?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-calendar/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Дата анализа</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-calendar/?via=feed" type="text/html" />
+    <summary>Для подтверждения овуляции пациентке назначили анализ на прогестерон. Её цикл обычно длиннее, чем предполагает календарь лаборатории. Что учесть при выборе даты?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-interpret/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Вывод по одному результату</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-interpret/?via=feed" type="text/html" />
+    <summary>В учебном примере кровь на прогестерон взяли в подходящее время. Врач написал «результат говорит в пользу овуляции, лютеиновая фаза полноценна». Что оставить в заключении по одному анализу?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-amen-test/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Аменорея. Домашний тест</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-amen-test/?via=feed" type="text/html" />
+    <summary>У пациентки прекратились менструации. Домашний тест отрицательный, но по анамнезу беременность возможна. Какое исследование поможет врачу проверить эту версию до интерпретации остальных гормональных анализов?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-amen-prolactin/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Аменорея. Результат после тренировки</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-amen-prolactin/?via=feed" type="text/html" />
+    <summary>Беременность исключили. Пациентка с аменореей сдала кровь сразу после интенсивной тренировки. Пролактин немного повышен, выделений из молочных желёз нет. Как проверить, устойчиво ли повышение?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-amen-fraction/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Аменорея. Что вошло в общий пролактин</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-amen-fraction/?via=feed" type="text/html" />
+    <summary>При повторном исследовании общий пролактин остаётся слегка повышенным. Лаборатория выявила преобладание макропролактина, мономерная фракция в пределах референса. Как прокомментировать результаты в заключении?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-sport-history/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Нагрузка и цикл. Что изменилось</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-sport-history/?via=feed" type="text/html" />
+    <summary>У бегуньи прекратились менструации, беременность исключена. Тренировочный объём вырос, но вес на приёме такой же, как в прошлом году. Какие сведения помогут понять, что происходило между визитами?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-sport-evidence/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Нагрузка и цикл. Проверка гипотезы</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-sport-evidence/?via=feed" type="text/html" />
+    <summary>В разговоре выяснилось, что на фоне усиленных тренировок пациентка ограничила питание. Беременность исключена, тиреотропный гормон и пролактин в пределах референса. Как точнее сформулировать промежуточный вывод?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-sport-recovery/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Нагрузка и цикл. Восстановление</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-sport-recovery/?via=feed" type="text/html" />
+    <summary>После обследования врач подтвердил функциональную гипоталамическую аменорею. В период восстановления менструации возобновились, но приходят нерегулярно. Пациентка спрашивает, возможно ли уже сейчас зачатие. Что ей ответить?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-pcos-pill/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Андрогены. Условия сдачи крови</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-pcos-pill/?via=feed" type="text/html" />
+    <summary>Взрослая пациентка с исходно нерегулярным циклом проходит обследование по поводу возможного синдрома поликистозных яичников (СПКЯ). На фоне комбинированного орального контрацептива свободный тестостерон в пределах референса. Что ограничивает интерпретацию?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-pcos-assay/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Андрогены. Метод измерения</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-pcos-assay/?via=feed" type="text/html" />
+    <summary>При разборе результатов обследования на СПКЯ обнаружились два заключения лабораторий с разными значениями общего тестостерона. Условия сдачи сопоставимы. Какой метод измерения общего тестостерона предпочтителен по международным рекомендациям?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-pcos-marker/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Андрогены. Дополнительный анализ</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-pcos-marker/?via=feed" type="text/html" />
+    <summary>Результаты обследования на гиперандрогению у взрослой пациентки с нерегулярным циклом неоднозначны. Она принесла результат антимюллерова гормона (АМГ) выше референса лаборатории и спрашивает, подтверждает ли один этот показатель СПКЯ.</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-poi-estradiol/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Приливы и нерегулярный цикл</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-poi-estradiol/?via=feed" type="text/html" />
+    <summary>У молодой пациентки цикл стал нерегулярным, появились приливы. Беременность исключили, эстрадиол снижен. Какую роль играет этот результат при подозрении на преждевременную недостаточность яичников (ПНЯ)?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-poi-timing/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Выбор дня для исследования ФСГ</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-poi-timing/?via=feed" type="text/html" />
+    <summary>У пациентки с приливами и нерегулярными менструациями врач проверяет гипотезу о преждевременной недостаточности яичников. Гормональные препараты она не принимает. Нужно ли в этой ситуации привязывать исследование ФСГ к конкретному дню цикла?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-poi-uncertainty/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Когда результат ФСГ оставляет сомнения</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynendo/case/gyn-poi-uncertainty/?via=feed" type="text/html" />
+    <summary>После оценки цикла и результатов ФСГ у врача остаются сомнения в преждевременной недостаточности яичников. Пациентка спрашивает, какую информацию может добавить анализ на АМГ. Как ответить?</summary>
+  </entry>
+</feed>

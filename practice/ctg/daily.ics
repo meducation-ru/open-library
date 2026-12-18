@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Meducation//Open Library//RU
+X-WR-CALNAME:Медюкейшн · Кардиотокография (КТГ
+ )
+BEGIN:VEVENT
+UID:daily-ctg@meducation-ru.github.io
+DTSTAMP:20261218T120000Z
+DTSTART:20261218T190000
+DURATION:PT5M
+RRULE:FREQ=DAILY
+TRANSP:TRANSPARENT
+SUMMARY:Кардиотокография (КТГ) · Задание дня
+DESCRIPTION:Откройте задание дня в библиотеке 
+ Медюкейшн.\nhttps://meducation-ru.github.io/open-library/practice
+ /ctg/?via=calendar#daily
+URL:https://meducation-ru.github.io/open-library/practice/ctg/?via=calendar
+ #daily
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Кардиотокография (КТГ) · Задание д
+ ня
+END:VALARM
+END:VEVENT
+END:VCALENDAR

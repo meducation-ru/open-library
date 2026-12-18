@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ru">
+  <title>Дерматоскопия · Задания Медюкейшн</title>
+  <author>
+    <name>Медюкейшн</name>
+  </author>
+  <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/feed.xml</id>
+  <link rel="self" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/feed.xml" type="application/atom+xml" />
+  <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/" type="text/html" />
+  <updated>2026-12-18T12:00:00Z</updated>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-halo/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Центр и край очага</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-halo/?via=feed" type="text/html" />
+    <summary>На каком снимке вокруг жёлтого центра с белесоватыми включениями виден выраженный геморрагический ободок?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-branch/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Как идут сосуды</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-branch/?via=feed" type="text/html" />
+    <summary>Проследите сосуд в центре среднего кадра от более крупного ствола к периферии. Как авторы назвали такой рисунок?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-contrast/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Сравнение пигментного рисунка</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-contrast/?via=feed" type="text/html" />
+    <summary>Коллега предлагает описать снимки A и C одинаково. Какое различие отмечают авторы?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-furrow/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Рисунок на акральной коже</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-furrow/?via=feed" type="text/html" />
+    <summary>Где пигментные линии соединяются поперечными перемычками и образуют решётку?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-white-lines/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Светлые детали</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-white-lines/?via=feed" type="text/html" />
+    <summary>Увеличьте средний кадр и проследите светлые элементы между волосами. Как их назвали авторы?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-change/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Один участок в динамике</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-change/?via=feed" type="text/html" />
+    <summary>Сравните только верхний ряд от a до c. Что произошло с белыми чешуйками и красным фоном к последнему осмотру?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-blotches/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Расположение тёмного пятна</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-blotches/?via=feed" type="text/html" />
+    <summary>В какой паре авторы описали эксцентричные пигментные пятна?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-cysts/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Мелкие включения</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-cysts/?via=feed" type="text/html" />
+    <summary>Рассмотрите округлые белые элементы у зелёных стрелок. Какой термин применили к ним авторы?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-nail-band/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Продольная полоса на ногте</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-nail-band/?via=feed" type="text/html" />
+    <summary>Сопоставьте полосу на ногтевой пластине на A с её увеличенным изображением на B. Как выглядит пигмент?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-spokes/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Структуры с общим центром</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-spokes/?via=feed" type="text/html" />
+    <summary>Рассмотрите отмеченные участки, начните с нижнего правого кадра. Как называется структура, у которой короткие лучи сходятся к одной точке?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-rainbow/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Два разных очага</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-rainbow/?via=feed" type="text/html" />
+    <summary>Сравните участок у синей стрелки на A со светлыми зонами на B. Что общего отметили авторы в этих разных очагах?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-focus/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Что попало в фокус</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-focus/?via=feed" type="text/html" />
+    <summary>На каком кадре авторы отметили бесструктурные участки вне фокуса?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-fine/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Тонкие красные линии</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-fine/?via=feed" type="text/html" />
+    <summary>Посмотрите внутрь зелёных овалов. Какой вид сосудов выделен этой разметкой?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-dots/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Мелкие пигментные элементы</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-dots/?via=feed" type="text/html" />
+    <summary>Какие элементы авторы описали на всех четырёх снимках, включая B и C?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-ridges/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Пигментное пятно на пятке</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-ridges/?via=feed" type="text/html" />
+    <summary>Вглядитесь в чередование светлых и тёмных полос на кадре B. Где, по описанию авторов, расположен пигмент?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-leaves/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Выступы по краю</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-leaves/?via=feed" type="text/html" />
+    <summary>Сравните нижний край на среднем снимке с участком у синего треугольника справа. С чем авторы сравнили форму выступов?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-centre/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Цвет в центре очага</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-centre/?via=feed" type="text/html" />
+    <summary>Как авторы описали цвет структур в центре, если мысленно убрать пересекающие их волосы?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-nail-edge/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Пигмент у основания ногтя</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-nail-edge/?via=feed" type="text/html" />
+    <summary>Какое наблюдение относится и к самой пластине, и к коже у её основания?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-ovoid/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Серо-голубые участки</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-ovoid/?via=feed" type="text/html" />
+    <summary>Начните с правого нижнего снимка. Как в статье названы крупные серо-голубые элементы у синих стрелок?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-combination/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Одна разметка на двух снимках</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/dermoscopy/case/derm-combination/?via=feed" type="text/html" />
+    <summary>Какой общий признак авторы выделили красными треугольниками на обоих снимках?</summary>
+  </entry>
+</feed>

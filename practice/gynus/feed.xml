@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ru">
+  <title>УЗИ в гинекологии · Задания Медюкейшн</title>
+  <author>
+    <name>Медюкейшн</name>
+  </author>
+  <id>https://meducation-ru.github.io/open-library/practice/gynus/feed.xml</id>
+  <link rel="self" href="https://meducation-ru.github.io/open-library/practice/gynus/feed.xml" type="application/atom+xml" />
+  <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/" type="text/html" />
+  <updated>2026-12-18T12:00:00Z</updated>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-planes/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Плоскости измерения матки</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-planes/?via=feed" type="text/html" />
+    <summary>На левом изображении найдите отрезок Ut-H, на правом отрезок Ut-W. Какие размеры матки измерили авторы?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-cavity/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Контур полости матки</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-cavity/?via=feed" type="text/html" />
+    <summary>Проследите контур полости по обе стороны от меток. Какое образование обозначили авторы в центре кадра?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-sonohysterography/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Граница узла при соногистерографии</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-sonohysterography/?via=feed" type="text/html" />
+    <summary>Слева и в центре изображения найдите участок, который меняет форму полости. Как проходит граница между жидкостью и тканью?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-cysts/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Округлые включения в миометрии</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-cysts/?via=feed" type="text/html" />
+    <summary>Что на кадре B показано двумя стрелками? Сравните отмеченные участки со светлой зоной, на которую указывает стрелка на A.</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-shadow/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Участок за изменённым миометрием</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-shadow/?via=feed" type="text/html" />
+    <summary>Увеличьте серошкальный кадр B. Как авторы назвали рисунок чередующихся тёмных и светлых полос, которые расходятся в глубину?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-flow/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Кровоток в двух участках миометрия</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-flow/?via=feed" type="text/html" />
+    <summary>Сопоставьте стрелки на кадрах A и B. Как различается ход сосудов в верхнем участке и вокруг округлого узла внизу?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-mode/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Цветовая карта рядом с В-режимом</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-mode/?via=feed" type="text/html" />
+    <summary>Посмотрите на шкалу слева от изображения и на распределение цвета в секторе B. Что именно оценивали в этом режиме?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-septum/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Разметка перегородки на трёхмерном УЗИ</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-septum/?via=feed" type="text/html" />
+    <summary>На изображении A найдите вертикальный отрезок Z под горизонтальной линией X. Что измеряет Z в разметке авторов?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-followup/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Внутренний контур дна матки</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-followup/?via=feed" type="text/html" />
+    <summary>Сравните контрольные кадры B и D. На каком из них выступ в полость матки выражен сильнее?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-foreign/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Яркое включение в стенке матки</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-foreign/?via=feed" type="text/html" />
+    <summary>После неполного удаления ВМС авторы искали оставшийся фрагмент. Как в их описании соотносятся яркое включение и стенка матки?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-contents/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Содержимое кисты и тень</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-contents/?via=feed" type="text/html" />
+    <summary>Сравните светлый участок в верхней части образования с зоной под ним. Какая формулировка точнее передаёт описание авторов?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-calipers/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Выбор объекта для измерения</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-calipers/?via=feed" type="text/html" />
+    <summary>Что измеряли авторы короткими отрезками, концы которых расположены у внутреннего контура образования?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-vessels/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Распределение сосудов</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-vessels/?via=feed" type="text/html" />
+    <summary>Как распределены цветовые сигналы в пределах образования на этом кадре?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-projection/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Выступ в просвете кистозной части</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-projection/?via=feed" type="text/html" />
+    <summary>Какие участки авторы выделили при описании кровотока в этом образовании?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-changes/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Изменение внутреннего контура</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-changes/?via=feed" type="text/html" />
+    <summary>Сравните внутренние контуры на a и b. Как в ходе наблюдения менялось строение образования?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-focus/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Область интереса в красной рамке</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-focus/?via=feed" type="text/html" />
+    <summary>Для чего рядом с серошкальным изображением b авторы показали увеличенный фрагмент с цветовым картированием?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-adhesions/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Сопоставление УЗИ и лапароскопии</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-adhesions/?via=feed" type="text/html" />
+    <summary>Какой находке на кадре a соответствует тонкая светлая линия, отмеченная стрелками на b?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-edge/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Контур узла у стенки кишки</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-edge/?via=feed" type="text/html" />
+    <summary>Знаком «плюс» отмечен эндометриоидный узел. Какую особенность его контура авторы показывают стрелкой?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-compartments/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Два анатомических ориентира</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-compartments/?via=feed" type="text/html" />
+    <summary>Какие структуры авторы отметили знаком «плюс» и звёздочкой, чтобы показать расположение узла?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-groin/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Находка в паховой области</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/gynus/case/gynus-groin/?via=feed" type="text/html" />
+    <summary>Сравните В-режим на A с цветовым картированием на B и C. Как авторы описали эту находку при паховом эндометриозе?</summary>
+  </entry>
+</feed>

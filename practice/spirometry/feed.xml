@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ru">
+  <title>Спирометрия · Задания Медюкейшн</title>
+  <author>
+    <name>Медюкейшн</name>
+  </author>
+  <id>https://meducation-ru.github.io/open-library/practice/spirometry/feed.xml</id>
+  <link rel="self" href="https://meducation-ru.github.io/open-library/practice/spirometry/feed.xml" type="application/atom+xml" />
+  <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/spirometry/" type="text/html" />
+  <updated>2026-12-18T12:00:00Z</updated>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-01/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Ветви петли</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-01/?via=feed" type="text/html" />
+    <summary>В этой серии выдох показан выше нулевой линии потока. Где находится пик выдоха?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-02/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Сопоставление пиков</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-02/?via=feed" type="text/html" />
+    <summary>Чем различаются два манёвра?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-03/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Объём выдоха</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-03/?via=feed" type="text/html" />
+    <summary>В каком манёвре верхняя ветвь проходит дальше по оси объёма?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-04/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Объём в точке пика</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-04/?via=feed" type="text/html" />
+    <summary>На какой кривой пик приходится на меньший выдохнутый объём?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-05/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>После максимума</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-05/?via=feed" type="text/html" />
+    <summary>Как соотносятся потоки в середине выдоха?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-06/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Нижняя часть петли</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-06/?via=feed" type="text/html" />
+    <summary>Выдох изображён сверху, вдох снизу. В какой части петли заметна разница?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-07/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Форма нисходящей ветви</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-07/?via=feed" type="text/html" />
+    <summary>Как описать локальное изменение на нисходящей ветви выдоха?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-08/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Возврат к началу</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-08/?via=feed" type="text/html" />
+    <summary>Как заканчивается нижняя ветвь по отношению к началу верхней?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-09/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Верхушка петли</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-09/?via=feed" type="text/html" />
+    <summary>Какая деталь отличает верхнюю часть этой петли?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-10/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Начало выдоха</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-10/?via=feed" type="text/html" />
+    <summary>На какой записи объём в начале нарастает быстрее?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-11/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Длина записи</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-11/?via=feed" type="text/html" />
+    <summary>Какое различие видно, если проследить обе линии до конца?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-12/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Промежуточная остановка</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-12/?via=feed" type="text/html" />
+    <summary>Что происходит после первого горизонтального участка?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-13/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Конечный уровень</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-13/?via=feed" type="text/html" />
+    <summary>Как отличаются кривые к концу показанного времени?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-14/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Начало координат</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-14/?via=feed" type="text/html" />
+    <summary>Что видно до участка быстрого нарастания объёма?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-15/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Конец манёвра</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/spirometry/case/flow-15/?via=feed" type="text/html" />
+    <summary>В какой записи на правом краю ещё виден прирост объёма?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/spirometry/case/spiro-manoeuvre/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Пометка у кривой</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/spirometry/case/spiro-manoeuvre/?via=feed" type="text/html" />
+    <summary>Врач отметил кашель в первую секунду форсированного выдоха. В этой попытке получены самые высокие ОФВ₁ и ФЖЕЛ за исследование. Как разобрать результаты по стандарту ATS и ERS?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/spirometry/case/spiro-protocol/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Что подтверждает распечатка</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/spirometry/case/spiro-protocol/?via=feed" type="text/html" />
+    <summary>У вас есть только таблица итоговых показателей. В черновике написано «все попытки выполнены без технических ошибок». Как исправить эту фразу?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/spirometry/case/spiro-review/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Расхождение с разбором</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/spirometry/case/spiro-review/?via=feed" type="text/html" />
+    <summary>При разборе учебной записи вы и преподаватель указали разный ОФВ₁. На распечатке несколько попыток. Что сравнить, прежде чем переписывать заключение?</summary>
+  </entry>
+</feed>

@@ -164,6 +164,11 @@
         node('strong',num,stat);
         node('span',label,stat);
       }
+      const picture=node('button','Карточка результата',details,'action light');
+      picture.type='button';
+      picture.dataset.result=String(count-left.length);
+      picture.dataset.total=String(count);
+      picture.dataset.first=String(count-first.length);
       const issues=[...new Set([...left,...first])];
       if(issues.length) {
         node('h3','Разбор ошибок',details);
@@ -372,7 +377,7 @@
     byId('clear-practice').onclick = () => {
       if (!confirm('Удалить результаты всех заданий и отложенные вопросы в этом браузере?')) return;
       try {
-        for (const topic of [...document.querySelectorAll('[data-topic]')].map(a => a.dataset.topic).concat('cards','intervals'))
+        for (const topic of [...document.querySelectorAll('[data-topic]')].map(a => a.dataset.topic).concat('cards','intervals','visits','daily','favourite-topic'))
           localStorage.removeItem(prefix + topic);
         for (const key of Object.keys(saved)) delete saved[key];
         for (const key of Object.keys(dates)) delete dates[key];

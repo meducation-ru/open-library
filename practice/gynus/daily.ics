@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Meducation//Open Library//RU
+X-WR-CALNAME:Медюкейшн · УЗИ в гинекологии
+BEGIN:VEVENT
+UID:daily-gynus@meducation-ru.github.io
+DTSTAMP:20261218T120000Z
+DTSTART:20261218T190000
+DURATION:PT5M
+RRULE:FREQ=DAILY
+TRANSP:TRANSPARENT
+SUMMARY:УЗИ в гинекологии · Задание дня
+DESCRIPTION:Откройте задание дня в библиотеке 
+ Медюкейшн.\nhttps://meducation-ru.github.io/open-library/practice
+ /gynus/?via=calendar#daily
+URL:https://meducation-ru.github.io/open-library/practice/gynus/?via=calend
+ ar#daily
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:УЗИ в гинекологии · Задание дня
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ru">
+  <title>Электрокардиография (ЭКГ) · Задания Медюкейшн</title>
+  <author>
+    <name>Медюкейшн</name>
+  </author>
+  <id>https://meducation-ru.github.io/open-library/practice/ecg/feed.xml</id>
+  <link rel="self" href="https://meducation-ru.github.io/open-library/practice/ecg/feed.xml" type="application/atom+xml" />
+  <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/" type="text/html" />
+  <updated>2026-12-18T12:00:00Z</updated>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-01/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>От метки до метки</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-01/?via=feed" type="text/html" />
+    <summary>Цифры над верхней кривой отмечают комплексы QRS. Какой интервал между соседними метками лучше всего описывает эту запись?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-02/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Дрейф линии</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-02/?via=feed" type="text/html" />
+    <summary>Посмотрите на последние комплексы. Где заметнее всего смещение линии вниз к правому краю?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-03/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Сравнение отведений</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-03/?via=feed" type="text/html" />
+    <summary>В каком отведении легче проследить форму комплексов QRS по всей полосе?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-04/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Ранний комплекс</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-04/?via=feed" type="text/html" />
+    <summary>Какой комплекс появляется раньше, чем можно было ожидать по предыдущему интервалу, и за ним следует самый длинный промежуток?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-05/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Помеха или комплекс</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-05/?via=feed" type="text/html" />
+    <summary>В V1 видны резкие отклонения. Какое из них совпадает с ранним изменённым комплексом в MLII?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-06/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>До и после пятого комплекса</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-06/?via=feed" type="text/html" />
+    <summary>В MLII выделяется высокий пятый комплекс. Как меняются интервалы непосредственно перед ним и после него относительно первых трёх промежутков?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-07/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Повторяющиеся пары</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-07/?via=feed" type="text/html" />
+    <summary>В MLII чередуются комплексы двух форм. Какой порядок виден на всей полосе?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-08/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Заглавная F</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-08/?via=feed" type="text/html" />
+    <summary>Над кривой стоят метки экспертов MIT-BIH. Что означает заглавная F между N и V?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-09/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Проверка по второму каналу</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-09/?via=feed" type="text/html" />
+    <summary>После отметки 272 с в V1 комплексы различить трудно. В какую сторону направлены главные зубцы пятого и шестого комплексов в MLII?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-10/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Быстрая последовательность</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-10/?via=feed" type="text/html" />
+    <summary>Над комплексами стоят одинаковые метки A. Какой интервал между соседними метками ближе всего к тому, что видно на графике?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-11/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Изменение формы в V1</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-11/?via=feed" type="text/html" />
+    <summary>Где на кривой V1 маленькие зубцы сменяются заметно более высокими и широкими комплексами?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-12/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Полярность в двух каналах</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-12/?via=feed" type="text/html" />
+    <summary>В центре фрагмента среди меток L есть одна V. Как направлено самое заметное отклонение комплекса V?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-13/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Похожая форма, другой интервал</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-13/?via=feed" type="text/html" />
+    <summary>Комплексы в V1 похожи по форме. Перед каким из них интервал самый короткий?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-14/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Косая черта над кривой</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-14/?via=feed" type="text/html" />
+    <summary>Над каждым комплексом в V5 стоит знак «/». Как его читают в разметке MIT-BIH?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-15/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Строчная f</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-15/?via=feed" type="text/html" />
+    <summary>В начале полосы видна строчная f, дальше идут косые черты. Чем первый комплекс отличается по разметке?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-16/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Расстояния между метками</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-16/?via=feed" type="text/html" />
+    <summary>Верхняя кривая выглядит однотипной. Как меняются расстояния между соседними комплексами?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-17/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Метка комплекса и ритм</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-17/?via=feed" type="text/html" />
+    <summary>Над каждым комплексом стоит N, хотя интервалы заметно различаются. Что можно установить по самим буквам?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-18/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Расположение меток V</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-18/?via=feed" type="text/html" />
+    <summary>Какой рисунок образуют комплексы с меткой V на этом отрезке?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-19/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Самый длинный промежуток</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-19/?via=feed" type="text/html" />
+    <summary>Сколько примерно длится интервал между третьей и четвёртой метками?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-20/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Граница серии</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ecg/case/ecg-20/?via=feed" type="text/html" />
+    <summary>Сколько комплексов с меткой V подряд входит в серию в середине фрагмента?</summary>
+  </entry>
+</feed>

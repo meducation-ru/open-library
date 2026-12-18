@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ru">
+  <title>Гистероскопия · Задания Медюкейшн</title>
+  <author>
+    <name>Медюкейшн</name>
+  </author>
+  <id>https://meducation-ru.github.io/open-library/practice/hysteroscopy/feed.xml</id>
+  <link rel="self" href="https://meducation-ru.github.io/open-library/practice/hysteroscopy/feed.xml" type="application/atom+xml" />
+  <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/hysteroscopy/" type="text/html" />
+  <updated>2026-12-18T12:00:00Z</updated>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-attachment/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Место прикрепления полипа</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-attachment/?via=feed" type="text/html" />
+    <summary>На кадре A авторы поставили стрелки, а на B обозначили края треугольниками. Чем различаются основания полипов?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-surface/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Поверхность узла</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-surface/?via=feed" type="text/html" />
+    <summary>В статье собраны изображения субмукозных миоматозных узлов. Как описать рельеф и сосудистый рисунок на нижних кадрах?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-colour/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Окраска эндометрия</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-colour/?via=feed" type="text/html" />
+    <summary>Авторы сопоставили два осмотра. Какую особенность окраски они отметили на левом снимке?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-relief/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Рельеф и точечные изменения</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-relief/?via=feed" type="text/html" />
+    <summary>Рассмотрите нижнюю часть кадра a и светлый участок на кадре b. Как авторы описали различия?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-comparison/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Сопоставление с УЗИ</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-comparison/?via=feed" type="text/html" />
+    <summary>В нижнем ряду слева красной линией отмечены полипы. Какой кадр показывает ту же полость при гистероскопии после их удаления?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-septum/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Срединная структура</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-septum/?via=feed" type="text/html" />
+    <summary>Сопоставьте кадры A и B. Что на первом снимке разделяет поле на два боковых пространства?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-markers/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Ориентиры при метропластике</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-markers/?via=feed" type="text/html" />
+    <summary>Буквой S авторы отметили перегородку. На какой ориентир указывает белая стрелка?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-fragment/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Находка после удаления ВМС</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-fragment/?via=feed" type="text/html" />
+    <summary>После неполного удаления медьсодержащего внутриматочного контрацептива в полости остался фрагмент. Что именно показано на снимке?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-wall/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Связь фрагмента со стенкой</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-wall/?via=feed" type="text/html" />
+    <summary>На этом снимке показан другой случай неполного удаления ВМС. Как в публикации описано положение отмеченного фрагмента?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-strands/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Тонкие тяжи в полости</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-strands/?via=feed" type="text/html" />
+    <summary>Рассмотрите только кадр A. Какие структуры авторы выделили зелёными стрелками вокруг оставшегося фрагмента ВМС?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-scissors/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Две расходящиеся части</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-scissors/?via=feed" type="text/html" />
+    <summary>Увеличьте средний ряд и проследите, как меняется положение двух лезвий. Каким инструментом здесь пользуется хирург?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-loop/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Форма рабочего электрода</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-loop/?via=feed" type="text/html" />
+    <summary>В верхнем ряду видны две параллельные металлические части. Что становится понятно, если рассмотреть инструмент справа внизу?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-slicing/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Как меняется поверхность узла</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-slicing/?via=feed" type="text/html" />
+    <summary>Сопоставьте положение петли и отделяющийся фрагмент в этой серии. Какую технику авторы показали на рисунке?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-morcellator/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Рабочий конец у поверхности узла</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-morcellator/?via=feed" type="text/html" />
+    <summary>Какой способ удаления ткани иллюстрирует эта пара снимков, судя по форме рабочего конца и подписи к рисунку?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-fibre/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Световая метка в поле зрения</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-fibre/?via=feed" type="text/html" />
+    <summary>Какой инструмент использовали для рассечения ткани в этой серии, по описанию авторов?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-history/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Уточняющий вопрос</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-history/?via=feed" type="text/html" />
+    <summary>Пациентка пришла по поводу обильных менструаций. Какая дополнительная жалоба, по NICE, даёт повод обсудить с ней амбулаторную гистероскопию для поиска полипа или подслизистого узла?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-station/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Сколько времени у гистероскопа</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-station/?via=feed" type="text/html" />
+    <summary>В программе практикума указаны работа на биомоделях и длительность занятия. Как узнать, сколько времени вы сами будете работать с гистероскопом?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-repeat/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Повторная попытка</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/hysteroscopy/case/hyst-repeat/?via=feed" type="text/html" />
+    <summary>На биомодели вы теряете ориентиры, когда меняете направление обзора. Какой формат занятия поможет проверить, удалось ли исправить именно эту ошибку?</summary>
+  </entry>
+</feed>

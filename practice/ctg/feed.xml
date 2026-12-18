@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ru">
+  <title>Кардиотокография (КТГ) · Задания Медюкейшн</title>
+  <author>
+    <name>Медюкейшн</name>
+  </author>
+  <id>https://meducation-ru.github.io/open-library/practice/ctg/feed.xml</id>
+  <link rel="self" href="https://meducation-ru.github.io/open-library/practice/ctg/feed.xml" type="application/atom+xml" />
+  <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/" type="text/html" />
+  <updated>2026-12-18T12:00:00Z</updated>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-01/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Первое снижение</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-01/?via=feed" type="text/html" />
+    <summary>Сопоставьте кривые в начале фрагмента. Когда ЧСС плода достигает минимума между отметками 2 и 3 мин?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-02/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Разные масштабы</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-02/?via=feed" type="text/html" />
+    <summary>Что видно на верхней кривой во время подъёма нижней около отметки 15 мин?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-03/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Пики и впадины</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-03/?via=feed" type="text/html" />
+    <summary>На каком участке снижение ЧСС самое глубокое относительно соседних значений?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-04/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Ровная линия</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-04/?via=feed" type="text/html" />
+    <summary>Коллега предлагает сопоставить каждое снижение ЧСС после отметки 66 мин со схваткой. Что ограничивает такое сравнение?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-05/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Возврат после спада</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-05/?via=feed" type="text/html" />
+    <summary>Как меняется ЧСС между отметками 54 и 56 мин?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-06/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Ширина полосы колебаний</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-06/?via=feed" type="text/html" />
+    <summary>В каком окне размах колебаний ЧСС заметно больше?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-07/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Разрыв кривой</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-07/?via=feed" type="text/html" />
+    <summary>Вскоре после отметки 13 мин на верхней кривой видны короткие разрывы. Что можно записать об этом участке?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-08/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Глубина двух спадов</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-08/?via=feed" type="text/html" />
+    <summary>Сравните две выраженные впадины ЧСС вскоре после отметок 13 и 16 мин. Как соотносятся их минимумы?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-09/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Отдельный фрагмент сигнала</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-09/?via=feed" type="text/html" />
+    <summary>В районе отметки 10 мин между участками низкой ЧСС заметен короткий верхний отрезок. Почему трудно оценить переход к нему?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-10/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Какая вершина раньше</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-10/?via=feed" type="text/html" />
+    <summary>Когда верхняя кривая достигает своего максимума относительно самого высокого пика нижней кривой?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-11/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Сколько длилось снижение</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-11/?via=feed" type="text/html" />
+    <summary>Каков приблизительный промежуток от начала выраженного спада ЧСС вскоре после 51 мин до возвращения к уровню около 140 уд/мин?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-12/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Общий ход кривой</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-12/?via=feed" type="text/html" />
+    <summary>Сравните середину фрагмента с его началом и концом. В каком окне верхняя кривая проходит выше всего?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-13/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Два глубоких снижения</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-13/?via=feed" type="text/html" />
+    <summary>Сравните нижний канал в моменты двух глубоких спадов ЧСС около отметок 61 и 63 мин. Чем они различаются?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-14/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Неглубокие волны</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-14/?via=feed" type="text/html" />
+    <summary>Сколько широких волн маточной активности можно проследить на этом фрагменте, если ориентироваться на крупные подъёмы с последующим спадом?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-15/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Повторяющийся рисунок</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-15/?via=feed" type="text/html" />
+    <summary>Как меняется ЧСС вблизи трёх крупных волн нижнего канала?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-16/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Перед следующим подъёмом</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-16/?via=feed" type="text/html" />
+    <summary>Где расположено заметное снижение ЧСС около отметки 50 мин по отношению к соседним волнам маточной активности?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-17/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Край записи</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-17/?via=feed" type="text/html" />
+    <summary>Что мешает оценить полную длительность последнего спада ЧСС?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-18/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Две соседние впадины</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-18/?via=feed" type="text/html" />
+    <summary>Как выглядят последние изменения ЧСС между отметками 34 и 35 мин?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-19/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Сравнение по высоте</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-19/?via=feed" type="text/html" />
+    <summary>Какой из двух спадов ЧСС глубже, если сравнивать их с соседними участками кривой?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-20/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Изменение к концу фрагмента</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/ctg/case/ctg-20/?via=feed" type="text/html" />
+    <summary>Чем последняя минута верхней кривой отличается от первой?</summary>
+  </entry>
+</feed>

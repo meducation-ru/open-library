@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ru">
+  <title>Тимпанометрия · Задания Медюкейшн</title>
+  <author>
+    <name>Медюкейшн</name>
+  </author>
+  <id>https://meducation-ru.github.io/open-library/practice/tympanometry/feed.xml</id>
+  <link rel="self" href="https://meducation-ru.github.io/open-library/practice/tympanometry/feed.xml" type="application/atom+xml" />
+  <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/tympanometry/" type="text/html" />
+  <updated>2026-12-18T12:00:00Z</updated>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-01/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Ориентир по давлению</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-01/?via=feed" type="text/html" />
+    <summary>В какой точке относительно нулевого давления податливость наибольшая?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-02/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Смещение вершины</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-02/?via=feed" type="text/html" />
+    <summary>Как передать положение максимума на этой тимпанограмме?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-03/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Правый край записи</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-03/?via=feed" type="text/html" />
+    <summary>Коллега отметил давление пика у правого края графика. Как оценить такую разметку?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-04/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Высота при одном давлении</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-04/?via=feed" type="text/html" />
+    <summary>Какая разница между кривыми видна на одной шкале?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-05/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Сравнение двух измерений</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-05/?via=feed" type="text/html" />
+    <summary>Как переместилась вершина от А к Б?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-06/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Ширина у середины склона</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-06/?via=feed" type="text/html" />
+    <summary>Чем отличаются кривые на половине подъёма от основания до вершины?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-07/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Знак давления</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-07/?via=feed" type="text/html" />
+    <summary>В какой области находится вершина?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-08/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Различимая вершина</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-08/?via=feed" type="text/html" />
+    <summary>Для какой записи можно указать положение отчётливого пика?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-09/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Уровень отсчёта</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-09/?via=feed" type="text/html" />
+    <summary>Сравните подъём от собственного левого края каждой кривой до пика. Где он больше?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-10/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Сложный контур</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-10/?via=feed" type="text/html" />
+    <summary>Какая деталь потеряется при описании только самого высокого пика?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-11/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Обе вершины слева</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-11/?via=feed" type="text/html" />
+    <summary>У какой записи пик находится ближе к нулевому давлению?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-12/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Два параметра</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-12/?via=feed" type="text/html" />
+    <summary>Что изменилось одновременно при переходе от А к Б?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-13/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Повторная запись</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-13/?via=feed" type="text/html" />
+    <summary>Какое описание точнее всего передаёт соотношение двух кривых?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-14/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Контур возле нуля</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-14/?via=feed" type="text/html" />
+    <summary>Можно ли назвать эту линию совершенно плоской?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-15/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Край диапазона</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/tympanometry/case/tymp-15/?via=feed" type="text/html" />
+    <summary>Что мешает сопоставить оба склона на половине высоты?</summary>
+  </entry>
+</feed>

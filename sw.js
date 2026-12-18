@@ -2,9 +2,9 @@
 // Dedicated to the project path. Other sites on the same GitHub Pages origin are out of scope.
 const scope = self.registration.scope;
 const shellPrefix = 'meducation.library.shell.';
-const version = shellPrefix+'1f3b619dd6205d09';
+const version = shellPrefix+'22bd597a6f70f700';
 const copies = 'meducation.library.copy.';
-const shell=['','practice/','library.js','library.css','practice.js','practice.css','personal.js',
+const shell=['','practice/','library.js','library.css','practice.js','participate.js','acquisition.js','practice.css','personal.js',
              'logo.svg','icon.svg','app.webmanifest','icon-192.png','icon-512.png','search.json','directory.json'];
 const urls=shell.map(path=>scope+path);
 self.addEventListener('install',e=>e.waitUntil((async()=>{

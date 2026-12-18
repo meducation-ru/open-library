@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ru">
+  <title>Отоскопия · Задания Медюкейшн</title>
+  <author>
+    <name>Медюкейшн</name>
+  </author>
+  <id>https://meducation-ru.github.io/open-library/practice/otoscopy/feed.xml</id>
+  <link rel="self" href="https://meducation-ru.github.io/open-library/practice/otoscopy/feed.xml" type="application/atom+xml" />
+  <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/otoscopy/" type="text/html" />
+  <updated>2026-12-18T12:00:00Z</updated>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/otoscopy/case/oto-landmark/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Линия у слуховой косточки</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/otoscopy/case/oto-landmark/?via=feed" type="text/html" />
+    <summary>На снимке правого уха над центром перепонки видна тонкая светлая полоска. Какую структуру отметил автор на пересечении с длинной ножкой наковальни?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/otoscopy/case/oto-view/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Сторона осмотра</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/otoscopy/case/oto-view/?via=feed" type="text/html" />
+    <summary>На фотографии виден пупок барабанной перепонки. Какая подпись правильно указывает сторону осмотра и направление рукоятки от пупка к короткому отростку молоточка?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/otoscopy/case/oto-vessels/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Сосудистый рисунок</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/otoscopy/case/oto-vessels/?via=feed" type="text/html" />
+    <summary>Как описать ход тонких красных сосудов в нижней половине барабанной перепонки?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/otoscopy/case/oto-hue/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Цвет и прозрачность</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/otoscopy/case/oto-hue/?via=feed" type="text/html" />
+    <summary>Как описать цвет и прозрачность левой барабанной перепонки на этом снимке?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/otoscopy/case/oto-outline/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Форма дефекта</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/otoscopy/case/oto-outline/?via=feed" type="text/html" />
+    <summary>Найдите участок сразу под пупком перепонки левого уха. Как выглядит дефект, который описал автор?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/otoscopy/case/oto-extent/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Что осталось от перепонки</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/otoscopy/case/oto-extent/?via=feed" type="text/html" />
+    <summary>Как передать коллеге размер перфорации правой барабанной перепонки на этом снимке?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/otoscopy/case/oto-window/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Ориентир за перепонкой</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/otoscopy/case/oto-window/?via=feed" type="text/html" />
+    <summary>На снимке левого уха через обширную перфорацию видна медиальная стенка барабанной полости. Какой ориентир автор отмечает в правой нижней части кадра?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/otoscopy/case/oto-finding/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Локализация находки</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/otoscopy/case/oto-finding/?via=feed" type="text/html" />
+    <summary>Где автор снимка обнаружил вишнёво-красные грануляции, которые видны вверху кадра?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/otoscopy/case/oto-surface/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Рельеф поверхности</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/otoscopy/case/oto-surface/?via=feed" type="text/html" />
+    <summary>В нижней половине кадра видны короткие светлые полоски, расходящиеся от центра. Чем автор объясняет такой рисунок?</summary>
+  </entry>
+  <entry>
+    <id>https://meducation-ru.github.io/open-library/practice/otoscopy/case/oto-migration/</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <title>Метка в динамике</title>
+    <link rel="alternate" href="https://meducation-ru.github.io/open-library/practice/otoscopy/case/oto-migration/?via=feed" type="text/html" />
+    <summary>В начале наблюдения тёмная метка находилась в центре барабанной перепонки. Что произошло с её фрагментами к моменту съёмки?</summary>
+  </entry>
+</feed>
