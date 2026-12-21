@@ -1,0 +1,14 @@
+# Инструкция по работе с кольпоскопом
+
+[Открыть на сайте Медюкейшн](https://www.mymeducation.ru/ringoscope-free)
+
+Для просмотра лекции нужна регистрация на сайте Медюкейшн.
+
+[Раздел «Медюкейшн»](https://meducation-ru.github.io/open-library/programs/meducation/index.md)
+
+## В открытой библиотеке
+
+- [Бесплатные лекции Meducation](https://meducation-ru.github.io/open-library/lectures/)
+- [Кольпоскопия](https://meducation-ru.github.io/open-library/practice/colposcopy/)
+
+[Указатель программ](https://meducation-ru.github.io/open-library/programs/index.md)

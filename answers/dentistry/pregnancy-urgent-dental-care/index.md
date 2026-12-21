@@ -1,0 +1,31 @@
+# Нужно ли откладывать лечение корневых каналов до родов?
+
+[Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/answers/dentistry/pregnancy-urgent-dental-care/)
+
+Если зуб требует срочного лечения, беременность сама по себе не повод ждать родов. Американская стоматологическая ассоциация (ADA) считает допустимым лечение корневых каналов на любом сроке беременности.
+
+Отсрочка может осложнить лечение. По показаниям во время беременности допустимы местная анестезия и рентгенография зуба.
+
+## Источники
+
+- [Американская стоматологическая ассоциация (ADA). Стоматологическая помощь во время беременности](https://www.ada.org/resources/ada-library/oral-health-topics/pregnancy)
+
+Материал для врачей. Сверено с источниками 16 декабря 2026 года. При выборе лечения учитывайте клиническую ситуацию и действующие местные рекомендации.
+
+## Ещё по направлению
+
+- [Можно ли остановить кариес без пломбы?](https://meducation-ru.github.io/open-library/answers/dentistry/early-decay/)
+
+- [Нужно ли полоскать рот водой после чистки зубов пастой с фтором?](https://meducation-ru.github.io/open-library/answers/dentistry/fluoride-rinse/)
+
+- [Нужен ли антибиотик взрослому с болью из-за пульпита?](https://meducation-ru.github.io/open-library/answers/dentistry/pulpitis-antibiotics/)
+
+[Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
+
+[Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/dentistry/pregnancy-urgent-dental-care.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/dentistry/pregnancy-urgent-dental-care.md)
+
+**Как сослаться на материал**
+
+Медюкейшн. Нужно ли откладывать лечение корневых каналов до родов? https://meducation-ru.github.io/open-library/answers/dentistry/pregnancy-urgent-dental-care/
+
+Курсы Медюкейшн [Все направления обучения ↗](https://www.mymeducation.ru/kursy-dlya-vrachey)

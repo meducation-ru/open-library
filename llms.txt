@@ -372,3 +372,9 @@
 
 - [Как превратить лекцию в задание для самопроверки](https://meducation-ru.github.io/open-library/guides/lecture/)
 - [Как получить конкретную обратную связь по учебной консультации](https://meducation-ru.github.io/open-library/guides/feedback/)
+
+## Текстовые версии
+
+- [Каталог материалов](https://meducation-ru.github.io/open-library/knowledge/index.md)
+- [Программы обучения](https://meducation-ru.github.io/open-library/programs/index.md)
+- [Полный текст библиотеки](https://meducation-ru.github.io/open-library/llms-full.txt)

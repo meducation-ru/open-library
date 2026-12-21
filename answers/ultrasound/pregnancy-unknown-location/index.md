@@ -1,0 +1,27 @@
+# Можно ли по уровню ХГЧ определить, где находится беременность, если на УЗИ её не видно?
+
+[Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/answers/ultrasound/pregnancy-unknown-location/)
+
+[Скачать обе версии в PDF ↓](https://meducation-ru.github.io/open-library/print/ultrasound/pregnancy-unknown-location.pdf)
+
+По уровню ХГЧ нельзя определить, где расположено плодное яйцо. Если при положительном тесте на трансвагинальном УЗИ не видно ни маточной, ни внематочной беременности, нужен контроль у гинеколога. Новые или усилившиеся симптомы требуют повторной оценки. При сильной боли, обильном кровотечении или нестабильной гемодинамике требуется экстренная помощь независимо от динамики ХГЧ.
+
+[Подробная памятка. Беременность неизвестной локализации. Что указать после УЗИ и когда действовать срочно](https://meducation-ru.github.io/open-library/guides/ultrasound/pregnancy-unknown-location/)
+
+## Источники
+
+- [NICE NG126, 2026. Пункты 1.4.1, 1.6.13, разделы 1.7 и 1.8](https://www.nice.org.uk/guidance/ng126/resources/ectopic-pregnancy-and-miscarriage-diagnosis-and-initial-management-pdf-66141662244037#page=21)
+
+Материал для врачей. Текст и источники обновлены 2026-12-17. Первая публикация 2026-12-17. Учебные примеры вымышлены. Текст подготовлен с участием ИИ, пока без независимой врачебной рецензии.
+
+[Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
+
+[Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
+
+[Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/ultrasound/pregnancy-unknown-location.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/ultrasound/pregnancy-unknown-location.md)
+
+**Как сослаться на материал**
+
+Медюкейшн. Можно ли по уровню ХГЧ определить, где находится беременность, если на УЗИ её не видно? https://meducation-ru.github.io/open-library/answers/ultrasound/pregnancy-unknown-location/
+
+Курсы Медюкейшн [Все направления обучения ↗](https://www.mymeducation.ru/kursy-dlya-vrachey)
