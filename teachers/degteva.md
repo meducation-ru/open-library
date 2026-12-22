@@ -4,6 +4,10 @@
 
 Разбирает первичную аменорею на курсе по гинекологической эндокринологии и отвечает на вопросы врачей в отдельном эфире.
 
+Акушер-гинеколог. [Программа Медюкейшн](https://www.mymeducation.ru/gynecological-endocrinology)
+
+Разделы библиотеки · [Акушерство и гинекология](../directions/README.md#obgyn)
+
 ## Занятия и программы
 
 - [Разбор вопросов по гинекологической эндокринологии](https://www.mymeducation.ru/gynecological-endocrinology?utm_source=meducation_library&utm_medium=referral&utm_campaign=education&utm_content=teacher-degteva-gynendo)

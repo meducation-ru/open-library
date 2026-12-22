@@ -2,12 +2,18 @@
 
 [Все преподаватели](README.md)
 
-Дианна Геворгян · [Аномальное маточное кровотечение](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya) в Медюкейшн
+Дианна Геворгян, акушер-гинеколог.
 
-## Памятки по теме занятий
+Разделы библиотеки · [Акушерство и гинекология](../directions/README.md#obgyn)
 
-- [Нужно ли сдавать половые гормоны при обильных менструациях?](../answers/obgyn/heavy-periods-hormones.md)
-- [Обильные менструации. С каких анализов начать обследование](../guides/obgyn/heavy-periods-hormones.md)
-- [Обильные менструации. Как описать влияние кровотечения на повседневную жизнь](../guides/obgyn/menstrual-impact.md)
+## Проверенные материалы
 
-Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
+Редакция подтверждает участие преподавателя в проверке этих версий. [Независимую врачебную рецензию](../authors/README.md) редакция отмечает отдельно.
+
+- [Нужно ли сдавать половые гормоны при обильных менструациях?](../answers/obgyn/heavy-periods-hormones.md) · Короткий ответ
+- [Обильные менструации. С каких анализов начать обследование](../guides/obgyn/heavy-periods-hormones.md) · Памятка
+- [Обильные менструации. Как описать влияние кровотечения на повседневную жизнь](../guides/obgyn/menstrual-impact.md) · Памятка
+
+## Занятия и программы
+
+- [Аномальное маточное кровотечение](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya) · роль указана в программе

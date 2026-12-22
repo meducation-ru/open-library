@@ -2,10 +2,16 @@
 
 [Все преподаватели](README.md)
 
-Варвара Веретюк · [Синдром запора](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih) в Медюкейшн
+Варвара Веретюк, терапевт, гастроэнтеролог.
 
-## Памятки по теме занятий
+Разделы библиотеки · [Гастроэнтерология](../directions/README.md#gastroenterology)
 
-- [Как разобрать дневник стула при жалобе на запор](../guides/gastroenterology/bowel-diary.md)
+## Проверенные материалы
 
-Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
+Редакция подтверждает участие преподавателя в проверке этих версий. [Независимую врачебную рецензию](../authors/README.md) редакция отмечает отдельно.
+
+- [Как разобрать дневник стула при жалобе на запор](../guides/gastroenterology/bowel-diary.md) · Памятка
+
+## Занятия и программы
+
+- [Синдром запора](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih) · роль указана в программе

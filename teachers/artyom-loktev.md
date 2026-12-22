@@ -2,19 +2,19 @@
 
 [Все преподаватели](README.md)
 
-Артём Локтев · [Бактериальный цистит](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/seksualnoe-zdorovye) в Медюкейшн
+Артём Локтев, уролог.
 
-## Другие занятия
+Разделы библиотеки · [Урология](../directions/README.md#urology) · [Ультразвуковая диагностика](../directions/README.md#ultrasound)
 
-- [Урологическая патология у беременных](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/vedenie-beremennosti)
+## Проверенные материалы
 
-## Памятки по теме занятий
+Редакция подтверждает участие преподавателя в проверке этих версий. [Независимую врачебную рецензию](../authors/README.md) редакция отмечает отдельно.
 
-- [Нужен ли контрольный посев мочи после лечения цистита?](../answers/urology/culture-after-cystitis.md)
-- [После лечения цистита. Когда повторять анализы мочи](../guides/urology/culture-after-cystitis.md)
+- [Нужен ли контрольный посев мочи после лечения цистита?](../answers/urology/culture-after-cystitis.md) · Короткий ответ
+- [После лечения цистита. Когда повторять анализы мочи](../guides/urology/culture-after-cystitis.md) · Памятка
+- [Какое исследование назначить первым при подозрении на почечную колику у беременной?](../answers/ultrasound/pregnancy-renal-colic.md) · Короткий ответ · смежная тема
 
-## Памятки по смежным темам
+## Занятия и программы
 
-- [Какое исследование назначить первым при подозрении на почечную колику у беременной?](../answers/ultrasound/pregnancy-renal-colic.md)
-
-Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
+- [Бактериальный цистит](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/seksualnoe-zdorovye)
+- [Урологическая патология у беременных](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/vedenie-beremennosti) · роль указана в программе

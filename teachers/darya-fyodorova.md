@@ -2,14 +2,17 @@
 
 [Все преподаватели](README.md)
 
-Дарья Фёдорова · [Подход к пациенту с жалобами на кровоточивость](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya) в Медюкейшн
+Дарья Фёдорова, гематолог.
 
-## Памятки по теме занятий
+Разделы библиотеки · [Гематология](../directions/README.md#hematology)
 
-- [Как собрать анамнез кровоточивости перед консультацией гематолога](../guides/hematology/bleeding-history.md)
+## Проверенные материалы
 
-## Памятки по смежным темам
+Редакция подтверждает участие преподавателя в проверке этих версий. [Независимую врачебную рецензию](../authors/README.md) редакция отмечает отдельно.
 
-- [Бывает ли наследственная гемофилия у женщин?](../answers/hematology/hemophilia-women.md)
+- [Как собрать анамнез кровоточивости перед консультацией гематолога](../guides/hematology/bleeding-history.md) · Памятка
+- [Бывает ли наследственная гемофилия у женщин?](../answers/hematology/hemophilia-women.md) · Короткий ответ · смежная тема
 
-Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
+## Занятия и программы
+
+- [Подход к пациенту с жалобами на кровоточивость](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya) · роль указана в программе
