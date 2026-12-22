@@ -21,3 +21,7 @@
 - [Что записать в карте при подозрении на лекарственную аллергию?](document-drug-allergy.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/interdisciplinary/cold-vaccination/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Антонина Обласова** · [Кто главный: разграничение полномочий при решении вопроса о противопоказаниях к вакцинации](https://www.mymeducation.ru/konferencia-proprivivki)

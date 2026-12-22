@@ -21,3 +21,7 @@
 - [Можно ли заразиться раком при бытовом контакте с пациентом?](cancer-contagious.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/oncology/biopsy-after-scan/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Виктория Садовская** · [Узловой зоб](https://www.mymeducation.ru/kursy-dlya-vrachey/endokrinologiya/shchitovidnaya-zheleza)

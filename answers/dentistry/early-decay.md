@@ -21,3 +21,7 @@
 - [Нужно ли откладывать лечение корневых каналов до родов?](pregnancy-urgent-dental-care.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/dentistry/early-decay/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Камила Едиханова** · [Тактика лечения беременных на терапевтическом приеме](https://www.mymeducation.ru/dentistry-for-pregnant)

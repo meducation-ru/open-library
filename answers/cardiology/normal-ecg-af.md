@@ -21,3 +21,7 @@
 - [Что делать, если при вставании кружится голова, но измерения сидя и стоя не выявили падения давления?](dizziness-on-standing.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/cardiology/normal-ecg-af/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Руслан Рахматуллов** · [Фибрилляция предсердий у женщин и выбор терапии. Курс «Женское сердце»](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/zhenskoe-serdcze)

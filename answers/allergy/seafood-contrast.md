@@ -21,3 +21,7 @@
 - [Могут ли антигистаминные препараты повлиять на результат кожных прик-тестов?](antihistamines-prick-tests.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/allergy/seafood-contrast/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Наталья Мальцева** · [Лекарственная аллергия. Общие принципы](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)

@@ -21,3 +21,7 @@
 - [Стоит ли заменять сливочное масло кокосовым, чтобы уменьшить долю насыщенных жиров?](coconut-oil.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/nutrition/frozen-vegetables/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Валерия Ефименко** · [Овощи, фрукты, добавленный сахар в новых рекомендациях](https://www.mymeducation.ru/vebinar-dg)

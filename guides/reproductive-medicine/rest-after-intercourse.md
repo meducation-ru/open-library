@@ -35,3 +35,7 @@
 [Другие вопросы по специальностям](../../pairs/README.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/guides/reproductive-medicine/rest-after-intercourse/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Анна Смирнова** · [Стимуляция яичников для естественного зачатия: что можно, что нельзя и как избежать проблем](https://www.mymeducation.ru/ovarian-stimulation)

@@ -37,3 +37,7 @@
 [Другие вопросы по специальностям](../../pairs/README.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/guides/ophthalmology/viral-conjunctivitis/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Елизавета Редько** · [Аллергический ринит и аллергический конъюнктивит](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)

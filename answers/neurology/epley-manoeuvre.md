@@ -16,3 +16,7 @@
 [Другие вопросы по специальностям](../../pairs/README.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/neurology/epley-manoeuvre/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Ольга Чернобаева** · [Мастер-класс с использованием видеофрензеля «Обследование глазодвигательных реакций у пациента»](https://www.mymeducation.ru/konferencia-evident2026)

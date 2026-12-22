@@ -21,3 +21,7 @@
 - [Можно ли исключить камень общего жёлчного протока по отрицательному результату УЗИ?](bile-duct-stone-negative-scan.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/ultrasound/pelvic-scan-preparation/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Оксана Вялых, Татьяна Денисова** · [СПЯ. Гинекологический детектив: узнать и обезвредить. Клинический случай](https://www.mymeducation.ru/spya)

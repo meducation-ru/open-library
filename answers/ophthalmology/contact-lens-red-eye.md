@@ -25,3 +25,7 @@
 - [Когда «мушки» перед глазами требуют срочного осмотра?](new-floaters-flashes.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/ophthalmology/contact-lens-red-eye/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Влада Хасанова** · [Кто виноват в проблемах с глазом или на что обратить внимание, когда в соседнем кабинете нет офтальмолога](https://www.mymeducation.ru/konferencia-evident2026)

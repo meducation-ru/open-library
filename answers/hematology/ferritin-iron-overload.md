@@ -21,3 +21,7 @@
 - [Исключает ли нормальный ферритин дефицит железа при хроническом воспалении?](ferritin-inflammation.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/hematology/ferritin-iron-overload/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Ольга Пособнова** · [Дефицит железа и анемии у небеременных](https://www.mymeducation.ru/anemii-i-deficzit-zheleza)

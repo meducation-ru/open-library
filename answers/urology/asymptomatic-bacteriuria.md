@@ -21,3 +21,7 @@
 - [Нужно ли сокращать количество кальция в пище после обнаружения камня в почке?](stones-dietary-calcium.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/urology/asymptomatic-bacteriuria/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Яна Комиссарова** · [Инфекции мочевыводящих путей при беременности](https://www.mymeducation.ru/conf-nephrology)

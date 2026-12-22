@@ -21,3 +21,7 @@
 - [Помогает ли отказ от сахара уменьшить злокачественную опухоль?](sugar-and-cancer.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/oncology/cancer-contagious/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Татьяна Румянцева** · [ВПЧ: простые истины и новые горизонты](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/infekcii-v-ginekologii)

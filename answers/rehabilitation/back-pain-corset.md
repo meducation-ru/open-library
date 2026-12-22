@@ -21,3 +21,7 @@
 - [Как объяснить план реабилитации пациенту с афазией после инсульта?](stroke-aphasia-conversation.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/rehabilitation/back-pain-corset/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Владимир Демченко** · [Тазовая боль и поясница: есть ли связь?](https://www.mymeducation.ru/reabilitacia-tazovogo-regiona)

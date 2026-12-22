@@ -21,3 +21,7 @@
 - [Можно ли учитывать результат спирометрии, если пациент закашлялся в первую секунду выдоха?](spirometry-cough.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/functional-diagnostics/irregular-pulse-pressure/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Руслан Рахматуллов** · [Фибрилляция предсердий у женщин и выбор терапии. Курс «Женское сердце»](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/zhenskoe-serdcze)

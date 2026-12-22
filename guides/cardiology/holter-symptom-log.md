@@ -38,3 +38,7 @@
 **Ещё по этой специальности**
 
 - [Как проверить дневник давления и технику измерения плечевым тонометром](home-pressure-log.md)
+
+## Смежное занятие Медюкейшн
+
+- **Елена Калемберг** · [Аритмии и беременность](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/zhenskoe-serdcze)

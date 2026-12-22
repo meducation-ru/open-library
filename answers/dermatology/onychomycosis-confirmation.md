@@ -21,3 +21,7 @@
 - [Нужен ли антибиотик при мокнутии и корках на фоне экземы?](eczema-crusting-antibiotics.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/dermatology/onychomycosis-confirmation/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Елизавета Янкелевич** · [Взрослый «типичный» псориазник: кто он?](https://www.mymeducation.ru/kursy-dlya-vrachey/dermatologiya/psoriaz)

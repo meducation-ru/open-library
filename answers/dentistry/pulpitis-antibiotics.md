@@ -26,3 +26,7 @@
 - [Нужно ли откладывать лечение корневых каналов до родов?](pregnancy-urgent-dental-care.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/dentistry/pulpitis-antibiotics/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Шазмим Хоссаин** · [Неотложная помощь: острая боль, удаление зубов и антибиотикотерапия](https://www.mymeducation.ru/dentistry-for-pregnant)

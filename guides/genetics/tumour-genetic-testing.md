@@ -35,3 +35,7 @@
 [Другие вопросы по специальностям](../../pairs/README.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/guides/genetics/tumour-genetic-testing/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Иван Луев** · [Здоровье молочной железы](https://www.mymeducation.ru/mammologicheskij-intensiv)

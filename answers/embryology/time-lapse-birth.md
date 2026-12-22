@@ -21,3 +21,7 @@
 - [Нужно ли делать вспомогательный хетчинг перед каждым переносом эмбриона?](assisted-hatching.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/embryology/time-lapse-birth/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Наталия Надарян** · [Параметры оценки качества эмбрионов. Выбор эмбриона на перенос](https://www.mymeducation.ru/embriony)

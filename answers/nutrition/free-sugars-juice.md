@@ -21,3 +21,7 @@
 - [Стоит ли заменять сливочное масло кокосовым, чтобы уменьшить долю насыщенных жиров?](coconut-oil.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/nutrition/free-sugars-juice/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Анна Тихоненко** · [Чтение этикеток продуктов питания](https://www.mymeducation.ru/reading-labels)

@@ -36,3 +36,7 @@
 [Другие вопросы по специальностям](../../pairs/README.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/guides/communication/time-to-decide/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Анна Хасина** · [Калгари-Кембриджская модель](https://www.mymeducation.ru/communication)

@@ -21,3 +21,7 @@
 - [Исключает ли нормальный ферритин дефицит железа при хроническом воспалении?](ferritin-inflammation.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/hematology/hemophilia-women/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Дарья Фёдорова** · [Подход к пациенту с жалобами на кровоточивость](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)

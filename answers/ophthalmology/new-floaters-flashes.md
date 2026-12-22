@@ -25,3 +25,7 @@
 - [Что делать, если у пациента в контактных линзах покраснел и болит глаз?](contact-lens-red-eye.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/ophthalmology/new-floaters-flashes/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Влада Хасанова** · [Кто виноват в проблемах с глазом или на что обратить внимание, когда в соседнем кабинете нет офтальмолога](https://www.mymeducation.ru/konferencia-evident2026)

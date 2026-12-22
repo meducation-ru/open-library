@@ -38,3 +38,7 @@
 **Ещё по этой специальности**
 
 - [Как разобрать дневник мочеиспусканий у мужчины с ночными позывами](bladder-diary.md)
+
+## Смежное занятие Медюкейшн
+
+- **Татьяна Фролова** · [Питание при мочекаменной болезни](https://www.mymeducation.ru/kursy-dlya-vrachey/dietologiya/dokazatelnaya-dietologiya)

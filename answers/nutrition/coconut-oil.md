@@ -21,3 +21,7 @@
 - [Можно ли учитывать замороженные и консервированные овощи в ежедневном рационе?](frozen-vegetables.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/nutrition/coconut-oil/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Олеся Барзаева** · [Насыщенные и ненасыщенные жиры, Питание у Older Adults](https://www.mymeducation.ru/vebinar-dg)

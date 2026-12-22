@@ -23,4 +23,8 @@
 - [Нужно ли проверять эрадикацию Helicobacter pylori, если жалобы прошли?](../answers/gastroenterology/helicobacter-eradication-check.md)
 - [Как разобрать дневник стула при жалобе на запор](../guides/gastroenterology/bowel-diary.md)
 
+## Памятки по смежным темам
+
+- [Как уточнить характер стула у ребёнка, если родители говорят «ходит каждый день»](../guides/pediatrics/stool-history.md)
+
 Материалы подобраны редакцией. Статус проверки указан в каждой памятке.

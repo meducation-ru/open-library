@@ -36,3 +36,7 @@
 [Другие вопросы по специальностям](../../pairs/README.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/guides/surgery/preoperative-echo/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Этери Колесник** · [Новое в рекомендациях ESC 2026 по сердечной недостаточности](https://www.mymeducation.ru/esc-2026)

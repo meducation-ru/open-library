@@ -25,3 +25,7 @@
 - [Можно ли отменить вызов скорой помощи, если речь и сила в руке уже восстановились?](transient-stroke-symptoms.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/neurology/thunderclap-headache/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Светлана Заболотная** · [Боль у беременных. Головная боль и мигрень. Боль в спине](https://www.mymeducation.ru/pain-pregnant-women)

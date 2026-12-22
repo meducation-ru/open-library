@@ -26,3 +26,7 @@
 - [Можно ли исключить камень общего жёлчного протока по отрицательному результату УЗИ?](bile-duct-stone-negative-scan.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/ultrasound/pregnancy-renal-colic/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Артём Локтев** · [Урологическая патология у беременных](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/vedenie-beremennosti)

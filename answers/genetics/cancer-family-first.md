@@ -21,3 +21,7 @@
 - [Что означает вариант неопределённой значимости (VUS) в анализе на наследственный рак?](cancer-variant-uncertain.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/genetics/cancer-family-first/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Иван Луев** · [Здоровье молочной железы](https://www.mymeducation.ru/mammologicheskij-intensiv)

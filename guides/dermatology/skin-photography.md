@@ -38,3 +38,7 @@
 **Ещё по этой специальности**
 
 - [Как описать кожные высыпания для консультации дерматолога](lesion-description.md)
+
+## Смежное занятие Медюкейшн
+
+- **Мария Журавлёва** · [Как описывать сыпь](https://www.mymeducation.ru/kursy-dlya-vrachey/pediatriya/neochevidnaya-pediatriya)

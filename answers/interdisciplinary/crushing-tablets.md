@@ -15,3 +15,7 @@
 [Другие вопросы по специальностям](../../pairs/README.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/interdisciplinary/crushing-tablets/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Виктория Власова** · [Базовая фониатрия. Как ЛОР-врачу смотреть гортань. Оценка функции глотания](https://www.mymeducation.ru/evident2025)

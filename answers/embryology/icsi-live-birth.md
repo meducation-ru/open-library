@@ -21,3 +21,7 @@
 - [Нужно ли делать вспомогательный хетчинг перед каждым переносом эмбриона?](assisted-hatching.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/embryology/icsi-live-birth/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Сергей Ладыгин** · [Стандартизация протокола ЭКО](https://rutube.ru/video/7a1d37dd46342a61610bc9000ccffd4c/)

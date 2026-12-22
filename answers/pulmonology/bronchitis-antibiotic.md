@@ -21,3 +21,7 @@
 - [Что проверить перед усилением терапии, если астма плохо контролируется?](asthma-inhaler-check.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/pulmonology/bronchitis-antibiotic/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Яна Исаева** · [Кашель при беременности](https://www.mymeducation.ru/lungs-pregnancy)

@@ -36,3 +36,7 @@ NICE предлагает в первую очередь рассмотреть 
 [Другие вопросы по специальностям](../../pairs/README.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/guides/psychiatry/mild-depression/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Надежда Ильина** · [Депрессия и аутоагрессия при РПП: как не пропустить опасность](https://www.mymeducation.ru/kursy-dlya-vrachey/dietologiya/kurs-po-rabote-s-pishchevym-povedeniem)

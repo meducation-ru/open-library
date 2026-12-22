@@ -15,3 +15,7 @@
 [Другие вопросы по специальностям](../../pairs/README.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/embryology/freeze-all/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Анна Мгоян** · [Перенос эмбриона (техника, необходимое оснащение)](https://www.mymeducation.ru/embryo-transfer)

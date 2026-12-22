@@ -21,3 +21,7 @@
 - [Что предложить при сухости влагалища в менопаузе после лечения рака молочной железы?](menopause-dryness-after-breast-cancer.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/sexology/antidepressants-libido/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Надежда Ильина** · [Особенности консультирования пациенток с сексуальной дисфункцией: взгляд психиатра](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/seksualnoe-zdorovye)

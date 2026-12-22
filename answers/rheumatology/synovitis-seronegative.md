@@ -25,3 +25,7 @@
 - [Исключает ли нормальная мочевая кислота во время приступа подагру?](gout-urate-during-flare.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/rheumatology/synovitis-seronegative/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Валерия Король** · [Псориатический артрит: взгляд ревматолога](https://www.mymeducation.ru/kursy-dlya-vrachey/dermatologiya/psoriaz)

@@ -26,3 +26,7 @@
 - [Нужно ли прерывать грудное вскармливание на время отпаивания ребёнка при гастроэнтерите?](gastroenteritis-breastfeeding.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/pediatrics/fever-discomfort/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Екатерина Грязнова** · [Аутоиммунные заболевания ЖКТ](https://www.mymeducation.ru/konferencia-po-pediatrii)
