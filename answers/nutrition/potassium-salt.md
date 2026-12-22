@@ -16,3 +16,7 @@
 [Другие вопросы по специальностям](../../pairs/README.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/nutrition/potassium-salt/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Анастасия Михайлова** · [Питание при артериальной гипертензии и дислипидемиях](https://www.mymeducation.ru/kursy-dlya-vrachey/dietologiya/dokazatelnaya-dietologiya)

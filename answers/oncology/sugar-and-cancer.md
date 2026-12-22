@@ -21,3 +21,7 @@
 - [Можно ли заразиться раком при бытовом контакте с пациентом?](cancer-contagious.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/oncology/sugar-and-cancer/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Алина Мишарова** · [Питание при онкологии](https://www.mymeducation.ru/kursy-dlya-vrachey/dietologiya/dokazatelnaya-dietologiya)

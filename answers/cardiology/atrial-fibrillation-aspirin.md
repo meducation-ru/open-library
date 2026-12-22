@@ -16,3 +16,7 @@
 [Другие вопросы по специальностям](../../pairs/README.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/cardiology/atrial-fibrillation-aspirin/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Руслан Рахматуллов** · [Фибрилляция предсердий у женщин и выбор терапии. Курс «Женское сердце»](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/zhenskoe-serdcze)

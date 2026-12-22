@@ -21,3 +21,7 @@
 - [Что предложить при сухости влагалища в менопаузе после лечения рака молочной железы?](menopause-dryness-after-breast-cancer.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/sexology/latex-lubricant/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Анастасия Слепова** · [Навигатор по контрацепции. От презерватива до спиралей](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/seksualnoe-zdorovye)

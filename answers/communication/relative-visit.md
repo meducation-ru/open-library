@@ -21,3 +21,7 @@
 - [Как проверить, что пациент понял назначения врача?](teach-back.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/communication/relative-visit/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Галия Багдалова** · [Навыки коммуникации. Трёхсторонний диалог](https://www.mymeducation.ru/kursy-dlya-vrachey/pediatriya/neochevidnaya-pediatriya)

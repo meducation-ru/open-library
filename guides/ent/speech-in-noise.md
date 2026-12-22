@@ -38,3 +38,7 @@
 **Ещё по этой специальности**
 
 - [Как оценить влияние шума в ушах на сон и повседневные дела](tinnitus-impact.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Седа Сатуева** · [Сбор анамнеза и жалоб в сурдологии](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/surdologiya)

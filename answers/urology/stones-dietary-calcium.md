@@ -21,3 +21,7 @@
 - [Всем ли мужчинам с нарушением мочеиспускания нужна цистоскопия на первом приёме?](male-luts-cystoscopy.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/urology/stones-dietary-calcium/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Татьяна Фролова** · [Питание при мочекаменной болезни](https://www.mymeducation.ru/kursy-dlya-vrachey/dietologiya/dokazatelnaya-dietologiya)
