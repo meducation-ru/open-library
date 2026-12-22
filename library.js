@@ -167,3 +167,37 @@ if (teacherFilter) {
   teacherFilter.hidden = false;
   filterTeachers();
 }
+
+// Без JavaScript и при долгом нажатии работает обычная ссылка на раздел.
+for (const controls of document.querySelectorAll('[data-section-link]')) {
+  const link = controls.querySelector('a');
+  const status = controls.querySelector('[role="status"]');
+  const target = new URL(url);
+  target.search = '';
+  target.hash = link.hash;
+  link.textContent = 'Копировать ссылку';
+  link.setAttribute('aria-label', link.getAttribute('aria-label').replace('Ссылка', 'Скопировать ссылку'));
+  let timeout;
+  link.addEventListener('click', async event => {
+    if (event.button || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+    event.preventDefault();
+    clearTimeout(timeout);
+    status.textContent = '';
+    controls.querySelector('input')?.remove();
+    try {
+      await navigator.clipboard.writeText(target.href);
+      status.textContent = 'Скопировано';
+      timeout = setTimeout(() => { status.textContent = ''; }, 2600);
+    } catch {
+      const field = document.createElement('input');
+      field.readOnly = true;
+      field.value = target.href;
+      field.setAttribute('aria-label', 'Адрес раздела для копирования');
+      controls.append(field);
+      field.focus();
+      field.select();
+      field.setSelectionRange(0, field.value.length);
+      status.textContent = 'Выберите «Скопировать» в меню выделенного текста.';
+    }
+  });
+}

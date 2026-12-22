@@ -142,3 +142,21 @@ footer a:first-child{margin-right:auto}
 .teacher p{margin:8px 0 0}
 @media(max-width:760px){.teacher-list{grid-template-columns:1fr}#teacher-filter select{width:100%}}
 @media print{#teacher-filter{display:none!important}.teacher-list{display:block}}
+[data-section-nav].controls{display:block;margin:22px 0 0;padding:0 16px;border:1px solid var(--line);border-radius:14px;font-size:16px}
+[data-section-nav] summary{padding:12px 0;min-height:48px;cursor:pointer;color:var(--pink);font-weight:600}
+[data-section-nav] ol{margin:0 0 8px}
+[data-section-nav] li{margin:0}
+[data-section-nav] a{display:block;padding:9px 0;min-height:44px}
+.section-heading{display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;margin:2em 0 .7em}
+.section-heading :is(h2,h3){flex:1 1 17rem;margin:0;min-width:0}
+.section-heading :target,#otvet:target{background:var(--pale);box-shadow:-4px 0 var(--pink)}
+[data-section-link].controls{flex-wrap:wrap;gap:0 12px;font-size:14px;line-height:1.45;margin:0 0 14px;max-width:100%}
+.section-heading [data-section-link]{margin:0}
+[data-section-link] a{display:inline-flex;align-items:center;min-height:44px}
+[data-section-link] [role=status]:empty{display:none}
+[data-section-link] input{flex:1 0 100%;width:100%;height:44px;margin:6px 0;padding:6px 10px;border:1px solid var(--pink);border-radius:8px;font-size:16px}
+@media print{.section-heading{display:block;break-after:avoid}.section-heading :target,#otvet:target{background:none;box-shadow:none}}
+.inline-source{font-size:.86em;line-height:1.5}
+.inline-source a{font-weight:550;text-decoration:underline;text-underline-offset:.17em}
+.calculator-page .medu-calc + noscript{display:block;margin:16px 0}
+@media print{[data-section-nav],[data-section-link]{display:none!important}}

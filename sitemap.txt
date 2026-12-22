@@ -155,6 +155,10 @@ https://meducation-ru.github.io/open-library/answers/urology/male-luts-cystoscop
 https://meducation-ru.github.io/open-library/answers/urology/psa-result/
 https://meducation-ru.github.io/open-library/answers/urology/stones-dietary-calcium/
 https://meducation-ru.github.io/open-library/authors/
+https://meducation-ru.github.io/open-library/calculators/
+https://meducation-ru.github.io/open-library/calculators/bmi/
+https://meducation-ru.github.io/open-library/calculators/bsa/
+https://meducation-ru.github.io/open-library/calculators/non-hdl-cholesterol/
 https://meducation-ru.github.io/open-library/directions/
 https://meducation-ru.github.io/open-library/editorial/
 https://meducation-ru.github.io/open-library/guides/

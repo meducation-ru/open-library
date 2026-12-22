@@ -12,6 +12,13 @@
 - [Клинические вопросы для врачей. Коротко и подробно](https://meducation-ru.github.io/open-library/pairs/) · [Markdown](https://meducation-ru.github.io/open-library/pairs/index.md)
 - [Справочные инструменты evidENT для ЛОР-врача](https://meducation-ru.github.io/open-library/tools/) · [Markdown](https://meducation-ru.github.io/open-library/tools/index.md)
 
+## Калькуляторы для врачей
+
+- [Индекс массы тела (ИМТ) у взрослых](https://meducation-ru.github.io/open-library/calculators/bmi/) · [Markdown](https://meducation-ru.github.io/open-library/calculators/bmi/index.md)
+- [Площадь поверхности тела (ППТ) по Мостеллеру](https://meducation-ru.github.io/open-library/calculators/bsa/) · [Markdown](https://meducation-ru.github.io/open-library/calculators/bsa/index.md)
+- [Калькуляторы для врачей](https://meducation-ru.github.io/open-library/calculators/) · [Markdown](https://meducation-ru.github.io/open-library/calculators/index.md)
+- [Холестерин не-ЛПВП](https://meducation-ru.github.io/open-library/calculators/non-hdl-cholesterol/) · [Markdown](https://meducation-ru.github.io/open-library/calculators/non-hdl-cholesterol/index.md)
+
 ## Короткие ответы
 
 - [Могут ли антигистаминные препараты повлиять на результат кожных прик-тестов?](https://meducation-ru.github.io/open-library/answers/allergy/antihistamines-prick-tests/) · [Markdown](https://meducation-ru.github.io/open-library/answers/allergy/antihistamines-prick-tests/index.md)

@@ -4,6 +4,8 @@
 
 Ссылки открывают разделы справочника evidENT. Назначение, источники и ограничения уточняйте в самом инструменте. Для разбора снимков есть отдельная [памятка по отоскопии](https://meducation-ru.github.io/open-library/guides/otoscopy/) .
 
+[Калькуляторы Медюкейшн для врачей](https://meducation-ru.github.io/open-library/calculators/)
+
 ## Головокружение
 
 - [HINTS](https://meducation-ru.github.io/#hints)

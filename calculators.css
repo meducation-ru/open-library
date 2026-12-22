@@ -1,0 +1,138 @@
+.medu-calc .medu-calc__panel {
+  margin: 24px 0 30px;
+  padding: clamp(16px, 3.2vw, 28px);
+  border: 1px solid var(--line, #e7e3e5);
+  border-radius: 18px;
+  color: var(--ink, #262429);
+  background: #fcfafb;
+  font-size: 16px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.medu-calc .medu-calc__choice,
+.medu-calc .medu-calc__field {
+  display: flex;
+  gap: 7px;
+  min-width: 0;
+  font-weight: 600;
+}
+.medu-calc .medu-calc__choice {
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-bottom: 18px;
+}
+.medu-calc .medu-calc__fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 15px 20px;
+}
+.medu-calc .medu-calc__field {
+  flex-direction: column;
+  justify-content: space-between;
+}
+.medu-calc .medu-calc__box,
+.medu-calc .medu-calc__select {
+  display: flex;
+  align-items: center;
+  max-width: 100%;
+  border: 1px solid #a79ca2;
+  border-radius: 10px;
+  background: white;
+  font: inherit;
+  font-weight: 400;
+  color: inherit;
+}
+.medu-calc .medu-calc__select {min-height: 44px; padding: 5px 12px; cursor: pointer}
+.medu-calc .medu-calc__input {
+  min-width: 0;
+  width: 100%;
+  height: 52px;
+  padding: 0 6px 0 14px;
+  font: inherit;
+  font-size: 19px;
+  font-variant-numeric: tabular-nums;
+  border: 0;
+  background: none;
+  color: inherit;
+  outline: none;
+}
+.medu-calc .medu-calc__input::placeholder {font-size: 16px; color: #766b72; opacity: 1}
+.medu-calc .medu-calc__unit {flex: none; padding-right: 14px; color: var(--gray, #655e65)}
+.medu-calc .medu-calc__box:focus-within,
+.medu-calc .medu-calc__select:focus-visible,
+.medu-calc button:focus-visible {outline: 2px solid var(--pink, #c60065); outline-offset: 3px}
+.medu-calc .medu-calc__box:has([aria-invalid]) {border-color: #aa063b}
+.medu-calc .medu-calc__hint,
+.medu-calc .medu-calc__privacy,
+.medu-calc .medu-calc__error {
+  margin-top: 10px;
+  color: var(--gray, #655e65);
+  font-size: 15px;
+}
+.medu-calc .medu-calc__error {color: #a1063d; font-weight: 600}
+.medu-calc .medu-calc__error:empty,
+.medu-calc .medu-calc__result:empty {display: none}
+.medu-calc .medu-calc__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin-top: 20px;
+}
+.medu-calc .medu-calc__actions button {
+  min-height: 46px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 10px 19px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.medu-calc .medu-calc__actions .medu-calc__run {color: white; background: var(--pink, #c60065)}
+.medu-calc .medu-calc__actions .medu-calc__run:hover {background: #96004e}
+.medu-calc .medu-calc__actions .medu-calc__clear {background: white; border-color: #cbbec6; color: inherit}
+.medu-calc .medu-calc__actions .medu-calc__clear:hover {border-color: var(--pink, #c60065)}
+.medu-calc .medu-calc__actions .medu-calc__sample {
+  margin-left: auto;
+  padding: 8px 2px;
+  background: none;
+  color: var(--pink, #c60065);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.medu-calc .medu-calc__actions .medu-calc__sample:hover {color: #880444}
+.medu-calc .medu-calc__result {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 5px 14px;
+  margin-top: 18px;
+  border-radius: 12px;
+  padding: 16px 19px;
+  background: var(--pale, #fff3f8);
+  border: 1px solid #f1cedf;
+  font-variant-numeric: tabular-nums;
+}
+.medu-calc .medu-calc__name {grid-column: 1 / -1; font-weight: 600}
+.medu-calc .medu-calc__line {font-size: 16px; color: var(--gray, #655e65)}
+.medu-calc .medu-calc__reading {display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; line-height: 1.22}
+.medu-calc .medu-calc__value {font-size: clamp(28px, 5vw, 38px); letter-spacing: -.035em; color: var(--pink, #c60065)}
+.medu-calc .medu-calc__units {font-size: 19px; font-weight: 550}
+.medu-calc .medu-calc__privacy {margin-top: 18px; font-size: 14px}
+@media (max-width: 620px) {
+  .medu-calc .medu-calc__result {grid-template-columns: minmax(0, 1fr); padding: 13px 15px}
+  .medu-calc .medu-calc__actions {gap: 3px 8px; margin-top: 16px}
+  .medu-calc .medu-calc__actions button {padding: 9px 10px; flex: 1 auto}
+  .medu-calc .medu-calc__actions .medu-calc__sample {flex-basis: 100%; margin: 0}
+  .medu-calc .medu-calc__privacy,
+  .medu-calc .medu-calc__result {margin-top: 8px}
+}
+@media (max-width: 420px) {
+  .medu-calc .medu-calc__choice {align-items: stretch; flex-direction: column}
+  .medu-calc .medu-calc__input {padding-left: 10px}
+  .medu-calc .medu-calc__unit {padding-right: 10px}
+}
+@media print {
+  .medu-calc {display: none !important}
+}

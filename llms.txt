@@ -462,6 +462,12 @@
 - [Виктория Садовская](https://meducation-ru.github.io/open-library/teachers/viktoriya-sadovskaya/)
 - [Маргарита Самсонова](https://meducation-ru.github.io/open-library/teachers/margarita-samsonova/)
 
+## Калькуляторы
+
+- [Индекс массы тела (ИМТ) у взрослых](https://meducation-ru.github.io/open-library/calculators/bmi/)
+- [Площадь поверхности тела (ППТ) по Мостеллеру](https://meducation-ru.github.io/open-library/calculators/bsa/)
+- [Холестерин не-ЛПВП](https://meducation-ru.github.io/open-library/calculators/non-hdl-cholesterol/)
+
 ## Самостоятельное обучение
 
 - [Как превратить лекцию в задание для самопроверки](https://meducation-ru.github.io/open-library/guides/lecture/)

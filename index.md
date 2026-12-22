@@ -12,6 +12,12 @@
 
 [10 заданий **Отоскопия** К заданиям →](https://meducation-ru.github.io/open-library/practice/otoscopy/) [10 заданий **Кольпоскопия** К заданиям →](https://meducation-ru.github.io/open-library/practice/colposcopy/) [18 заданий **Гистероскопия** К заданиям →](https://meducation-ru.github.io/open-library/practice/hysteroscopy/) [18 заданий **Спирометрия** К заданиям →](https://meducation-ru.github.io/open-library/practice/spirometry/) [15 заданий **Гинекологическая эндокринология** К заданиям →](https://meducation-ru.github.io/open-library/practice/gynendo/) [20 заданий **КТГ** К заданиям →](https://meducation-ru.github.io/open-library/practice/ctg/) [20 заданий **Дерматоскопия** К заданиям →](https://meducation-ru.github.io/open-library/practice/dermoscopy/) [20 заданий **ЭКГ** К заданиям →](https://meducation-ru.github.io/open-library/practice/ecg/) [15 заданий **Тимпанометрия** К заданиям →](https://meducation-ru.github.io/open-library/practice/tympanometry/) [20 заданий **УЗИ в гинекологии** К заданиям →](https://meducation-ru.github.io/open-library/practice/gynus/)
 
+## Калькуляторы
+
+[Все расчёты →](https://meducation-ru.github.io/open-library/calculators/)
+
+[Индекс массы тела](https://meducation-ru.github.io/open-library/calculators/bmi/) [Площадь поверхности тела](https://meducation-ru.github.io/open-library/calculators/bsa/) [Холестерин не-ЛПВП](https://meducation-ru.github.io/open-library/calculators/non-hdl-cholesterol/)
+
 ## Избранное
 
 **Как установить библиотеку на телефон**
