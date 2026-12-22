@@ -38,6 +38,10 @@
 
 - [Как уточнить характер стула у ребёнка, если родители говорят «ходит каждый день»](https://meducation-ru.github.io/open-library/guides/pediatrics/stool-history/)
 
+- [Как сверить лекарства после выписки, если списки расходятся](https://meducation-ru.github.io/open-library/guides/internal-medicine/medication-reconciliation/)
+
+- [Нужно ли вносить безрецептурные препараты в список лекарств при госпитализации?](https://meducation-ru.github.io/open-library/answers/interdisciplinary/reconcile-medicines/)
+
 Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/teachers/yuliya-khabarova.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/teachers/yuliya-khabarova.md)

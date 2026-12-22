@@ -46,7 +46,11 @@
 
 - **[Татьяна Фролова](https://meducation-ru.github.io/open-library/teachers/tatyana-frolova/)** · [Питание при мочекаменной болезни](https://www.mymeducation.ru/kursy-dlya-vrachey/dietologiya/dokazatelnaya-dietologiya)
 
-Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+Памятку подготовила редакция.
+
+**Проверено врачом** · Татьяна Фролова
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

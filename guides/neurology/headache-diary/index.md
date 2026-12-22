@@ -47,6 +47,10 @@
 
 - **[Кирилл Скоробогатых](https://meducation-ru.github.io/open-library/teachers/kirill-skorobogatykh/)** · [Головные боли у женщин](https://www.mymeducation.ru/extra)
 
+**Проверено врачом** · Кирилл Скоробогатых
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/neurology/headache-diary.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/neurology/headache-diary.md)

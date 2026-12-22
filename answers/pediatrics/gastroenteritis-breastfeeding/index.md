@@ -28,6 +28,10 @@
 
 - **[Алена Чубарова](https://meducation-ru.github.io/open-library/teachers/alena-chubarova/)** · [Регидратация и инфузионная терапия при кишечных инфекциях у детей](https://www.mymeducation.ru/pediatrics_knowledge)
 
+**Проверено врачом** · Алена Чубарова
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/pediatrics/gastroenteritis-breastfeeding.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/pediatrics/gastroenteritis-breastfeeding.md)

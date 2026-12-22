@@ -46,6 +46,10 @@
 
 - **[Анна Смирнова](https://meducation-ru.github.io/open-library/teachers/anna-smirnova/)** · [Причины и диагностика бесплодия](https://www.mymeducation.ru/kursy-dlya-vrachey/reproduktologiya/besplodie)
 
+**Проверено врачом** · Анна Смирнова
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/reproductive-medicine/fertility-timeline.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/reproductive-medicine/fertility-timeline.md)

@@ -24,7 +24,11 @@
 
 - **[Татьяна Румянцева](https://meducation-ru.github.io/open-library/teachers/tatyana-rumyantseva/)** · [ВПЧ: простые истины и новые горизонты](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/infekcii-v-ginekologii)
 
-Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+Памятку подготовила редакция.
+
+**Проверено врачом** · Татьяна Румянцева
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

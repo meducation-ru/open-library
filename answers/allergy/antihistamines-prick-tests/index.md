@@ -26,6 +26,10 @@
 
 - **[Татьяна Дзядук](https://meducation-ru.github.io/open-library/teachers/tatyana-dzyaduk/)** · [Алгоритм аллергообследования](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
 
+**Проверено врачом** · Татьяна Дзядук
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/allergy/antihistamines-prick-tests.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/allergy/antihistamines-prick-tests.md)

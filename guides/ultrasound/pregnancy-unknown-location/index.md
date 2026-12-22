@@ -42,6 +42,10 @@
 
 - **[Екатерина Андреева](https://meducation-ru.github.io/open-library/teachers/ekaterina-andreeva/)** · [Эктопическая беременность: где искать и когда можно сказать «нашёл». Ультразвуковая анатомия, алгоритм поиска и диагностическая уверенность](https://www.mymeducation.ru/ectopic-pregnancy)
 
+**Проверено врачами** · Оксана Богдашевская, Екатерина Андреева
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/ultrasound/pregnancy-unknown-location.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/ultrasound/pregnancy-unknown-location.md)

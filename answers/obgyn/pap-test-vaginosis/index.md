@@ -24,6 +24,10 @@
 
 - **[Полина Шадрова](https://meducation-ru.github.io/open-library/teachers/polina-shadrova/)** · [Бактериальный вагиноз](https://www.mymeducation.ru/bacterial-vaginosis)
 
+**Проверено врачом** · Полина Шадрова
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/obgyn/pap-test-vaginosis.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/obgyn/pap-test-vaginosis.md)

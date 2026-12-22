@@ -44,6 +44,10 @@
 
 врач ультразвуковой диагностики
 
+## [Ильдар Валиуллин](https://meducation-ru.github.io/open-library/teachers/ildar-valiullin/)
+
+Тренировочные перекусы
+
 ## [Варвара Веретюк](https://meducation-ru.github.io/open-library/teachers/varvara-veretyuk/)
 
 Синдром запора
@@ -224,6 +228,10 @@
 
 гинеколог
 
+## [Олеся Набокова](https://meducation-ru.github.io/open-library/teachers/olesya-nabokova/)
+
+Оценка сердечно-сосудистого риска у пациентов с дислипидемией согласно обновленным клиническим рекомендациям 2023 г.
+
 ## [Наталия Надарян](https://meducation-ru.github.io/open-library/teachers/nataliya-nadaryan/)
 
 Параметры оценки качества эмбрионов. Выбор эмбриона на перенос
@@ -300,6 +308,10 @@
 
 терапевт, диетолог
 
+## [Ольга Симоненко](https://meducation-ru.github.io/open-library/teachers/olga-simonenko/)
+
+Эра Оземпика: рацион пациента при терапии агонистами ГПП-1. Профилактика саркопении и нутритивных дефицитов
+
 ## [Кирилл Скоробогатых](https://meducation-ru.github.io/open-library/teachers/kirill-skorobogatykh/)
 
 Головные боли у женщин
@@ -339,6 +351,10 @@
 ## [Юлия Хабарова](https://meducation-ru.github.io/open-library/teachers/yuliya-khabarova/)
 
 гастроэнтеролог
+
+## [Григорий Хабас](https://meducation-ru.github.io/open-library/teachers/grigoriy-khabas/)
+
+Пограничные опухоли яичников. От амбулаторного этапа до хирургии и динамического наблюдения. Акцент на органосохранении
 
 ## [Влада Хасанова](https://meducation-ru.github.io/open-library/teachers/vlada-khasanova/)
 

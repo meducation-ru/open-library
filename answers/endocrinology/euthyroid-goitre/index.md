@@ -22,6 +22,10 @@
 
 - **[Виктория Садовская](https://meducation-ru.github.io/open-library/teachers/viktoriya-sadovskaya/)** · [Узловой зоб](https://www.mymeducation.ru/kursy-dlya-vrachey/endokrinologiya/shchitovidnaya-zheleza)
 
+**Проверено врачом** · Виктория Садовская
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/endocrinology/euthyroid-goitre.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/endocrinology/euthyroid-goitre.md)

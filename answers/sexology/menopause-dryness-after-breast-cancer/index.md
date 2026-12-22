@@ -26,6 +26,10 @@
 
 - **[Юлия Будик](https://meducation-ru.github.io/open-library/teachers/yuliya-budik/)** · [МГТ и рак молочной железы: онкологические риски, стратегии профилактики и тактика у женщин с РМЖ в анамнезе](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/menopauza-i-perimenopauza)
 
+**Проверено врачами** · Оксана Богдашевская, Юлия Будик
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/sexology/menopause-dryness-after-breast-cancer.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/sexology/menopause-dryness-after-breast-cancer.md)

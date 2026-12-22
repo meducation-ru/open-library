@@ -26,6 +26,10 @@
 
 - **[Кирилл Дворцов](https://meducation-ru.github.io/open-library/teachers/kirill-dvortsov/)** · [Сниженный овариальный резерв – приговор?](https://www.mymeducation.ru/repro-best-time)
 
+**Проверено врачом** · Кирилл Дворцов
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/reproductive-medicine/amh-cycle.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/reproductive-medicine/amh-cycle.md)

@@ -22,6 +22,10 @@
 
 - **[Анастасия Минаева](https://meducation-ru.github.io/open-library/teachers/minaeva/)** · [Новые тренды в диагностике и лечении ВПЧ-ассоциированных заболеваний](https://www.mymeducation.ru/trends-hpv)
 
+**Проверено врачами** · Татьяна Румянцева, Анастасия Минаева
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/sexology/hpv-partner-testing.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/sexology/hpv-partner-testing.md)

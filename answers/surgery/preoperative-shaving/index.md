@@ -24,7 +24,11 @@
 
 - **[Анна Смирнова](https://meducation-ru.github.io/open-library/teachers/anna-smirnova/)** · [Трансабдоминальная пункция: пошаговый разбор](https://www.mymeducation.ru/kursy-dlya-vrachey/reproduktologiya/punkcii-yaichnikov-dlya-vrt)
 
-Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+Памятку подготовила редакция.
+
+**Проверено врачом** · Анна Смирнова
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

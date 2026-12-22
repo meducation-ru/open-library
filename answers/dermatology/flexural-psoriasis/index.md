@@ -24,6 +24,10 @@
 
 - **[Вера Воронина](https://meducation-ru.github.io/open-library/teachers/vera-voronina/)** · [Псориаз, о котором не принято говорить](https://www.mymeducation.ru/kursy-dlya-vrachey/dermatologiya/psoriaz)
 
+**Проверено врачом** · Вера Воронина
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/dermatology/flexural-psoriasis.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/dermatology/flexural-psoriasis.md)

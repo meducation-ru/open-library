@@ -44,6 +44,12 @@
 
 - [Как оценить нагрузку от лечения при нескольких хронических заболеваниях](https://meducation-ru.github.io/open-library/guides/internal-medicine/treatment-burden/)
 
+## Смежное занятие Медюкейшн
+
+- **[Елена Семенова](https://meducation-ru.github.io/open-library/teachers/elena-semenova/) , [Юлия Хабарова](https://meducation-ru.github.io/open-library/teachers/yuliya-khabarova/)** · [Римские критерии V. Изучаем, разбираем, применяем. Часть 2](https://www.mymeducation.ru/roman-criteria-v-2-part)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/internal-medicine/medication-reconciliation.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/internal-medicine/medication-reconciliation.md)

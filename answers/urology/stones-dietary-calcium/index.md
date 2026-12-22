@@ -24,6 +24,10 @@
 
 - **[Татьяна Фролова](https://meducation-ru.github.io/open-library/teachers/tatyana-frolova/)** · [Питание при мочекаменной болезни](https://www.mymeducation.ru/kursy-dlya-vrachey/dietologiya/dokazatelnaya-dietologiya)
 
+**Проверено врачом** · Татьяна Фролова
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/urology/stones-dietary-calcium.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/urology/stones-dietary-calcium.md)

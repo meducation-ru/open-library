@@ -24,6 +24,12 @@
 
 - [Можно ли поставить диагноз СДВГ по результату опросника?](https://meducation-ru.github.io/open-library/answers/psychiatry/adhd-screening/)
 
+## Смежное занятие Медюкейшн
+
+- **[Надежда Ильина](https://meducation-ru.github.io/open-library/teachers/nadezhda-ilina/)** · [«Красный свет»: границы компетенций. Курс «Психиатрический светофор в практике гинеколога»](https://www.mymeducation.ru/psychiatric-fraffic-lights-disabled)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/psychiatry/depression-elevated-mood.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/psychiatry/depression-elevated-mood.md)

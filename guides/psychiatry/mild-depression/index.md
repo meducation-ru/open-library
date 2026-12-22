@@ -42,7 +42,11 @@ NICE предлагает в первую очередь рассмотреть 
 
 - **[Надежда Ильина](https://meducation-ru.github.io/open-library/teachers/nadezhda-ilina/)** · [Депрессия и аутоагрессия при РПП: как не пропустить опасность](https://www.mymeducation.ru/kursy-dlya-vrachey/dietologiya/kurs-po-rabote-s-pishchevym-povedeniem)
 
-Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+Памятку подготовила редакция.
+
+**Проверено врачом** · Надежда Ильина
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 

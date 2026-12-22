@@ -26,9 +26,13 @@
 
 - [Как объяснить пациенту разницу между относительным и абсолютным риском](https://meducation-ru.github.io/open-library/guides/communication/absolute-risk/)
 
+- [Как получить конкретную обратную связь по учебной консультации](https://meducation-ru.github.io/open-library/guides/feedback/)
+
 - [Как оценить нагрузку от лечения при нескольких хронических заболеваниях](https://meducation-ru.github.io/open-library/guides/internal-medicine/treatment-burden/)
 
 - [Как записать обсуждение вариантов плановой операции с пациентом](https://meducation-ru.github.io/open-library/guides/surgery/operation-discussion/)
+
+- [Какие зрительные задачи обсудить с пациентом перед направлением на операцию по поводу катаракты](https://meducation-ru.github.io/open-library/guides/ophthalmology/cataract-goals/)
 
 Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
 

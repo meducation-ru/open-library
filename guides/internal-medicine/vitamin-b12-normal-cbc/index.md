@@ -38,6 +38,12 @@
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
 
+## Смежное занятие Медюкейшн
+
+- **[Татьяна Денисова](https://meducation-ru.github.io/open-library/teachers/tatyana-denisova/) , [Ольга Симоненко](https://meducation-ru.github.io/open-library/teachers/olga-simonenko/)** · [Эра Оземпика: рацион пациента при терапии агонистами ГПП-1. Профилактика саркопении и нутритивных дефицитов](https://www.mymeducation.ru/intensiv-dietologia)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/internal-medicine/vitamin-b12-normal-cbc.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/internal-medicine/vitamin-b12-normal-cbc.md)

@@ -40,6 +40,12 @@
 
 - [Нужен ли перерыв в приёме ингибиторов протонной помпы перед тестом на Helicobacter pylori?](https://meducation-ru.github.io/open-library/answers/internal-medicine/ppi-helicobacter-test/)
 
+## Смежное занятие Медюкейшн
+
+- **[Олеся Набокова](https://meducation-ru.github.io/open-library/teachers/olesya-nabokova/)** · [Оценка сердечно-сосудистого риска у пациентов с дислипидемией согласно обновленным клиническим рекомендациям 2023 г.](https://t.me/mymeducation/512)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/internal-medicine/lipids-fasting.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/internal-medicine/lipids-fasting.md)

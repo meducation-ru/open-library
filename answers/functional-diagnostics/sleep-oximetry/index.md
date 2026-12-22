@@ -26,6 +26,10 @@
 
 - **[Анна Луничева](https://meducation-ru.github.io/open-library/teachers/anna-lunicheva/)** · [Выбор метода диагностики СОАС по типу пациента](https://www.mymeducation.ru/konferencia-evident2026)
 
+**Проверено врачами** · София Овчинникова, Анна Луничева
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/functional-diagnostics/sleep-oximetry.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/functional-diagnostics/sleep-oximetry.md)

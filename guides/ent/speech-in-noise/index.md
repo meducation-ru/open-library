@@ -48,6 +48,10 @@
 
 - **[Седа Сатуева](https://meducation-ru.github.io/open-library/teachers/seda-satueva/)** · [Сбор анамнеза и жалоб в сурдологии](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/surdologiya)
 
+**Проверено врачом** · Седа Сатуева
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/ent/speech-in-noise.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/ent/speech-in-noise.md)

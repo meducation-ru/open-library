@@ -10,6 +10,8 @@
 
 - [СПЯ. Гинекологический детектив: узнать и обезвредить. Клинический случай](https://www.mymeducation.ru/spya)
 
+- [Эра Оземпика: рацион пациента при терапии агонистами ГПП-1. Профилактика саркопении и нутритивных дефицитов](https://www.mymeducation.ru/intensiv-dietologia)
+
 ## Памятки по теме занятий
 
 - [Как восстановить рацион за прошедший день на консультации диетолога](https://meducation-ru.github.io/open-library/guides/nutrition/diet-recall/)
@@ -17,6 +19,10 @@
 ## Памятки по смежным темам
 
 - [Нужно ли наполнять мочевой пузырь перед УЗИ малого таза у женщин?](https://meducation-ru.github.io/open-library/answers/ultrasound/pelvic-scan-preparation/)
+
+- [Когда проверять витамин B12 при нормальном общем анализе крови](https://meducation-ru.github.io/open-library/guides/internal-medicine/vitamin-b12-normal-cbc/)
+
+- [Исключают ли нормальные гемоглобин и средний объём эритроцита дефицит витамина B12?](https://meducation-ru.github.io/open-library/answers/internal-medicine/vitamin-b12-normal-cbc/)
 
 Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
 

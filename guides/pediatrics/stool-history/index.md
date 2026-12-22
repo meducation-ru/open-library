@@ -46,7 +46,11 @@
 
 - **[Елена Семенова](https://meducation-ru.github.io/open-library/teachers/elena-semenova/) , [Юлия Хабарова](https://meducation-ru.github.io/open-library/teachers/yuliya-khabarova/)** · [Римские критерии V. Изучаем, разбираем, применяем. Часть 2](https://www.mymeducation.ru/roman-criteria-v-2-part)
 
-Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+Памятку подготовила редакция.
+
+**Проверено врачами** · Елена Семенова, Юлия Хабарова
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

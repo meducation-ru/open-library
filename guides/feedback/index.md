@@ -25,6 +25,12 @@
 
 Для продолжения можно посмотреть [программу по медицинской коммуникации](https://www.mymeducation.ru/communication) .
 
+## Смежное занятие Медюкейшн
+
+- **[Анна Хасина](https://meducation-ru.github.io/open-library/teachers/anna-khasina/)** · [Калгари-Кембриджская модель](https://www.mymeducation.ru/communication)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/feedback.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/feedback.md)

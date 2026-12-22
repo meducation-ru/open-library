@@ -46,6 +46,10 @@
 
 - **[Ольга Чернобаева](https://meducation-ru.github.io/open-library/teachers/olga-chernobaeva/)** · [Ушной шум: алгоритмы диагностики и тактики ведения в рамках амбулаторного приема](https://www.mymeducation.ru/ear-noise)
 
+**Проверено врачом** · Ольга Чернобаева
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/ent/tinnitus-impact.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/ent/tinnitus-impact.md)

@@ -42,6 +42,10 @@
 
 - **[Евгений Илюхин](https://meducation-ru.github.io/open-library/teachers/evgeniy-ilyukhin/)** · [Тромбофилии](https://www.mymeducation.ru/hemostasis)
 
+**Проверено врачом** · Евгений Илюхин
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/hematology/thrombophilia-after-surgery.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/hematology/thrombophilia-after-surgery.md)

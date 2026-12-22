@@ -32,6 +32,10 @@
 
 - **[Анастасия Белова](https://meducation-ru.github.io/open-library/teachers/anastasiya-belova/)** · [Мигрень – междисциплинарный подход. Взгляд гинеколога](https://www.mymeducation.ru/extra)
 
+**Проверено врачом** · Анастасия Белова
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/neurology/migraine-mri.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/neurology/migraine-mri.md)

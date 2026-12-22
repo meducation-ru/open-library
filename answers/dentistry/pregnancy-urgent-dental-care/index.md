@@ -26,6 +26,10 @@
 
 - **[Камила Едиханова](https://meducation-ru.github.io/open-library/teachers/kamila-edikhanova/)** · [Тактика лечения беременных на терапевтическом приеме](https://www.mymeducation.ru/dentistry-for-pregnant)
 
+**Проверено врачами** · Шазмим Хоссаин, Камила Едиханова
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/dentistry/pregnancy-urgent-dental-care.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/dentistry/pregnancy-urgent-dental-care.md)

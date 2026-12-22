@@ -24,7 +24,11 @@
 
 - **[Елизавета Редько](https://meducation-ru.github.io/open-library/teachers/elizaveta-redko/)** · [Аллергический ринит и аллергический конъюнктивит](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
 
-Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+Памятку подготовила редакция.
+
+**Проверено врачом** · Елизавета Редько
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 

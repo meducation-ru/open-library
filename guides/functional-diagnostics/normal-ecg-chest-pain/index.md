@@ -40,7 +40,11 @@
 
 - **[Екатерина Зорина](https://meducation-ru.github.io/open-library/teachers/ekaterina-zorina/)** · [ОКС / ИБС и беременность](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/zhenskoe-serdcze)
 
-Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+Памятку подготовила редакция.
+
+**Проверено врачом** · Екатерина Зорина
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 

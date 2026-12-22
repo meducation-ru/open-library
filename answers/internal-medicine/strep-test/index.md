@@ -24,6 +24,10 @@
 
 - **[Анна Яковлева](https://meducation-ru.github.io/open-library/teachers/anna-yakovleva/)** · [Боль в горле: что важно не упустить на приёме](https://www.mymeducation.ru/evident2025)
 
+**Проверено врачом** · Анна Яковлева
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/internal-medicine/strep-test.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/internal-medicine/strep-test.md)

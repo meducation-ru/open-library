@@ -46,6 +46,10 @@
 
 - **[Татьяна Денисова](https://meducation-ru.github.io/open-library/teachers/tatyana-denisova/)** · [Level up стройности: от причин набора веса к снижению и стойким привычкам](https://www.mymeducation.ru/level-up-stroynosti)
 
+**Проверено врачом** · Татьяна Денисова
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/nutrition/diet-recall.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/nutrition/diet-recall.md)

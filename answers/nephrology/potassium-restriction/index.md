@@ -24,6 +24,10 @@
 
 - **[Татьяна Фролова](https://meducation-ru.github.io/open-library/teachers/tatyana-frolova/)** · [Питание при ХБП С4-5 и СД2](https://www.mymeducation.ru/conf-nephrology)
 
+**Проверено врачом** · Татьяна Фролова
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/nephrology/potassium-restriction.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/nephrology/potassium-restriction.md)

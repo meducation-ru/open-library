@@ -20,6 +20,12 @@
 
 - [Зачем при жалобах на депрессию спрашивать о периодах подъёма настроения?](https://meducation-ru.github.io/open-library/answers/psychiatry/depression-elevated-mood/)
 
+## Смежное занятие Медюкейшн
+
+- **[Надежда Ильина](https://meducation-ru.github.io/open-library/teachers/nadezhda-ilina/)** · [Пациентка завершила курс лечения или не посещает психиатра: алгоритмы действий. Курс «Психиатрический светофор в практике гинеколога»](https://www.mymeducation.ru/psychiatric-fraffic-lights-disabled)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/psychiatry/stopping-antidepressants.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/psychiatry/stopping-antidepressants.md)

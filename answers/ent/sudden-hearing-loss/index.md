@@ -24,6 +24,10 @@
 
 - **[Виктория Черкезия](https://meducation-ru.github.io/open-library/teachers/viktoriya-cherkeziya/)** · [«Успеть за 72 часа» – внезапная сенсоневральная тугоухость у детей и взрослых](https://www.mymeducation.ru/evident2026)
 
+**Проверено врачом** · Виктория Черкезия
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/ent/sudden-hearing-loss.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/ent/sudden-hearing-loss.md)

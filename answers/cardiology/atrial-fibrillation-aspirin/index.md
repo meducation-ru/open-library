@@ -22,6 +22,10 @@
 
 - **[Руслан Рахматуллов](https://meducation-ru.github.io/open-library/teachers/ruslan-rakhmatullov/)** · [Фибрилляция предсердий у женщин и выбор терапии. Курс «Женское сердце»](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/zhenskoe-serdcze)
 
+**Проверено врачом** · Руслан Рахматуллов
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/cardiology/atrial-fibrillation-aspirin.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/cardiology/atrial-fibrillation-aspirin.md)

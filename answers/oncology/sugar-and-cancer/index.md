@@ -24,6 +24,10 @@
 
 - **[Алина Мишарова](https://meducation-ru.github.io/open-library/teachers/alina-misharova/)** · [Питание при онкологии](https://www.mymeducation.ru/kursy-dlya-vrachey/dietologiya/dokazatelnaya-dietologiya)
 
+**Проверено врачом** · Алина Мишарова
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/oncology/sugar-and-cancer.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/oncology/sugar-and-cancer.md)

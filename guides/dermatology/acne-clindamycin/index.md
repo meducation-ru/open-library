@@ -40,6 +40,10 @@ NICE не рекомендует монотерапию акне антибио�
 
 - **[Мария Журавлёва](https://meducation-ru.github.io/open-library/teachers/mariya-zhuravlyova/)** · [Акне. Диагностика. Возможности местной и системной терапии](https://www.mymeducation.ru/kursy-dlya-vrachey/pediatriya/kak-lechit-podrostkov)
 
+**Проверено врачом** · Мария Журавлёва
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/dermatology/acne-clindamycin.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/dermatology/acne-clindamycin.md)

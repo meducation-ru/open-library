@@ -24,6 +24,12 @@
 
 Сохраните название документа и год редакции. Перед применением в работе откройте сам документ и проверьте, относится ли его формулировка к вашему вопросу. Если источник не удалось установить, пометьте это в конспекте как вопрос к автору.
 
+## Смежное занятие Медюкейшн
+
+- **[Ольга Симоненко](https://meducation-ru.github.io/open-library/teachers/olga-simonenko/)** · [Подходы в консультировании: пирамида питания и метод тарелки](https://www.mymeducation.ru/food-pyramid)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/lecture.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/lecture.md)

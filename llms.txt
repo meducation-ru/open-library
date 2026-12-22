@@ -204,6 +204,7 @@
 - [Можно ли заразиться раком при бытовом контакте с пациентом?](https://meducation-ru.github.io/open-library/answers/oncology/cancer-contagious/)
 - [Мария Анисимова](https://meducation-ru.github.io/open-library/teachers/mariya-anisimova/)
 - [Алина Мишарова](https://meducation-ru.github.io/open-library/teachers/alina-misharova/)
+- [Григорий Хабас](https://meducation-ru.github.io/open-library/teachers/grigoriy-khabas/)
 
 ## Оториноларингология
 
@@ -296,6 +297,7 @@
 - [Полезна ли лёгочная реабилитация при стабильном течении ХОБЛ?](https://meducation-ru.github.io/open-library/answers/rehabilitation/pulmonary-rehab/)
 - [Можно ли после инсульта проводить занятия по реабилитации дистанционно?](https://meducation-ru.github.io/open-library/answers/rehabilitation/stroke-remote-rehab/)
 - [Как объяснить план реабилитации пациенту с афазией после инсульта?](https://meducation-ru.github.io/open-library/answers/rehabilitation/stroke-aphasia-conversation/)
+- [Ильдар Валиуллин](https://meducation-ru.github.io/open-library/teachers/ildar-valiullin/)
 - [Владимир Демченко](https://meducation-ru.github.io/open-library/teachers/vladimir-demchenko/)
 
 ## Ревматология
@@ -368,6 +370,8 @@
 - [Всем ли взрослым с болью в горле нужен стрептатест?](https://meducation-ru.github.io/open-library/answers/internal-medicine/strep-test/)
 - [Всем ли взрослым после выписки из стационара с пневмонией нужен контрольный рентген?](https://meducation-ru.github.io/open-library/answers/internal-medicine/pneumonia-follow-up-radiograph/)
 - [Нужен ли перерыв в приёме ингибиторов протонной помпы перед тестом на Helicobacter pylori?](https://meducation-ru.github.io/open-library/answers/internal-medicine/ppi-helicobacter-test/)
+- [Олеся Набокова](https://meducation-ru.github.io/open-library/teachers/olesya-nabokova/)
+- [Ольга Симоненко](https://meducation-ru.github.io/open-library/teachers/olga-simonenko/)
 - [Анна Яковлева](https://meducation-ru.github.io/open-library/teachers/anna-yakovleva/)
 
 ## Ультразвуковая диагностика

@@ -38,6 +38,12 @@
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
 
+## Смежное занятие Медюкейшн
+
+- **[Ильдар Валиуллин](https://meducation-ru.github.io/open-library/teachers/ildar-valiullin/)** · [Тренировочные перекусы](https://www.mymeducation.ru/workout-snacks)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/rheumatology/exercise-knee-osteoarthritis.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/rheumatology/exercise-knee-osteoarthritis.md)

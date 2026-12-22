@@ -46,6 +46,10 @@
 
 - **[Маргарита Самсонова](https://meducation-ru.github.io/open-library/teachers/margarita-samsonova/)** · [Физиология щитовидной железы](https://www.mymeducation.ru/kursy-dlya-vrachey/endokrinologiya/shchitovidnaya-zheleza)
 
+**Проверено врачом** · Маргарита Самсонова
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/endocrinology/thyroid-biotin.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/endocrinology/thyroid-biotin.md)
