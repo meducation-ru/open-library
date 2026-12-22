@@ -21,3 +21,7 @@
 - [Исключает ли отрицательная микроскопия мазка вульвовагинальный кандидоз?](candida-negative-microscopy.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/obgyn/pap-test-vaginosis/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Полина Шадрова** · [Бактериальный вагиноз](https://www.mymeducation.ru/bacterial-vaginosis)

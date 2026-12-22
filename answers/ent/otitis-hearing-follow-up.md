@@ -26,3 +26,8 @@
 - [Когда у ребёнка с отитом нужно заподозрить мастоидит?](otitis-mastoiditis-signs.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/ent/otitis-hearing-follow-up/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Ольга Чернобаева** · [Алгоритм аудиологического ведения детей с экссудативным средним отитом до и после операции](https://www.mymeducation.ru/exudative-otitis-media)
+- **Дмитрий Якушев** · [Острый средний отит](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/otiatriya)

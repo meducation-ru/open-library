@@ -21,3 +21,7 @@
 - [Когда назначать спермограмму при обследовании пары по поводу бесплодия?](semen-analysis-timing.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/reproductive-medicine/progesterone-timing/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Вера Мокийчук** · [Недостаточность лютеиновой фазы: миф или реальность?](https://www.mymeducation.ru/lutein-phase-failure)

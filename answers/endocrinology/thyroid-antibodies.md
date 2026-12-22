@@ -22,3 +22,7 @@
 - [Всем ли взрослым с тиреотоксикозом нужно УЗИ щитовидной железы?](thyrotoxicosis-ultrasound.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/endocrinology/thyroid-antibodies/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Елена Маслова** · [Тиреоидиты](https://www.mymeducation.ru/kursy-dlya-vrachey/endokrinologiya/shchitovidnaya-zheleza)

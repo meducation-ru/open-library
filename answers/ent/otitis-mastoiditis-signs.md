@@ -31,3 +31,7 @@
 - [Когда после острого среднего отита у ребёнка нужно проверить, осталась ли жидкость за барабанной перепонкой?](otitis-hearing-follow-up.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/ent/otitis-mastoiditis-signs/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дмитрий Якушев** · [Острый средний отит](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/otiatriya)

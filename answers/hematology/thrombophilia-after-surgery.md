@@ -16,3 +16,7 @@
 [Другие вопросы по специальностям](../../pairs/README.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/hematology/thrombophilia-after-surgery/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Евгений Илюхин** · [Тромбофилии](https://www.mymeducation.ru/hemostasis)

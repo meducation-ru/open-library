@@ -25,3 +25,7 @@
 - [Нужно ли прерывать грудное вскармливание на время отпаивания ребёнка при гастроэнтерите?](gastroenteritis-breastfeeding.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/pediatrics/bronchiolitis-chest-xray/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Андрей Корсунов** · [Как не упасть в грязь лицом в сезон ОРВИ: красные флаги, которые нельзя пропустить](https://www.mymeducation.ru/sezon-orvi)

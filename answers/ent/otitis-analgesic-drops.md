@@ -32,3 +32,7 @@
 - [Когда у ребёнка с отитом нужно заподозрить мастоидит?](otitis-mastoiditis-signs.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/ent/otitis-analgesic-drops/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дмитрий Якушев** · [Острый средний отит](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/otiatriya)

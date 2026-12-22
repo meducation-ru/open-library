@@ -21,3 +21,7 @@
 - [Можно ли поставить диагноз бактериального вагиноза по результату ПАП-теста?](pap-test-vaginosis.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/obgyn/candida-negative-microscopy/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Оксана Богдашевская** · [Молочница на ПОВТОРЕ](https://www.mymeducation.ru/thrush-on-repeate)

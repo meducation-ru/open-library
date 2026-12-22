@@ -38,3 +38,7 @@
 **Ещё по этой специальности**
 
 - [Как оценить бытовые ограничения при ревматоидном артрите](daily-function.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Анна Симбирцева** · [Особенности питания при подагре](https://www.mymeducation.ru/kursy-dlya-vrachey/dietologiya/dokazatelnaya-dietologiya)

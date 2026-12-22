@@ -38,3 +38,7 @@
 **Ещё по этой специальности**
 
 - [Какие фотографии кожи попросить для дистанционной консультации](skin-photography.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Мария Журавлёва** · [Как описывать сыпь](https://www.mymeducation.ru/kursy-dlya-vrachey/pediatriya/neochevidnaya-pediatriya)

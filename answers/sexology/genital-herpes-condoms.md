@@ -22,3 +22,7 @@
 - [Что предложить при сухости влагалища в менопаузе после лечения рака молочной железы?](menopause-dryness-after-breast-cancer.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/sexology/genital-herpes-condoms/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Полина Шадрова** · [Генитальный герпес](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/infekcii-v-ginekologii)

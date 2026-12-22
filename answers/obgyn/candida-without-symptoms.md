@@ -33,3 +33,7 @@
 - [Исключает ли отрицательная микроскопия мазка вульвовагинальный кандидоз?](candida-negative-microscopy.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/obgyn/candida-without-symptoms/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Оксана Богдашевская** · [Молочница на ПОВТОРЕ](https://www.mymeducation.ru/thrush-on-repeate)

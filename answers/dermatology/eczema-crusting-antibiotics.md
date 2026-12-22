@@ -25,3 +25,7 @@
 - [Можно ли назначить противогрибковые таблетки только по внешнему виду ногтя?](onychomycosis-confirmation.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/dermatology/eczema-crusting-antibiotics/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Мария Журавлёва** · [Атопический дерматит](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)

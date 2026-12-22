@@ -21,3 +21,7 @@
 - [Нужно ли проверять эрадикацию Helicobacter pylori, если жалобы прошли?](helicobacter-eradication-check.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/gastroenterology/lactose-dairy/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Юлия Хабарова** · [Недостаточность дисахаридаз](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)

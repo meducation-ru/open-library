@@ -27,3 +27,7 @@
 - [Что делать, если внезапная головная боль почти сразу достигла максимума?](thunderclap-headache.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/neurology/migraine-mri/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Анастасия Белова** · [Мигрень – междисциплинарный подход. Взгляд гинеколога](https://www.mymeducation.ru/extra)

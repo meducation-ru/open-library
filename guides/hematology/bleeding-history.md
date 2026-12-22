@@ -38,3 +38,7 @@
 **Ещё по этой специальности**
 
 - [Как сопоставить результаты ферритина из разных выписок](ferritin-context.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дарья Фёдорова** · [Подход к пациенту с жалобами на кровоточивость](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)

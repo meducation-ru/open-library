@@ -21,3 +21,7 @@
 - [Стоит ли проверять ТТГ во время острого заболевания?](tsh-acute-illness.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/endocrinology/thyrotoxicosis-ultrasound/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Анастасия Михайлова** · [Тиреотоксикоз](https://www.mymeducation.ru/kursy-dlya-vrachey/endokrinologiya/shchitovidnaya-zheleza)

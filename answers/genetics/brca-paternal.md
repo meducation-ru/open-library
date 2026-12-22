@@ -21,3 +21,7 @@
 - [Кого в семье обследовать первым при подозрении на наследственный рак?](cancer-family-first.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/genetics/brca-paternal/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Иван Луев** · [Здоровье молочной железы](https://www.mymeducation.ru/mammologicheskij-intensiv)

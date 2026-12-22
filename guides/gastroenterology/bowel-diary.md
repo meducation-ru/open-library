@@ -39,3 +39,8 @@
 **Ещё по этой специальности**
 
 - [Что уточнить о питании перед разбором обследования на целиакию](celiac-test-context.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Варвара Веретюк** · [Синдром запора](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
+- **Елена Семенова, Юлия Хабарова** · [Римские критерии V. Изучаем, разбираем, применяем. Часть 2](https://www.mymeducation.ru/roman-criteria-v-2-part)

@@ -21,3 +21,8 @@
 - [Как измерить артериальное давление при нерегулярном пульсе?](irregular-pulse-pressure.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/functional-diagnostics/spirometry-cough/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Яна Исаева** · [Расшифровка спирометрии](https://www.mymeducation.ru/kursy-dlya-vrachey/pulmonologiya/spirometriya)
+- **Яна Исаева** · [Техника проведения спирометрии](https://www.mymeducation.ru/kursy-dlya-vrachey/pulmonologiya/spirometriya)

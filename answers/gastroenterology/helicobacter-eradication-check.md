@@ -21,3 +21,7 @@
 - [Обязательна ли колоноскопия для подтверждения синдрома раздражённого кишечника?](ibs-colonoscopy.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/gastroenterology/helicobacter-eradication-check/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Юлия Хабарова** · [Хеликобактерная инфекция. Лечение](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)

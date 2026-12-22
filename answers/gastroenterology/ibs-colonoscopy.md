@@ -21,3 +21,8 @@
 - [Нужно ли проверять эрадикацию Helicobacter pylori, если жалобы прошли?](helicobacter-eradication-check.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/gastroenterology/ibs-colonoscopy/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Юлия Хабарова** · [Синдром раздраженного кишечника. Диагностика](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
+- **Елена Семенова, Юлия Хабарова** · [Римские критерии V. Изучаем, разбираем, применяем. Часть 2](https://www.mymeducation.ru/roman-criteria-v-2-part)

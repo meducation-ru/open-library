@@ -37,3 +37,7 @@
 **Ещё по этой специальности**
 
 - [Как уточнить жалобу «пропало желание» в период менопаузы](menopause-intimacy.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дарья Огнева** · [Консультирование пациенток с проблемами в сексуальной сфере](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/seksualnoe-zdorovye)

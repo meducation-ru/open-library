@@ -35,3 +35,8 @@
 [Другие вопросы по специальностям](../../pairs/README.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/guides/allergy/eczema-food-allergy/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Мария Журавлёва** · [Атопический дерматит](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
+- **Дарья Левина** · [Пищевая аллергия у детей. Часть 1](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)

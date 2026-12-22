@@ -21,3 +21,7 @@
 - [Можно ли исключить бронхиальную астму, если на приёме у взрослого нет хрипов?](asthma-no-wheeze.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/pulmonology/asthma-inhaler-check/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Аристица Костинова** · [Бронхиальная астма у взрослых](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)

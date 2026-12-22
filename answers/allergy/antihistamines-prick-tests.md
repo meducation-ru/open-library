@@ -22,3 +22,7 @@
 - [Означает ли положительный анализ на специфический IgE к продукту пищевую аллергию?](specific-ige-food.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/allergy/antihistamines-prick-tests/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Татьяна Дзядук** · [Алгоритм аллергообследования](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)

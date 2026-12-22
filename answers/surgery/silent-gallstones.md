@@ -21,3 +21,7 @@
 - [Нужно ли профилактически наносить мазь с антибиотиком на послеоперационный шов?](wound-topical-antibiotic.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/surgery/silent-gallstones/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Наталья Сажина** · [Желчекаменная болезнь](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)

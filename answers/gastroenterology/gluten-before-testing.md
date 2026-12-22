@@ -21,3 +21,7 @@
 - [Нужно ли проверять эрадикацию Helicobacter pylori, если жалобы прошли?](helicobacter-eradication-check.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/gastroenterology/gluten-before-testing/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Елена Семенова** · [Рекомендации по целиакии](https://www.mymeducation.ru/eliac-disease)

@@ -38,3 +38,8 @@
 **Ещё по этой специальности**
 
 - [Как разобрать дневник тазовой боли при подозрении на эндометриоз](pelvic-pain-diary.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дианна Геворгян** · [Аномальное маточное кровотечение](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)
+- **Оксана Богдашевская** · [Аномальные маточные кровотечения](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)

@@ -21,3 +21,7 @@
 - [Нужен ли антибиотик при мокнутии и корках на фоне экземы?](eczema-crusting-antibiotics.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/dermatology/flexural-psoriasis/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Вера Воронина** · [Псориаз, о котором не принято говорить](https://www.mymeducation.ru/kursy-dlya-vrachey/dermatologiya/psoriaz)

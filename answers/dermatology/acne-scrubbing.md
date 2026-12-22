@@ -21,3 +21,7 @@
 - [Нужен ли антибиотик при мокнутии и корках на фоне экземы?](eczema-crusting-antibiotics.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/dermatology/acne-scrubbing/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Мария Журавлёва** · [Акне. Диагностика. Возможности местной и системной терапии](https://www.mymeducation.ru/kursy-dlya-vrachey/pediatriya/kak-lechit-podrostkov)

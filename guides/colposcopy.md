@@ -38,3 +38,7 @@
 - [Pleş и соавт. Границы участка на передней губе, рисунок 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC9407050/#diagnostics-12-01947-f004)
 - [Istrate-Ofițeru и соавт. Последовательные этапы осмотра, рисунок 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC8539291/#medicina-57-01101-f002)
 - [Origoni и соавт. Видимость стыка эпителиев, рисунок 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10252434/#diagnostics-13-01906-f002)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Анастасия Минаева** · [Кольпоскопия: от техники до заключения](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/patologii-vulvy-i-sheyki-matki)

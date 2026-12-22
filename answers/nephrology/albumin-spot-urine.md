@@ -21,3 +21,7 @@
 - [Может ли интенсивная тренировка повлиять на анализ мочи на альбумин?](albumin-after-exercise.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/nephrology/albumin-spot-urine/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Михаил Швецов** · [Протеинурия: патогенез, дифференциальная диагностика](https://www.mymeducation.ru/conf-nephrology)

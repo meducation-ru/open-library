@@ -21,3 +21,7 @@
 - [Исключает ли низкий АМГ возможность самостоятельной беременности?](low-amh-conception.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/reproductive-medicine/semen-analysis-timing/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Юрий Кастрикин** · [Анализ спермограммы в соответствии с руководством ВОЗ](https://www.mymeducation.ru/andro-old)

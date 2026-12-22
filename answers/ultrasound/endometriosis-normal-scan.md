@@ -21,3 +21,7 @@
 - [Можно ли исключить камень общего жёлчного протока по отрицательному результату УЗИ?](bile-duct-stone-negative-scan.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/ultrasound/endometriosis-normal-scan/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Оксана Богдашевская** · [Диагностика эндометриоза](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ambulatornaya-ginekologiya)

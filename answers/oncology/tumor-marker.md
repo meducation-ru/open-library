@@ -21,3 +21,7 @@
 - [Можно ли заразиться раком при бытовом контакте с пациентом?](cancer-contagious.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/oncology/tumor-marker/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Анастасия Петренко** · [Не просто киста: от ультразвуковой диагностики к тактике ведения образований яичников](https://www.mymeducation.ru/ne-prosto-kista)

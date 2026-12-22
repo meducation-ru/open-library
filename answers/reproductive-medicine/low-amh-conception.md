@@ -21,3 +21,8 @@
 - [Когда назначать спермограмму при обследовании пары по поводу бесплодия?](semen-analysis-timing.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/reproductive-medicine/low-amh-conception/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Елена Кузнецова** · [Современный взгляд на тактику ведения пациентов со сниженным овариальным резервом до 40 и старше 40 лет. Разборы клинических случаев](https://www.mymeducation.ru/ovarian-reserve)
+- **Кирилл Дворцов** · [Сниженный овариальный резерв – приговор?](https://www.mymeducation.ru/repro-best-time)

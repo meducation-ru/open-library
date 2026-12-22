@@ -39,3 +39,7 @@
 **Ещё по этой специальности**
 
 - [Как записать подозрение на лекарственную аллергию в анамнезе](drug-reaction-history.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дарья Левина** · [Пищевая аллергия у детей. Часть 1](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)

@@ -38,3 +38,7 @@
 **Ещё по этой специальности**
 
 - [Как сравнить одышку при ходьбе на повторных визитах пациента с ХОБЛ](breathlessness-walk.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Аристица Костинова** · [Бронхиальная астма у взрослых](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)

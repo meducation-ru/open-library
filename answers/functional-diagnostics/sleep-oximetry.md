@@ -21,3 +21,8 @@
 - [Как измерить артериальное давление при нерегулярном пульсе?](irregular-pulse-pressure.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/functional-diagnostics/sleep-oximetry/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **София Овчинникова** · [СОАС – базовый минимум и роскошный максимум](https://www.mymeducation.ru/evident2026)
+- **Анна Луничева** · [Выбор метода диагностики СОАС по типу пациента](https://www.mymeducation.ru/konferencia-evident2026)

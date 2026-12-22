@@ -27,3 +27,8 @@
 На [странице атласа «Отоскопия без сомнений»](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/otoskopiya) есть демонстрационный пример. В [программе «Отиатрия»](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/otiatriya) можно посмотреть, на каком занятии разбирают технику осмотра.
 
 Карточка предназначена для разбора учебной фотографии. Она не устанавливает диагностические критерии.
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Арман Арасил** · [Ухо: отоскопия и эндоскопия среднего уха](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/endoskopiya)
+- **Дмитрий Якушев** · [Что такое отоскоп и как им пользоваться](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/otiatriya)

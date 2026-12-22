@@ -21,3 +21,7 @@
 - [Нужен ли перерыв в приёме ингибиторов протонной помпы перед тестом на Helicobacter pylori?](ppi-helicobacter-test.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/internal-medicine/strep-test/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Анна Яковлева** · [Боль в горле: что важно не упустить на приёме](https://www.mymeducation.ru/evident2025)

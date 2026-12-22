@@ -38,3 +38,7 @@
 **Ещё по этой специальности**
 
 - [Что проверить, если гликированный гемоглобин расходится с дневником глюкозы](glycated-hemoglobin.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Маргарита Самсонова** · [Физиология щитовидной железы](https://www.mymeducation.ru/kursy-dlya-vrachey/endokrinologiya/shchitovidnaya-zheleza)

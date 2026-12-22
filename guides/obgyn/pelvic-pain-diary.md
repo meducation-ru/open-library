@@ -38,3 +38,7 @@
 **Ещё по этой специальности**
 
 - [Обильные менструации. Как описать влияние кровотечения на повседневную жизнь](menstrual-impact.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Оксана Богдашевская** · [Диагностика эндометриоза](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ambulatornaya-ginekologiya)

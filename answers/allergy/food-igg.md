@@ -32,3 +32,7 @@
 - [Могут ли антигистаминные препараты повлиять на результат кожных прик-тестов?](antihistamines-prick-tests.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/allergy/food-igg/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дарья Левина** · [Пищевая аллергия у детей. Часть 1](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)

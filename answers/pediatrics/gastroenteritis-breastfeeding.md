@@ -25,3 +25,7 @@
 - [Нужно ли делать рентген грудной клетки каждому ребёнку с бронхиолитом?](bronchiolitis-chest-xray.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/pediatrics/gastroenteritis-breastfeeding/) · [Как подготовлен материал](../../editorial.md)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Алена Чубарова** · [Регидратация и инфузионная терапия при кишечных инфекциях у детей](https://www.mymeducation.ru/pediatrics_knowledge)
