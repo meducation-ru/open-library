@@ -36,6 +36,12 @@
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Татьяна Румянцева** · [ВПЧ: простые истины и новые горизонты](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/infekcii-v-ginekologii)
+
+- **Анастасия Минаева** · [Новые тренды в диагностике и лечении ВПЧ-ассоциированных заболеваний](https://www.mymeducation.ru/trends-hpv)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/sexology/hpv-partner-testing.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/sexology/hpv-partner-testing.md)

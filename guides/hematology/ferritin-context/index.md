@@ -42,6 +42,10 @@
 
 - [Как собрать анамнез кровоточивости перед консультацией гематолога](https://meducation-ru.github.io/open-library/guides/hematology/bleeding-history/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Ольга Пособнова** · [Дефицит железа и анемии у небеременных](https://www.mymeducation.ru/anemii-i-deficzit-zheleza)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/hematology/ferritin-context.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/hematology/ferritin-context.md)

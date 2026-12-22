@@ -26,6 +26,10 @@
 
 - [Какое исследование назначить первым при подозрении на почечную колику у беременной?](https://meducation-ru.github.io/open-library/answers/ultrasound/pregnancy-renal-colic/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Наталья Сажина** · [Желчекаменная болезнь](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/ultrasound/bile-duct-stone-negative-scan.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/ultrasound/bile-duct-stone-negative-scan.md)

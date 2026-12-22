@@ -20,6 +20,10 @@
 
 - [Обязательно ли собирать суточную мочу для оценки альбуминурии?](https://meducation-ru.github.io/open-library/answers/nephrology/albumin-spot-urine/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Михаил Швецов** · [Протеинурия: патогенез, дифференциальная диагностика](https://www.mymeducation.ru/conf-nephrology)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/nephrology/albumin-after-exercise.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/nephrology/albumin-after-exercise.md)

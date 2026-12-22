@@ -20,6 +20,12 @@
 
 - [Полностью ли презерватив защищает от передачи генитального герпеса?](https://meducation-ru.github.io/open-library/answers/sexology/genital-herpes-condoms/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Оксана Богдашевская** · [ГУМС – из пустыни в оазис](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/menopauza-i-perimenopauza)
+
+- **Юлия Будик** · [МГТ и рак молочной железы: онкологические риски, стратегии профилактики и тактика у женщин с РМЖ в анамнезе](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/menopauza-i-perimenopauza)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/sexology/menopause-dryness-after-breast-cancer.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/sexology/menopause-dryness-after-breast-cancer.md)

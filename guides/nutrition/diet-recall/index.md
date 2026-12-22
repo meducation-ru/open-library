@@ -42,6 +42,10 @@
 
 - [Как сверить порцию на этикетке с записью в пищевом дневнике](https://meducation-ru.github.io/open-library/guides/nutrition/label-serving/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Татьяна Денисова** · [Level up стройности: от причин набора веса к снижению и стойким привычкам](https://www.mymeducation.ru/level-up-stroynosti)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/nutrition/diet-recall.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/nutrition/diet-recall.md)

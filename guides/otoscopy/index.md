@@ -30,6 +30,12 @@
 
 Карточка предназначена для разбора учебной фотографии. Она не устанавливает диагностические критерии.
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Арман Арасил** · [Ухо: отоскопия и эндоскопия среднего уха](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/endoskopiya)
+
+- **Дмитрий Якушев** · [Что такое отоскоп и как им пользоваться](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/otiatriya)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/otoscopy.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/otoscopy.md)

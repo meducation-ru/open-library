@@ -42,6 +42,10 @@
 
 - [Как сопоставить результаты ферритина из разных выписок](https://meducation-ru.github.io/open-library/guides/hematology/ferritin-context/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дарья Фёдорова** · [Подход к пациенту с жалобами на кровоточивость](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/hematology/bleeding-history.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/hematology/bleeding-history.md)

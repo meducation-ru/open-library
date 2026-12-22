@@ -20,6 +20,12 @@
 
 - [Нужен ли антибиотик взрослому с болью из-за пульпита?](https://meducation-ru.github.io/open-library/answers/dentistry/pulpitis-antibiotics/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Шазмим Хоссаин** · [Неотложная помощь: острая боль, удаление зубов и антибиотикотерапия](https://www.mymeducation.ru/dentistry-for-pregnant)
+
+- **Камила Едиханова** · [Тактика лечения беременных на терапевтическом приеме](https://www.mymeducation.ru/dentistry-for-pregnant)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/dentistry/pregnancy-urgent-dental-care.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/dentistry/pregnancy-urgent-dental-care.md)

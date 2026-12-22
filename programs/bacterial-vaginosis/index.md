@@ -9,5 +9,6 @@
 ## В открытой библиотеке
 
 - [Бесплатные лекции Meducation](https://meducation-ru.github.io/open-library/lectures/)
+- [Можно ли поставить диагноз бактериального вагиноза по результату ПАП-теста?](https://meducation-ru.github.io/open-library/answers/obgyn/pap-test-vaginosis/)
 
 [Указатель программ](https://meducation-ru.github.io/open-library/programs/index.md)

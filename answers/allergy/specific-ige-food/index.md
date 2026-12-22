@@ -20,6 +20,10 @@
 
 - [Могут ли антигистаминные препараты повлиять на результат кожных прик-тестов?](https://meducation-ru.github.io/open-library/answers/allergy/antihistamines-prick-tests/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дарья Левина** · [Пищевая аллергия у детей. Часть 1](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/allergy/specific-ige-food.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/allergy/specific-ige-food.md)

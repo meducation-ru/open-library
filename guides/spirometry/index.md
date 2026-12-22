@@ -33,6 +33,10 @@
 
 [Описание курса «Спирометрия. От техники до написания заключения»](https://www.mymeducation.ru/kursy-dlya-vrachey/pulmonologiya/spirometriya) поможет выбрать тему для тренировки. Этот лист предназначен для обсуждения учебных работ и не содержит правил клинической интерпретации.
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Яна Исаева** · [Расшифровка спирометрии](https://www.mymeducation.ru/kursy-dlya-vrachey/pulmonologiya/spirometriya)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/spirometry.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/spirometry.md)

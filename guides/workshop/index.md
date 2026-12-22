@@ -37,6 +37,10 @@
 
 На [странице практикума Meducation в Москве](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ofisnaya-gisteroskopiya) описана самостоятельная работа слушателей на биомоделях. Для конкретной группы уточните, как распределено время и когда преподаватель разбирает индивидуальные попытки.
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Юлия Глоба** · [Офисная гистероскопия. Что? Где? Когда?](https://www.mymeducation.ru/office-hysteroscopy)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/workshop.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/workshop.md)

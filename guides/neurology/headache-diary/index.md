@@ -43,6 +43,10 @@
 
 - [Что уточнить при утомляемости у взрослого с рассеянным склерозом](https://meducation-ru.github.io/open-library/guides/neurology/ms-fatigue/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Кирилл Скоробогатых** · [Головные боли у женщин](https://www.mymeducation.ru/extra)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/neurology/headache-diary.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/neurology/headache-diary.md)

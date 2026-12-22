@@ -28,6 +28,10 @@
 
 - [Что делать, если внезапная головная боль почти сразу достигла максимума?](https://meducation-ru.github.io/open-library/answers/neurology/thunderclap-headache/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Анастасия Белова** · [Мигрень – междисциплинарный подход. Взгляд гинеколога](https://www.mymeducation.ru/extra)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/neurology/migraine-mri.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/neurology/migraine-mri.md)

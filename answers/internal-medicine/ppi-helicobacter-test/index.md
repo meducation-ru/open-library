@@ -20,6 +20,10 @@
 
 - [Всем ли взрослым после выписки из стационара с пневмонией нужен контрольный рентген?](https://meducation-ru.github.io/open-library/answers/internal-medicine/pneumonia-follow-up-radiograph/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Юлия Хабарова** · [Хеликобактерная инфекция. Диагностика](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/internal-medicine/ppi-helicobacter-test.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/internal-medicine/ppi-helicobacter-test.md)

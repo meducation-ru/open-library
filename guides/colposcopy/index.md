@@ -47,6 +47,10 @@
 
 - [Origoni и соавт. Видимость стыка эпителиев, рисунок 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10252434/#diagnostics-13-01906-f002)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Анастасия Минаева** · [Кольпоскопия: от техники до заключения](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/patologii-vulvy-i-sheyki-matki)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/colposcopy.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/colposcopy.md)

@@ -16,6 +16,12 @@
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Оксана Богдашевская** · [Два берега одной проблемы: российские и международные рекомендации по ведению эктопической беременности](https://www.mymeducation.ru/ectopic-pregnancy)
+
+- **Екатерина Андреева** · [Эктопическая беременность: где искать и когда можно сказать «нашёл». Ультразвуковая анатомия, алгоритм поиска и диагностическая уверенность](https://www.mymeducation.ru/ectopic-pregnancy)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/ultrasound/pregnancy-unknown-location.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/ultrasound/pregnancy-unknown-location.md)

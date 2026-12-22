@@ -44,6 +44,12 @@
 
 - [Что уточнить о питании перед разбором обследования на целиакию](https://meducation-ru.github.io/open-library/guides/gastroenterology/celiac-test-context/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Варвара Веретюк** · [Синдром запора](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
+
+- **Елена Семенова, Юлия Хабарова** · [Римские критерии V. Изучаем, разбираем, применяем. Часть 2](https://www.mymeducation.ru/roman-criteria-v-2-part)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/gastroenterology/bowel-diary.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/gastroenterology/bowel-diary.md)

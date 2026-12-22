@@ -42,6 +42,12 @@
 
 - [Как разобрать дневник тазовой боли при подозрении на эндометриоз](https://meducation-ru.github.io/open-library/guides/obgyn/pelvic-pain-diary/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дианна Геворгян** · [Аномальное маточное кровотечение](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)
+
+- **Оксана Богдашевская** · [Аномальные маточные кровотечения](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/obgyn/menstrual-impact.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/obgyn/menstrual-impact.md)

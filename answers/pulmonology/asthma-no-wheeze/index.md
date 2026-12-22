@@ -20,6 +20,10 @@
 
 - [Что проверить перед усилением терапии, если астма плохо контролируется?](https://meducation-ru.github.io/open-library/answers/pulmonology/asthma-inhaler-check/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Аристица Костинова** · [Бронхиальная астма у взрослых](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/pulmonology/asthma-no-wheeze.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/pulmonology/asthma-no-wheeze.md)

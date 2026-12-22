@@ -41,6 +41,10 @@
 
 - [Как уточнить жалобу «пропало желание» в период менопаузы](https://meducation-ru.github.io/open-library/guides/sexology/menopause-intimacy/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дарья Огнева** · [Консультирование пациенток с проблемами в сексуальной сфере](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/seksualnoe-zdorovye)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/sexology/sexual-history.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/sexology/sexual-history.md)

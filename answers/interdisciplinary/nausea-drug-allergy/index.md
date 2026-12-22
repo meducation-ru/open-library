@@ -22,6 +22,10 @@
 
 - [Что записать в карте при подозрении на лекарственную аллергию?](https://meducation-ru.github.io/open-library/answers/interdisciplinary/document-drug-allergy/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Наталья Мальцева** · [Лекарственная аллергия. Общие принципы](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/interdisciplinary/nausea-drug-allergy.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/interdisciplinary/nausea-drug-allergy.md)

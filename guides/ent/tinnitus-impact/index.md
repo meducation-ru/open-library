@@ -42,6 +42,10 @@
 
 - [Что спросить у взрослого, который слышит речь, но плохо разбирает слова в шуме](https://meducation-ru.github.io/open-library/guides/ent/speech-in-noise/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Ольга Чернобаева** · [Ушной шум: алгоритмы диагностики и тактики ведения в рамках амбулаторного приема](https://www.mymeducation.ru/ear-noise)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/ent/tinnitus-impact.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/ent/tinnitus-impact.md)

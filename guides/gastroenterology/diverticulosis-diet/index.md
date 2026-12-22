@@ -38,6 +38,10 @@
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Юлия Хабарова** · [Дивертикулярная болезнь](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/gastroenterology/diverticulosis-diet.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/gastroenterology/diverticulosis-diet.md)

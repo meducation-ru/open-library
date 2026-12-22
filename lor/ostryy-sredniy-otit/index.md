@@ -56,6 +56,10 @@
 
 - [Когда у ребёнка с отитом нужно заподозрить мастоидит?](https://meducation-ru.github.io/open-library/answers/ent/otitis-mastoiditis-signs/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дмитрий Якушев, Евгений Сенюта** · [Антибиотики при отите: назначать нельзя выжидать](https://www.mymeducation.ru/antibiotiki)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/ent/acute-otitis-amoxicillin.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/ent/acute-otitis-amoxicillin.md)

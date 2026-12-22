@@ -46,6 +46,12 @@
 
 - [Как описать неполную визуализацию поджелудочной железы на УЗИ](https://meducation-ru.github.io/open-library/guides/ultrasound/limited-view/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Снежана Бурякова** · [O-RADS: современная система оценки образований яичников](https://www.mymeducation.ru/ne-prosto-kista)
+
+- **Анастасия Петренко** · [Не просто киста: от ультразвуковой диагностики к тактике ведения образований яичников](https://www.mymeducation.ru/ne-prosto-kista)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/ultrasound/prior-exams.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/ultrasound/prior-exams.md)

@@ -20,6 +20,10 @@
 
 - [Можно ли поставить диагноз бактериального вагиноза по результату ПАП-теста?](https://meducation-ru.github.io/open-library/answers/obgyn/pap-test-vaginosis/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Оксана Богдашевская** · [Молочница на ПОВТОРЕ](https://www.mymeducation.ru/thrush-on-repeate)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/obgyn/candida-negative-microscopy.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/obgyn/candida-negative-microscopy.md)

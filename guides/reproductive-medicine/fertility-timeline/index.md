@@ -42,6 +42,10 @@
 
 - [Как объяснить паре, почему показатели успеха ЭКО различаются](https://meducation-ru.github.io/open-library/guides/reproductive-medicine/ivf-outcomes/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Анна Смирнова** · [Причины и диагностика бесплодия](https://www.mymeducation.ru/kursy-dlya-vrachey/reproduktologiya/besplodie)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/reproductive-medicine/fertility-timeline.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/reproductive-medicine/fertility-timeline.md)

@@ -42,6 +42,10 @@
 
 - [Обильные менструации. Как описать влияние кровотечения на повседневную жизнь](https://meducation-ru.github.io/open-library/guides/obgyn/menstrual-impact/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Оксана Богдашевская** · [Диагностика эндометриоза](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ambulatornaya-ginekologiya)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/obgyn/pelvic-pain-diary.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/obgyn/pelvic-pain-diary.md)

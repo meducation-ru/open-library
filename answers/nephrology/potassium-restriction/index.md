@@ -20,6 +20,10 @@
 
 - [Может ли интенсивная тренировка повлиять на анализ мочи на альбумин?](https://meducation-ru.github.io/open-library/answers/nephrology/albumin-after-exercise/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Татьяна Фролова** · [Питание при ХБП С4-5 и СД2](https://www.mymeducation.ru/conf-nephrology)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/nephrology/potassium-restriction.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/nephrology/potassium-restriction.md)

@@ -42,6 +42,10 @@
 
 - [Как разобрать дневник стула при жалобе на запор](https://meducation-ru.github.io/open-library/guides/gastroenterology/bowel-diary/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Елена Семенова** · [Рекомендации по целиакии](https://www.mymeducation.ru/eliac-disease)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/gastroenterology/celiac-test-context.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/gastroenterology/celiac-test-context.md)

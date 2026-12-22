@@ -38,6 +38,10 @@
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Алёна Карпова** · [ИМВП у детей, особенности сбора анализа мочи у детей](https://www.mymeducation.ru/conf-nephrology)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/pediatrics/urine-before-antibiotics.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/pediatrics/urine-before-antibiotics.md)

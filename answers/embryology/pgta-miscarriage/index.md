@@ -20,6 +20,10 @@
 
 - [Нужно ли делать вспомогательный хетчинг перед каждым переносом эмбриона?](https://meducation-ru.github.io/open-library/answers/embryology/assisted-hatching/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Светлана Авдейчик** · [Хромосомный мозаицизм у эмбрионов человека](https://www.mymeducation.ru/khromosomnyj-mozaiczizm)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/embryology/pgta-miscarriage.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/embryology/pgta-miscarriage.md)

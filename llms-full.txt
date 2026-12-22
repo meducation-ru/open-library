@@ -22,6 +22,10 @@
 
 - [Означает ли положительный анализ на специфический IgE к продукту пищевую аллергию?](https://meducation-ru.github.io/open-library/answers/allergy/specific-ige-food/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Татьяна Дзядук** · [Алгоритм аллергообследования](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/allergy/antihistamines-prick-tests.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/allergy/antihistamines-prick-tests.md)
@@ -51,6 +55,12 @@
 Материал для врачей. Текст и источники обновлены 2026-12-17. Первая публикация 2026-12-17. Учебные примеры вымышлены. Текст подготовлен с участием ИИ, пока без независимой врачебной рецензии.
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Мария Журавлёва** · [Атопический дерматит](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
+
+- **Дарья Левина** · [Пищевая аллергия у детей. Часть 1](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
@@ -98,6 +108,10 @@
 - [Означает ли положительный анализ на специфический IgE к продукту пищевую аллергию?](https://meducation-ru.github.io/open-library/answers/allergy/specific-ige-food/)
 
 - [Могут ли антигистаминные препараты повлиять на результат кожных прик-тестов?](https://meducation-ru.github.io/open-library/answers/allergy/antihistamines-prick-tests/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дарья Левина** · [Пищевая аллергия у детей. Часть 1](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -166,6 +180,10 @@
 - [Означает ли аллергия на креветки «аллергию на йод» и противопоказание к КТ с контрастом?](https://meducation-ru.github.io/open-library/answers/allergy/seafood-contrast/)
 
 - [Могут ли антигистаминные препараты повлиять на результат кожных прик-тестов?](https://meducation-ru.github.io/open-library/answers/allergy/antihistamines-prick-tests/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дарья Левина** · [Пищевая аллергия у детей. Часть 1](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -635,6 +653,12 @@
 
 - [Нужен ли антибиотик взрослому с болью из-за пульпита?](https://meducation-ru.github.io/open-library/answers/dentistry/pulpitis-antibiotics/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Шазмим Хоссаин** · [Неотложная помощь: острая боль, удаление зубов и антибиотикотерапия](https://www.mymeducation.ru/dentistry-for-pregnant)
+
+- **Камила Едиханова** · [Тактика лечения беременных на терапевтическом приеме](https://www.mymeducation.ru/dentistry-for-pregnant)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/dentistry/pregnancy-urgent-dental-care.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/dentistry/pregnancy-urgent-dental-care.md)
@@ -705,6 +729,10 @@
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Мария Журавлёва** · [Акне. Диагностика. Возможности местной и системной терапии](https://www.mymeducation.ru/kursy-dlya-vrachey/pediatriya/kak-lechit-podrostkov)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/dermatology/acne-clindamycin.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/dermatology/acne-clindamycin.md)
@@ -738,6 +766,10 @@
 - [Можно ли назначить противогрибковые таблетки только по внешнему виду ногтя?](https://meducation-ru.github.io/open-library/answers/dermatology/onychomycosis-confirmation/)
 
 - [Нужен ли антибиотик при мокнутии и корках на фоне экземы?](https://meducation-ru.github.io/open-library/answers/dermatology/eczema-crusting-antibiotics/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Мария Журавлёва** · [Акне. Диагностика. Возможности местной и системной терапии](https://www.mymeducation.ru/kursy-dlya-vrachey/pediatriya/kak-lechit-podrostkov)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -777,6 +809,10 @@
 
 - [Можно ли назначить противогрибковые таблетки только по внешнему виду ногтя?](https://meducation-ru.github.io/open-library/answers/dermatology/onychomycosis-confirmation/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Мария Журавлёва** · [Атопический дерматит](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/dermatology/eczema-crusting-antibiotics.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/dermatology/eczema-crusting-antibiotics.md)
@@ -810,6 +846,10 @@
 - [Можно ли назначить противогрибковые таблетки только по внешнему виду ногтя?](https://meducation-ru.github.io/open-library/answers/dermatology/onychomycosis-confirmation/)
 
 - [Нужен ли антибиотик при мокнутии и корках на фоне экземы?](https://meducation-ru.github.io/open-library/answers/dermatology/eczema-crusting-antibiotics/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Вера Воронина** · [Псориаз, о котором не принято говорить](https://www.mymeducation.ru/kursy-dlya-vrachey/dermatologiya/psoriaz)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -977,6 +1017,10 @@
 
 - [Нужно ли делать вспомогательный хетчинг перед каждым переносом эмбриона?](https://meducation-ru.github.io/open-library/answers/embryology/assisted-hatching/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Светлана Авдейчик** · [Хромосомный мозаицизм у эмбрионов человека](https://www.mymeducation.ru/khromosomnyj-mozaiczizm)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/embryology/pgta-miscarriage.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/embryology/pgta-miscarriage.md)
@@ -1043,6 +1087,10 @@
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Виктория Садовская** · [Узловой зоб](https://www.mymeducation.ru/kursy-dlya-vrachey/endokrinologiya/shchitovidnaya-zheleza)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/endocrinology/euthyroid-goitre.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/endocrinology/euthyroid-goitre.md)
@@ -1076,6 +1124,10 @@
 - [Стоит ли проверять ТТГ во время острого заболевания?](https://meducation-ru.github.io/open-library/answers/endocrinology/tsh-acute-illness/)
 
 - [Всем ли взрослым с тиреотоксикозом нужно УЗИ щитовидной железы?](https://meducation-ru.github.io/open-library/answers/endocrinology/thyrotoxicosis-ultrasound/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Маргарита Самсонова** · [Физиология щитовидной железы](https://www.mymeducation.ru/kursy-dlya-vrachey/endokrinologiya/shchitovidnaya-zheleza)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -1113,6 +1165,10 @@
 
 - [Всем ли взрослым с тиреотоксикозом нужно УЗИ щитовидной железы?](https://meducation-ru.github.io/open-library/answers/endocrinology/thyrotoxicosis-ultrasound/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Елена Маслова** · [Тиреоидиты](https://www.mymeducation.ru/kursy-dlya-vrachey/endokrinologiya/shchitovidnaya-zheleza)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/endocrinology/thyroid-antibodies.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/endocrinology/thyroid-antibodies.md)
@@ -1147,6 +1203,10 @@
 
 - [Стоит ли проверять ТТГ во время острого заболевания?](https://meducation-ru.github.io/open-library/answers/endocrinology/tsh-acute-illness/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Анастасия Михайлова** · [Тиреотоксикоз](https://www.mymeducation.ru/kursy-dlya-vrachey/endokrinologiya/shchitovidnaya-zheleza)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/endocrinology/thyrotoxicosis-ultrasound.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/endocrinology/thyrotoxicosis-ultrasound.md)
@@ -1180,6 +1240,10 @@
 - [Нужно ли повторно сдавать антитела к ТПО при тиреоидите Хашимото?](https://meducation-ru.github.io/open-library/answers/endocrinology/thyroid-antibodies/)
 
 - [Всем ли взрослым с тиреотоксикозом нужно УЗИ щитовидной железы?](https://meducation-ru.github.io/open-library/answers/endocrinology/thyrotoxicosis-ultrasound/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Маргарита Самсонова** · [Физиология щитовидной железы](https://www.mymeducation.ru/kursy-dlya-vrachey/endokrinologiya/shchitovidnaya-zheleza)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -1224,6 +1288,12 @@
 - [Когда после острого среднего отита у ребёнка нужно проверить, осталась ли жидкость за барабанной перепонкой?](https://meducation-ru.github.io/open-library/answers/ent/otitis-hearing-follow-up/)
 
 - [Когда у ребёнка с отитом нужно заподозрить мастоидит?](https://meducation-ru.github.io/open-library/answers/ent/otitis-mastoiditis-signs/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Ольга Чернобаева** · [Алгоритм аудиологического ведения детей с экссудативным средним отитом до и после операции](https://www.mymeducation.ru/exudative-otitis-media)
+
+- **Марта Добрякова** · [Экссудативный средний отит](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/otiatriya)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -1277,6 +1347,10 @@
 
 - [Когда у ребёнка с отитом нужно заподозрить мастоидит?](https://meducation-ru.github.io/open-library/answers/ent/otitis-mastoiditis-signs/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дмитрий Якушев** · [Острый средний отит](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/otiatriya)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/ent/otitis-analgesic-drops.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/ent/otitis-analgesic-drops.md)
@@ -1325,6 +1399,10 @@
 
 - [Когда у ребёнка с отитом нужно заподозрить мастоидит?](https://meducation-ru.github.io/open-library/answers/ent/otitis-mastoiditis-signs/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дмитрий Якушев, Евгений Сенюта** · [Антибиотики при отите: назначать нельзя выжидать](https://www.mymeducation.ru/antibiotiki)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/ent/otitis-antibiotic-duration.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/ent/otitis-antibiotic-duration.md)
@@ -1368,6 +1446,12 @@
 - [Помогают ли сосудосуживающие капли в нос при остром среднем отите у ребёнка?](https://meducation-ru.github.io/open-library/answers/ent/otitis-nasal-decongestants/)
 
 - [Когда у ребёнка с отитом нужно заподозрить мастоидит?](https://meducation-ru.github.io/open-library/answers/ent/otitis-mastoiditis-signs/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Ольга Чернобаева** · [Алгоритм аудиологического ведения детей с экссудативным средним отитом до и после операции](https://www.mymeducation.ru/exudative-otitis-media)
+
+- **Дмитрий Якушев** · [Острый средний отит](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/otiatriya)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -1419,6 +1503,10 @@
 
 - [Когда после острого среднего отита у ребёнка нужно проверить, осталась ли жидкость за барабанной перепонкой?](https://meducation-ru.github.io/open-library/answers/ent/otitis-hearing-follow-up/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дмитрий Якушев** · [Острый средний отит](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/otiatriya)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/ent/otitis-mastoiditis-signs.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/ent/otitis-mastoiditis-signs.md)
@@ -1462,6 +1550,10 @@
 - [Когда после острого среднего отита у ребёнка нужно проверить, осталась ли жидкость за барабанной перепонкой?](https://meducation-ru.github.io/open-library/answers/ent/otitis-hearing-follow-up/)
 
 - [Когда у ребёнка с отитом нужно заподозрить мастоидит?](https://meducation-ru.github.io/open-library/answers/ent/otitis-mastoiditis-signs/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дмитрий Якушев** · [Острый средний отит](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/otiatriya)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -1513,6 +1605,10 @@
 
 - [Когда у ребёнка с отитом нужно заподозрить мастоидит?](https://meducation-ru.github.io/open-library/answers/ent/otitis-mastoiditis-signs/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дмитрий Якушев, Евгений Сенюта** · [Антибиотики при отите: назначать нельзя выжидать](https://www.mymeducation.ru/antibiotiki)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/ent/otitis-observation.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/ent/otitis-observation.md)
@@ -1546,6 +1642,10 @@
 Материал для врачей. Текст и источники обновлены 2026-12-17. Первая публикация 2026-12-17. Учебные примеры вымышлены. Текст подготовлен с участием ИИ, пока без независимой врачебной рецензии.
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Виктория Черкезия** · [«Успеть за 72 часа» – внезапная сенсоневральная тугоухость у детей и взрослых](https://www.mymeducation.ru/evident2026)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
@@ -1679,6 +1779,12 @@
 
 - [Как измерить артериальное давление при нерегулярном пульсе?](https://meducation-ru.github.io/open-library/answers/functional-diagnostics/irregular-pulse-pressure/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **София Овчинникова** · [СОАС – базовый минимум и роскошный максимум](https://www.mymeducation.ru/evident2026)
+
+- **Анна Луничева** · [Выбор метода диагностики СОАС по типу пациента](https://www.mymeducation.ru/konferencia-evident2026)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/functional-diagnostics/sleep-oximetry.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/functional-diagnostics/sleep-oximetry.md)
@@ -1715,6 +1821,12 @@
 
 - [Как измерить артериальное давление при нерегулярном пульсе?](https://meducation-ru.github.io/open-library/answers/functional-diagnostics/irregular-pulse-pressure/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Яна Исаева** · [Расшифровка спирометрии](https://www.mymeducation.ru/kursy-dlya-vrachey/pulmonologiya/spirometriya)
+
+- **Яна Исаева** · [Техника проведения спирометрии](https://www.mymeducation.ru/kursy-dlya-vrachey/pulmonologiya/spirometriya)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/functional-diagnostics/spirometry-cough.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/functional-diagnostics/spirometry-cough.md)
@@ -1748,6 +1860,10 @@
 Материал для врачей. Текст и источники обновлены 2026-12-17. Первая публикация 2026-12-17. Учебные примеры вымышлены. Текст подготовлен с участием ИИ, пока без независимой врачебной рецензии.
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Юлия Хабарова** · [Дивертикулярная болезнь](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
@@ -1783,6 +1899,10 @@
 
 - [Нужно ли проверять эрадикацию Helicobacter pylori, если жалобы прошли?](https://meducation-ru.github.io/open-library/answers/gastroenterology/helicobacter-eradication-check/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Елена Семенова** · [Рекомендации по целиакии](https://www.mymeducation.ru/eliac-disease)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/gastroenterology/gluten-before-testing.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/gastroenterology/gluten-before-testing.md)
@@ -1816,6 +1936,10 @@
 - [Нужно ли исключать все молочные продукты при непереносимости лактозы?](https://meducation-ru.github.io/open-library/answers/gastroenterology/lactose-dairy/)
 
 - [Обязательна ли колоноскопия для подтверждения синдрома раздражённого кишечника?](https://meducation-ru.github.io/open-library/answers/gastroenterology/ibs-colonoscopy/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Юлия Хабарова** · [Хеликобактерная инфекция. Лечение](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -1851,6 +1975,12 @@
 
 - [Нужно ли проверять эрадикацию Helicobacter pylori, если жалобы прошли?](https://meducation-ru.github.io/open-library/answers/gastroenterology/helicobacter-eradication-check/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Юлия Хабарова** · [Синдром раздраженного кишечника. Диагностика](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
+
+- **Елена Семенова, Юлия Хабарова** · [Римские критерии V. Изучаем, разбираем, применяем. Часть 2](https://www.mymeducation.ru/roman-criteria-v-2-part)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/gastroenterology/ibs-colonoscopy.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/gastroenterology/ibs-colonoscopy.md)
@@ -1885,6 +2015,10 @@
 
 - [Нужно ли проверять эрадикацию Helicobacter pylori, если жалобы прошли?](https://meducation-ru.github.io/open-library/answers/gastroenterology/helicobacter-eradication-check/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Юлия Хабарова** · [Недостаточность дисахаридаз](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/gastroenterology/lactose-dairy.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/gastroenterology/lactose-dairy.md)
@@ -1918,6 +2052,10 @@
 - [Что означает вариант неопределённой значимости (VUS) в анализе на наследственный рак?](https://meducation-ru.github.io/open-library/answers/genetics/cancer-variant-uncertain/)
 
 - [Кого в семье обследовать первым при подозрении на наследственный рак?](https://meducation-ru.github.io/open-library/answers/genetics/cancer-family-first/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Иван Луев** · [Здоровье молочной железы](https://www.mymeducation.ru/mammologicheskij-intensiv)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -2085,6 +2223,10 @@
 
 - [Может ли быть дефицит железа при нормальном гемоглобине?](https://meducation-ru.github.io/open-library/answers/hematology/iron-normal-haemoglobin/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Ольга Пособнова** · [Дефицит железа и анемии у небеременных](https://www.mymeducation.ru/anemii-i-deficzit-zheleza)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/hematology/ferritin-inflammation.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/hematology/ferritin-inflammation.md)
@@ -2187,6 +2329,10 @@
 
 - [Исключает ли нормальный ферритин дефицит железа при хроническом воспалении?](https://meducation-ru.github.io/open-library/answers/hematology/ferritin-inflammation/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Ольга Пособнова** · [Дефицит железа и анемии у небеременных](https://www.mymeducation.ru/anemii-i-deficzit-zheleza)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/hematology/iron-normal-haemoglobin.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/hematology/iron-normal-haemoglobin.md)
@@ -2218,6 +2364,10 @@
 Материал для врачей. Текст и источники обновлены 2026-12-17. Первая публикация 2026-12-17. Учебные примеры вымышлены. Текст подготовлен с участием ИИ, пока без независимой врачебной рецензии.
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Евгений Илюхин** · [Тромбофилии](https://www.mymeducation.ru/hemostasis)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
@@ -2697,6 +2847,10 @@
 
 - [Нужно ли вносить безрецептурные препараты в список лекарств при госпитализации?](https://meducation-ru.github.io/open-library/answers/interdisciplinary/reconcile-medicines/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Наталья Мальцева** · [Лекарственная аллергия. Общие принципы](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/interdisciplinary/document-drug-allergy.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/interdisciplinary/document-drug-allergy.md)
@@ -2732,6 +2886,10 @@
 - [Нужно ли вносить безрецептурные препараты в список лекарств при госпитализации?](https://meducation-ru.github.io/open-library/answers/interdisciplinary/reconcile-medicines/)
 
 - [Что записать в карте при подозрении на лекарственную аллергию?](https://meducation-ru.github.io/open-library/answers/interdisciplinary/document-drug-allergy/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Наталья Мальцева** · [Лекарственная аллергия. Общие принципы](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -2895,6 +3053,10 @@ NICE не рекомендует делать контрольный снимо�
 
 - [Всем ли взрослым после выписки из стационара с пневмонией нужен контрольный рентген?](https://meducation-ru.github.io/open-library/answers/internal-medicine/pneumonia-follow-up-radiograph/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Юлия Хабарова** · [Хеликобактерная инфекция. Диагностика](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/internal-medicine/ppi-helicobacter-test.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/internal-medicine/ppi-helicobacter-test.md)
@@ -2928,6 +3090,10 @@ NICE не рекомендует делать контрольный снимо�
 - [Всем ли взрослым после выписки из стационара с пневмонией нужен контрольный рентген?](https://meducation-ru.github.io/open-library/answers/internal-medicine/pneumonia-follow-up-radiograph/)
 
 - [Нужен ли перерыв в приёме ингибиторов протонной помпы перед тестом на Helicobacter pylori?](https://meducation-ru.github.io/open-library/answers/internal-medicine/ppi-helicobacter-test/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Анна Яковлева** · [Боль в горле: что важно не упустить на приёме](https://www.mymeducation.ru/evident2025)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -2995,6 +3161,10 @@ NICE не рекомендует делать контрольный снимо�
 
 - [Обязательно ли собирать суточную мочу для оценки альбуминурии?](https://meducation-ru.github.io/open-library/answers/nephrology/albumin-spot-urine/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Михаил Швецов** · [Протеинурия: патогенез, дифференциальная диагностика](https://www.mymeducation.ru/conf-nephrology)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/nephrology/albumin-after-exercise.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/nephrology/albumin-after-exercise.md)
@@ -3028,6 +3198,10 @@ NICE не рекомендует делать контрольный снимо�
 - [Достаточно ли однократного снижения расчётной СКФ для диагноза хронической болезни почек?](https://meducation-ru.github.io/open-library/answers/nephrology/single-egfr/)
 
 - [Может ли интенсивная тренировка повлиять на анализ мочи на альбумин?](https://meducation-ru.github.io/open-library/answers/nephrology/albumin-after-exercise/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Михаил Швецов** · [Протеинурия: патогенез, дифференциальная диагностика](https://www.mymeducation.ru/conf-nephrology)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -3094,6 +3268,10 @@ NICE не рекомендует делать контрольный снимо�
 - [Обязательно ли собирать суточную мочу для оценки альбуминурии?](https://meducation-ru.github.io/open-library/answers/nephrology/albumin-spot-urine/)
 
 - [Может ли интенсивная тренировка повлиять на анализ мочи на альбумин?](https://meducation-ru.github.io/open-library/answers/nephrology/albumin-after-exercise/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Татьяна Фролова** · [Питание при ХБП С4-5 и СД2](https://www.mymeducation.ru/conf-nephrology)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -3202,6 +3380,10 @@ NICE не рекомендует делать контрольный снимо�
 - [Можно ли отменить вызов скорой помощи, если речь и сила в руке уже восстановились?](https://meducation-ru.github.io/open-library/answers/neurology/transient-stroke-symptoms/)
 
 - [Что делать, если внезапная головная боль почти сразу достигла максимума?](https://meducation-ru.github.io/open-library/answers/neurology/thunderclap-headache/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Анастасия Белова** · [Мигрень – междисциплинарный подход. Взгляд гинеколога](https://www.mymeducation.ru/extra)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -3517,6 +3699,10 @@ NICE не рекомендует делать контрольный снимо�
 
 - [Можно ли поставить диагноз бактериального вагиноза по результату ПАП-теста?](https://meducation-ru.github.io/open-library/answers/obgyn/pap-test-vaginosis/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Оксана Богдашевская** · [Молочница на ПОВТОРЕ](https://www.mymeducation.ru/thrush-on-repeate)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/obgyn/candida-negative-microscopy.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/obgyn/candida-negative-microscopy.md)
@@ -3565,6 +3751,10 @@ NICE не рекомендует делать контрольный снимо�
 - [Можно ли поставить диагноз бактериального вагиноза по результату ПАП-теста?](https://meducation-ru.github.io/open-library/answers/obgyn/pap-test-vaginosis/)
 
 - [Исключает ли отрицательная микроскопия мазка вульвовагинальный кандидоз?](https://meducation-ru.github.io/open-library/answers/obgyn/candida-negative-microscopy/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Оксана Богдашевская** · [Молочница на ПОВТОРЕ](https://www.mymeducation.ru/thrush-on-repeate)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -3634,6 +3824,12 @@ NICE не рекомендует делать контрольный снимо�
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дианна Геворгян** · [Аномальное маточное кровотечение](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)
+
+- **Оксана Богдашевская** · [Аномальные маточные кровотечения](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/obgyn/heavy-periods-hormones.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/obgyn/heavy-periods-hormones.md)
@@ -3669,6 +3865,10 @@ NICE не рекомендует делать контрольный снимо�
 - [Сколько фолиевой кислоты принимать при планировании беременности?](https://meducation-ru.github.io/open-library/answers/obgyn/folic-acid/)
 
 - [Исключает ли отрицательная микроскопия мазка вульвовагинальный кандидоз?](https://meducation-ru.github.io/open-library/answers/obgyn/candida-negative-microscopy/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Полина Шадрова** · [Бактериальный вагиноз](https://www.mymeducation.ru/bacterial-vaginosis)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -3835,6 +4035,10 @@ NICE не рекомендует делать контрольный снимо�
 - [Помогает ли отказ от сахара уменьшить злокачественную опухоль?](https://meducation-ru.github.io/open-library/answers/oncology/sugar-and-cancer/)
 
 - [Можно ли заразиться раком при бытовом контакте с пациентом?](https://meducation-ru.github.io/open-library/answers/oncology/cancer-contagious/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Анастасия Петренко** · [Не просто киста: от ультразвуковой диагностики к тактике ведения образований яичников](https://www.mymeducation.ru/ne-prosto-kista)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -4054,6 +4258,10 @@ NICE не рекомендует делать контрольный снимо�
 
 - [Нужно ли прерывать грудное вскармливание на время отпаивания ребёнка при гастроэнтерите?](https://meducation-ru.github.io/open-library/answers/pediatrics/gastroenteritis-breastfeeding/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Андрей Корсунов** · [Как не упасть в грязь лицом в сезон ОРВИ: красные флаги, которые нельзя пропустить](https://www.mymeducation.ru/sezon-orvi)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/pediatrics/bronchiolitis-antibiotics.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/pediatrics/bronchiolitis-antibiotics.md)
@@ -4091,6 +4299,10 @@ NICE не рекомендует делать контрольный снимо�
 - [Нужно ли давать жаропонижающее ребёнку младше пяти лет только ради снижения температуры?](https://meducation-ru.github.io/open-library/answers/pediatrics/fever-discomfort/)
 
 - [Нужно ли прерывать грудное вскармливание на время отпаивания ребёнка при гастроэнтерите?](https://meducation-ru.github.io/open-library/answers/pediatrics/gastroenteritis-breastfeeding/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Андрей Корсунов** · [Как не упасть в грязь лицом в сезон ОРВИ: красные флаги, которые нельзя пропустить](https://www.mymeducation.ru/sezon-orvi)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -4170,6 +4382,10 @@ NICE не рекомендует делать контрольный снимо�
 
 - [Нужно ли делать рентген грудной клетки каждому ребёнку с бронхиолитом?](https://meducation-ru.github.io/open-library/answers/pediatrics/bronchiolitis-chest-xray/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Алена Чубарова** · [Регидратация и инфузионная терапия при кишечных инфекциях у детей](https://www.mymeducation.ru/pediatrics_knowledge)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/pediatrics/gastroenteritis-breastfeeding.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/pediatrics/gastroenteritis-breastfeeding.md)
@@ -4201,6 +4417,10 @@ NICE не рекомендует делать контрольный снимо�
 Материал для врачей. Текст и источники обновлены 2026-12-17. Первая публикация 2026-12-17. Учебные примеры вымышлены. Текст подготовлен с участием ИИ, пока без независимой врачебной рецензии.
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Алёна Карпова** · [ИМВП у детей, особенности сбора анализа мочи у детей](https://www.mymeducation.ru/conf-nephrology)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
@@ -4408,6 +4628,10 @@ NICE не рекомендует делать контрольный снимо�
 
 - [Можно ли исключить бронхиальную астму, если на приёме у взрослого нет хрипов?](https://meducation-ru.github.io/open-library/answers/pulmonology/asthma-no-wheeze/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Аристица Костинова** · [Бронхиальная астма у взрослых](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/pulmonology/asthma-inhaler-check.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/pulmonology/asthma-inhaler-check.md)
@@ -4441,6 +4665,10 @@ NICE не рекомендует делать контрольный снимо�
 - [Можно ли поставить диагноз ХОБЛ по рентгенограмме грудной клетки?](https://meducation-ru.github.io/open-library/answers/pulmonology/copd-chest-xray/)
 
 - [Что проверить перед усилением терапии, если астма плохо контролируется?](https://meducation-ru.github.io/open-library/answers/pulmonology/asthma-inhaler-check/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Аристица Костинова** · [Бронхиальная астма у взрослых](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -4543,6 +4771,10 @@ NICE не рекомендует делать контрольный снимо�
 Материал для врачей. Текст и источники обновлены 2026-12-17. Первая публикация 2026-12-17. Учебные примеры вымышлены. Текст подготовлен с участием ИИ, пока без независимой врачебной рецензии.
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Аристица Костинова** · [Бронхиальная астма у взрослых](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
@@ -4748,6 +4980,10 @@ NICE не рекомендует делать контрольный снимо�
 
 - [Когда назначать спермограмму при обследовании пары по поводу бесплодия?](https://meducation-ru.github.io/open-library/answers/reproductive-medicine/semen-analysis-timing/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Кирилл Дворцов** · [Сниженный овариальный резерв – приговор?](https://www.mymeducation.ru/repro-best-time)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/reproductive-medicine/amh-cycle.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/reproductive-medicine/amh-cycle.md)
@@ -4786,6 +5022,12 @@ NICE не рекомендует делать контрольный снимо�
 
 - [Когда назначать спермограмму при обследовании пары по поводу бесплодия?](https://meducation-ru.github.io/open-library/answers/reproductive-medicine/semen-analysis-timing/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Елена Кузнецова** · [Современный взгляд на тактику ведения пациентов со сниженным овариальным резервом до 40 и старше 40 лет. Разборы клинических случаев](https://www.mymeducation.ru/ovarian-reserve)
+
+- **Кирилл Дворцов** · [Сниженный овариальный резерв – приговор?](https://www.mymeducation.ru/repro-best-time)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/reproductive-medicine/low-amh-conception.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/reproductive-medicine/low-amh-conception.md)
@@ -4823,6 +5065,10 @@ NICE не рекомендует делать контрольный снимо�
 - [Исключает ли низкий АМГ возможность самостоятельной беременности?](https://meducation-ru.github.io/open-library/answers/reproductive-medicine/low-amh-conception/)
 
 - [Когда назначать спермограмму при обследовании пары по поводу бесплодия?](https://meducation-ru.github.io/open-library/answers/reproductive-medicine/semen-analysis-timing/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Вера Мокийчук** · [Недостаточность лютеиновой фазы: миф или реальность?](https://www.mymeducation.ru/lutein-phase-failure)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -4889,6 +5135,10 @@ NICE не рекомендует делать контрольный снимо�
 - [Когда сдавать прогестерон, чтобы подтвердить овуляцию?](https://meducation-ru.github.io/open-library/answers/reproductive-medicine/progesterone-timing/)
 
 - [Исключает ли низкий АМГ возможность самостоятельной беременности?](https://meducation-ru.github.io/open-library/answers/reproductive-medicine/low-amh-conception/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Юрий Кастрикин** · [Анализ спермограммы в соответствии с руководством ВОЗ](https://www.mymeducation.ru/andro-old)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -5136,6 +5386,10 @@ NICE не рекомендует делать контрольный снимо�
 
 - [Что предложить при сухости влагалища в менопаузе после лечения рака молочной железы?](https://meducation-ru.github.io/open-library/answers/sexology/menopause-dryness-after-breast-cancer/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Полина Шадрова** · [Генитальный герпес](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/infekcii-v-ginekologii)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/sexology/genital-herpes-condoms.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/sexology/genital-herpes-condoms.md)
@@ -5165,6 +5419,12 @@ NICE не рекомендует делать контрольный снимо�
 Материал для врачей. Текст и источники обновлены 2026-12-17. Первая публикация 2026-12-17. Учебные примеры вымышлены. Текст подготовлен с участием ИИ, пока без независимой врачебной рецензии.
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Татьяна Румянцева** · [ВПЧ: простые истины и новые горизонты](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/infekcii-v-ginekologii)
+
+- **Анастасия Минаева** · [Новые тренды в диагностике и лечении ВПЧ-ассоциированных заболеваний](https://www.mymeducation.ru/trends-hpv)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
@@ -5233,6 +5493,12 @@ NICE не рекомендует делать контрольный снимо�
 - [Можно ли использовать вазелин как смазку с латексным презервативом?](https://meducation-ru.github.io/open-library/answers/sexology/latex-lubricant/)
 
 - [Полностью ли презерватив защищает от передачи генитального герпеса?](https://meducation-ru.github.io/open-library/answers/sexology/genital-herpes-condoms/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Оксана Богдашевская** · [ГУМС – из пустыни в оазис](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/menopauza-i-perimenopauza)
+
+- **Юлия Будик** · [МГТ и рак молочной железы: онкологические риски, стратегии профилактики и тактика у женщин с РМЖ в анамнезе](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/menopauza-i-perimenopauza)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -5374,6 +5640,10 @@ NICE не рекомендует делать контрольный снимо�
 
 - [Нужно ли профилактически наносить мазь с антибиотиком на послеоперационный шов?](https://meducation-ru.github.io/open-library/answers/surgery/wound-topical-antibiotic/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Наталья Сажина** · [Желчекаменная болезнь](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/surgery/silent-gallstones.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/surgery/silent-gallstones.md)
@@ -5454,6 +5724,10 @@ NICE не рекомендует делать контрольный снимо�
 
 - [Какое исследование назначить первым при подозрении на почечную колику у беременной?](https://meducation-ru.github.io/open-library/answers/ultrasound/pregnancy-renal-colic/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Наталья Сажина** · [Желчекаменная болезнь](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/ultrasound/bile-duct-stone-negative-scan.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/ultrasound/bile-duct-stone-negative-scan.md)
@@ -5487,6 +5761,10 @@ NICE не рекомендует делать контрольный снимо�
 - [Какое исследование назначить первым при подозрении на почечную колику у беременной?](https://meducation-ru.github.io/open-library/answers/ultrasound/pregnancy-renal-colic/)
 
 - [Можно ли исключить камень общего жёлчного протока по отрицательному результату УЗИ?](https://meducation-ru.github.io/open-library/answers/ultrasound/bile-duct-stone-negative-scan/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Оксана Богдашевская** · [Диагностика эндометриоза](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ambulatornaya-ginekologiya)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -5592,6 +5870,12 @@ NICE не рекомендует делать контрольный снимо�
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Оксана Богдашевская** · [Два берега одной проблемы: российские и международные рекомендации по ведению эктопической беременности](https://www.mymeducation.ru/ectopic-pregnancy)
+
+- **Екатерина Андреева** · [Эктопическая беременность: где искать и когда можно сказать «нашёл». Ультразвуковая анатомия, алгоритм поиска и диагностическая уверенность](https://www.mymeducation.ru/ectopic-pregnancy)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/ultrasound/pregnancy-unknown-location.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/ultrasound/pregnancy-unknown-location.md)
@@ -5655,6 +5939,10 @@ NICE не рекомендует делать контрольный снимо�
 Материал для врачей. Текст и источники обновлены 2026-12-17. Первая публикация 2026-12-17. Учебные примеры вымышлены. Текст подготовлен с участием ИИ, пока без независимой врачебной рецензии.
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Артём Локтев** · [Бактериальный цистит](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/seksualnoe-zdorovye)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
@@ -6746,6 +7034,10 @@ Meducation (Медюкейшн) объединяет бесплатные мат
 
 - [Реакция на еду у ребёнка. Как восстановить состав блюда и ход событий](https://meducation-ru.github.io/open-library/guides/allergy/food-reaction-child/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Наталья Мальцева** · [Лекарственная аллергия. Общие принципы](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/allergy/drug-reaction-history.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/allergy/drug-reaction-history.md)
@@ -6795,6 +7087,12 @@ Meducation (Медюкейшн) объединяет бесплатные мат
 Материал для врачей. Текст и источники обновлены 2026-12-17. Первая публикация 2026-12-17. Учебные примеры вымышлены. Текст подготовлен с участием ИИ, пока без независимой врачебной рецензии.
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Мария Журавлёва** · [Атопический дерматит](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
+
+- **Дарья Левина** · [Пищевая аллергия у детей. Часть 1](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
@@ -6852,6 +7150,10 @@ Meducation (Медюкейшн) объединяет бесплатные мат
 **Ещё по этой специальности**
 
 - [Как записать подозрение на лекарственную аллергию в анамнезе](https://meducation-ru.github.io/open-library/guides/allergy/drug-reaction-history/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дарья Левина** · [Пищевая аллергия у детей. Часть 1](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -7079,6 +7381,10 @@ Meducation (Медюкейшн) объединяет бесплатные мат
 - [Istrate-Ofițeru и соавт. Последовательные этапы осмотра, рисунок 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC8539291/#medicina-57-01101-f002)
 
 - [Origoni и соавт. Видимость стыка эпителиев, рисунок 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10252434/#diagnostics-13-01906-f002)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Анастасия Минаева** · [Кольпоскопия: от техники до заключения](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/patologii-vulvy-i-sheyki-matki)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -7456,6 +7762,10 @@ NICE не рекомендует монотерапию акне антибио�
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Мария Журавлёва** · [Акне. Диагностика. Возможности местной и системной терапии](https://www.mymeducation.ru/kursy-dlya-vrachey/pediatriya/kak-lechit-podrostkov)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/dermatology/acne-clindamycin.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/dermatology/acne-clindamycin.md)
@@ -7513,6 +7823,10 @@ NICE не рекомендует монотерапию акне антибио�
 **Ещё по этой специальности**
 
 - [Какие фотографии кожи попросить для дистанционной консультации](https://meducation-ru.github.io/open-library/guides/dermatology/skin-photography/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Мария Журавлёва** · [Как описывать сыпь](https://www.mymeducation.ru/kursy-dlya-vrachey/pediatriya/neochevidnaya-pediatriya)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -7731,6 +8045,10 @@ NICE не рекомендует монотерапию акне антибио�
 
 - [Как объяснить пациенту обозначения в эмбриологическом заключении](https://meducation-ru.github.io/open-library/guides/embryology/morphology-report/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Светлана Авдейчик** · [Хромосомный мозаицизм у эмбрионов человека](https://www.mymeducation.ru/khromosomnyj-mozaiczizm)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/embryology/pgt-report.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/embryology/pgt-report.md)
@@ -7782,6 +8100,10 @@ NICE не рекомендует монотерапию акне антибио�
 Материал для врачей. Текст и источники обновлены 2026-12-17. Первая публикация 2026-12-17. Учебные примеры вымышлены. Текст подготовлен с участием ИИ, пока без независимой врачебной рецензии.
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Виктория Садовская** · [Узловой зоб](https://www.mymeducation.ru/kursy-dlya-vrachey/endokrinologiya/shchitovidnaya-zheleza)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
@@ -7894,6 +8216,10 @@ NICE не рекомендует монотерапию акне антибио�
 **Ещё по этой специальности**
 
 - [Что проверить, если гликированный гемоглобин расходится с дневником глюкозы](https://meducation-ru.github.io/open-library/guides/endocrinology/glycated-hemoglobin/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Маргарита Самсонова** · [Физиология щитовидной железы](https://www.mymeducation.ru/kursy-dlya-vrachey/endokrinologiya/shchitovidnaya-zheleza)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -8009,6 +8335,10 @@ NICE не рекомендует монотерапию акне антибио�
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Виктория Черкезия** · [«Успеть за 72 часа» – внезапная сенсоневральная тугоухость у детей и взрослых](https://www.mymeducation.ru/evident2026)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/ent/sudden-hearing-loss.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/ent/sudden-hearing-loss.md)
@@ -8064,6 +8394,10 @@ NICE не рекомендует монотерапию акне антибио�
 **Ещё по этой специальности**
 
 - [Что спросить у взрослого, который слышит речь, но плохо разбирает слова в шуме](https://meducation-ru.github.io/open-library/guides/ent/speech-in-noise/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Ольга Чернобаева** · [Ушной шум: алгоритмы диагностики и тактики ведения в рамках амбулаторного приема](https://www.mymeducation.ru/ear-noise)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -8324,6 +8658,12 @@ NICE не рекомендует монотерапию акне антибио�
 
 - [Что уточнить о питании перед разбором обследования на целиакию](https://meducation-ru.github.io/open-library/guides/gastroenterology/celiac-test-context/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Варвара Веретюк** · [Синдром запора](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
+
+- **Елена Семенова, Юлия Хабарова** · [Римские критерии V. Изучаем, разбираем, применяем. Часть 2](https://www.mymeducation.ru/roman-criteria-v-2-part)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/gastroenterology/bowel-diary.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/gastroenterology/bowel-diary.md)
@@ -8380,6 +8720,10 @@ NICE не рекомендует монотерапию акне антибио�
 
 - [Как разобрать дневник стула при жалобе на запор](https://meducation-ru.github.io/open-library/guides/gastroenterology/bowel-diary/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Елена Семенова** · [Рекомендации по целиакии](https://www.mymeducation.ru/eliac-disease)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/gastroenterology/celiac-test-context.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/gastroenterology/celiac-test-context.md)
@@ -8431,6 +8775,10 @@ NICE не рекомендует монотерапию акне антибио�
 Материал для врачей. Текст и источники обновлены 2026-12-17. Первая публикация 2026-12-17. Учебные примеры вымышлены. Текст подготовлен с участием ИИ, пока без независимой врачебной рецензии.
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Юлия Хабарова** · [Дивертикулярная болезнь](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
@@ -8650,6 +8998,10 @@ NICE не рекомендует монотерапию акне антибио�
 
 - [Как сопоставить результаты ферритина из разных выписок](https://meducation-ru.github.io/open-library/guides/hematology/ferritin-context/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дарья Фёдорова** · [Подход к пациенту с жалобами на кровоточивость](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/hematology/bleeding-history.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/hematology/bleeding-history.md)
@@ -8706,6 +9058,10 @@ NICE не рекомендует монотерапию акне антибио�
 
 - [Как собрать анамнез кровоточивости перед консультацией гематолога](https://meducation-ru.github.io/open-library/guides/hematology/bleeding-history/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Ольга Пособнова** · [Дефицит железа и анемии у небеременных](https://www.mymeducation.ru/anemii-i-deficzit-zheleza)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/hematology/ferritin-context.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/hematology/ferritin-context.md)
@@ -8757,6 +9113,10 @@ NICE не рекомендует монотерапию акне антибио�
 Материал для врачей. Текст и источники обновлены 2026-12-17. Первая публикация 2026-12-17. Учебные примеры вымышлены. Текст подготовлен с участием ИИ, пока без независимой врачебной рецензии.
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Евгений Илюхин** · [Тромбофилии](https://www.mymeducation.ru/hemostasis)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
@@ -9562,6 +9922,10 @@ NICE не рекомендует монотерапию акне антибио�
 
 - [Как сравнить расчётную СКФ в бланках из разных лабораторий](https://meducation-ru.github.io/open-library/guides/nephrology/egfr-trend/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Михаил Швецов** · [Протеинурия: патогенез, дифференциальная диагностика](https://www.mymeducation.ru/conf-nephrology)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/nephrology/urine-albumin.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/nephrology/urine-albumin.md)
@@ -9670,6 +10034,10 @@ NICE не рекомендует монотерапию акне антибио�
 **Ещё по этой специальности**
 
 - [Что уточнить при утомляемости у взрослого с рассеянным склерозом](https://meducation-ru.github.io/open-library/guides/neurology/ms-fatigue/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Кирилл Скоробогатых** · [Головные боли у женщин](https://www.mymeducation.ru/extra)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -9782,6 +10150,10 @@ NICE не рекомендует монотерапию акне антибио�
 **Ещё по этой специальности**
 
 - [Как сверить порцию на этикетке с записью в пищевом дневнике](https://meducation-ru.github.io/open-library/guides/nutrition/label-serving/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Татьяна Денисова** · [Level up стройности: от причин набора веса к снижению и стойким привычкам](https://www.mymeducation.ru/level-up-stroynosti)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -9943,6 +10315,12 @@ NICE не рекомендует монотерапию акне антибио�
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дианна Геворгян** · [Аномальное маточное кровотечение](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)
+
+- **Оксана Богдашевская** · [Аномальные маточные кровотечения](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/obgyn/heavy-periods-hormones.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/obgyn/heavy-periods-hormones.md)
@@ -10001,6 +10379,12 @@ NICE не рекомендует монотерапию акне антибио�
 
 - [Как разобрать дневник тазовой боли при подозрении на эндометриоз](https://meducation-ru.github.io/open-library/guides/obgyn/pelvic-pain-diary/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дианна Геворгян** · [Аномальное маточное кровотечение](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)
+
+- **Оксана Богдашевская** · [Аномальные маточные кровотечения](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/obgyn/menstrual-impact.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/obgyn/menstrual-impact.md)
@@ -10056,6 +10440,10 @@ NICE не рекомендует монотерапию акне антибио�
 **Ещё по этой специальности**
 
 - [Обильные менструации. Как описать влияние кровотечения на повседневную жизнь](https://meducation-ru.github.io/open-library/guides/obgyn/menstrual-impact/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Оксана Богдашевская** · [Диагностика эндометриоза](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ambulatornaya-ginekologiya)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -10429,6 +10817,12 @@ NICE не рекомендует монотерапию акне антибио�
 
 Карточка предназначена для разбора учебной фотографии. Она не устанавливает диагностические критерии.
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Арман Арасил** · [Ухо: отоскопия и эндоскопия среднего уха](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/endoskopiya)
+
+- **Дмитрий Якушев** · [Что такое отоскоп и как им пользоваться](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/otiatriya)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/otoscopy.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/otoscopy.md)
@@ -10594,6 +10988,10 @@ NICE не рекомендует монотерапию акне антибио�
 Материал для врачей. Текст и источники обновлены 2026-12-17. Первая публикация 2026-12-17. Учебные примеры вымышлены. Текст подготовлен с участием ИИ, пока без независимой врачебной рецензии.
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Алёна Карпова** · [ИМВП у детей, особенности сбора анализа мочи у детей](https://www.mymeducation.ru/conf-nephrology)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
@@ -10871,6 +11269,10 @@ NICE предлагает в первую очередь рассмотреть 
 
 - [Как сравнить одышку при ходьбе на повторных визитах пациента с ХОБЛ](https://meducation-ru.github.io/open-library/guides/pulmonology/breathlessness-walk/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Аристица Костинова** · [Бронхиальная астма у взрослых](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/pulmonology/inhaler-review.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/pulmonology/inhaler-review.md)
@@ -10924,6 +11326,10 @@ NICE предлагает в первую очередь рассмотреть 
 Материал для врачей. Текст и источники обновлены 2026-12-17. Первая публикация 2026-12-17. Учебные примеры вымышлены. Текст подготовлен с участием ИИ, пока без независимой врачебной рецензии.
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Аристица Костинова** · [Бронхиальная астма у взрослых](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
@@ -11144,6 +11550,10 @@ NICE предлагает в первую очередь рассмотреть 
 **Ещё по этой специальности**
 
 - [Как объяснить паре, почему показатели успеха ЭКО различаются](https://meducation-ru.github.io/open-library/guides/reproductive-medicine/ivf-outcomes/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Анна Смирнова** · [Причины и диагностика бесплодия](https://www.mymeducation.ru/kursy-dlya-vrachey/reproduktologiya/besplodie)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -11417,6 +11827,10 @@ NICE предлагает в первую очередь рассмотреть 
 
 - [Как оценить бытовые ограничения при ревматоидном артрите](https://meducation-ru.github.io/open-library/guides/rheumatology/daily-function/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Анна Симбирцева** · [Особенности питания при подагре](https://www.mymeducation.ru/kursy-dlya-vrachey/dietologiya/dokazatelnaya-dietologiya)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/rheumatology/gout-follow-up.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/rheumatology/gout-follow-up.md)
@@ -11466,6 +11880,12 @@ NICE предлагает в первую очередь рассмотреть 
 Материал для врачей. Текст и источники обновлены 2026-12-17. Первая публикация 2026-12-17. Учебные примеры вымышлены. Текст подготовлен с участием ИИ, пока без независимой врачебной рецензии.
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Татьяна Румянцева** · [ВПЧ: простые истины и новые горизонты](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/infekcii-v-ginekologii)
+
+- **Анастасия Минаева** · [Новые тренды в диагностике и лечении ВПЧ-ассоциированных заболеваний](https://www.mymeducation.ru/trends-hpv)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
@@ -11525,6 +11945,10 @@ NICE предлагает в первую очередь рассмотреть 
 
 - [Как начать разговор о сексуальном здоровье на обычном приёме](https://meducation-ru.github.io/open-library/guides/sexology/sexual-history/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дарья Огнева** · [Консультирование пациенток с проблемами в сексуальной сфере](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/seksualnoe-zdorovye)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/sexology/menopause-intimacy.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/sexology/menopause-intimacy.md)
@@ -11580,6 +12004,10 @@ NICE предлагает в первую очередь рассмотреть 
 
 - [Как уточнить жалобу «пропало желание» в период менопаузы](https://meducation-ru.github.io/open-library/guides/sexology/menopause-intimacy/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дарья Огнева** · [Консультирование пациенток с проблемами в сексуальной сфере](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/seksualnoe-zdorovye)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/sexology/sexual-history.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/sexology/sexual-history.md)
@@ -11626,6 +12054,10 @@ NICE предлагает в первую очередь рассмотреть 
 Если разница только в словах, предложите коллеге прочитать оба варианта и пересказать смысл. Если расходятся выводы, попросите разобрать тот шаг, на котором вы начали рассуждать по-разному.
 
 [Описание курса «Спирометрия. От техники до написания заключения»](https://www.mymeducation.ru/kursy-dlya-vrachey/pulmonologiya/spirometriya) поможет выбрать тему для тренировки. Этот лист предназначен для обсуждения учебных работ и не содержит правил клинической интерпретации.
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Яна Исаева** · [Расшифровка спирометрии](https://www.mymeducation.ru/kursy-dlya-vrachey/pulmonologiya/spirometriya)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -11900,6 +12332,12 @@ NICE предлагает в первую очередь рассмотреть 
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Оксана Богдашевская** · [Два берега одной проблемы: российские и международные рекомендации по ведению эктопической беременности](https://www.mymeducation.ru/ectopic-pregnancy)
+
+- **Екатерина Андреева** · [Эктопическая беременность: где искать и когда можно сказать «нашёл». Ультразвуковая анатомия, алгоритм поиска и диагностическая уверенность](https://www.mymeducation.ru/ectopic-pregnancy)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/ultrasound/pregnancy-unknown-location.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/ultrasound/pregnancy-unknown-location.md)
@@ -11959,6 +12397,12 @@ NICE предлагает в первую очередь рассмотреть 
 **Ещё по этой специальности**
 
 - [Как описать неполную визуализацию поджелудочной железы на УЗИ](https://meducation-ru.github.io/open-library/guides/ultrasound/limited-view/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Снежана Бурякова** · [O-RADS: современная система оценки образований яичников](https://www.mymeducation.ru/ne-prosto-kista)
+
+- **Анастасия Петренко** · [Не просто киста: от ультразвуковой диагностики к тактике ведения образований яичников](https://www.mymeducation.ru/ne-prosto-kista)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -12068,6 +12512,10 @@ NICE предлагает в первую очередь рассмотреть 
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **Артём Локтев** · [Бактериальный цистит](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/seksualnoe-zdorovye)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/urology/culture-after-cystitis.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/urology/culture-after-cystitis.md)
@@ -12174,6 +12622,10 @@ NICE предлагает в первую очередь рассмотреть 
 ## Пример чтения программы
 
 На [странице практикума Meducation в Москве](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ofisnaya-gisteroskopiya) описана самостоятельная работа слушателей на биомоделях. Для конкретной группы уточните, как распределено время и когда преподаватель разбирает индивидуальные попытки.
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Юлия Глоба** · [Офисная гистероскопия. Что? Где? Когда?](https://www.mymeducation.ru/office-hysteroscopy)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -12408,6 +12860,10 @@ NICE предлагает в первую очередь рассмотреть 
 - [Когда после острого среднего отита у ребёнка нужно проверить, осталась ли жидкость за барабанной перепонкой?](https://meducation-ru.github.io/open-library/answers/ent/otitis-hearing-follow-up/)
 
 - [Когда у ребёнка с отитом нужно заподозрить мастоидит?](https://meducation-ru.github.io/open-library/answers/ent/otitis-mastoiditis-signs/)
+
+## Кто читал лекции по теме в Медюкейшн
+
+- **Дмитрий Якушев, Евгений Сенюта** · [Антибиотики при отите: назначать нельзя выжидать](https://www.mymeducation.ru/antibiotiki)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
@@ -28622,7 +29078,20 @@ c
 
 ## В открытой библиотеке
 
+- [Атопический дерматит у ребёнка младше 12 лет. Когда искать пищевую аллергию](https://meducation-ru.github.io/open-library/guides/allergy/eczema-food-allergy/)
+- [Достаточно ли взрослому с астмой одного сальбутамола по потребности?](https://meducation-ru.github.io/open-library/answers/pulmonology/salbutamol-alone/)
+- [Как записать подозрение на лекарственную аллергию в анамнезе](https://meducation-ru.github.io/open-library/guides/allergy/drug-reaction-history/)
+- [Как записать результат проверки техники ингаляции при астме](https://meducation-ru.github.io/open-library/guides/pulmonology/inhaler-review/)
+- [Могут ли антигистаминные препараты повлиять на результат кожных прик-тестов?](https://meducation-ru.github.io/open-library/answers/allergy/antihistamines-prick-tests/)
+- [Можно ли исключить бронхиальную астму, если на приёме у взрослого нет хрипов?](https://meducation-ru.github.io/open-library/answers/pulmonology/asthma-no-wheeze/)
+- [Нужен ли антибиотик при мокнутии и корках на фоне экземы?](https://meducation-ru.github.io/open-library/answers/dermatology/eczema-crusting-antibiotics/)
+- [Нужны ли всем детям младше 12 лет с атопическим дерматитом анализы на пищевую аллергию?](https://meducation-ru.github.io/open-library/answers/allergy/eczema-food-allergy/)
+- [Нужны ли панели IgG к продуктам для диагностики пищевой аллергии или непереносимости?](https://meducation-ru.github.io/open-library/answers/allergy/food-igg/)
 - [Обучение для врачей по специальностям](https://meducation-ru.github.io/open-library/directions/)
+- [Означает ли положительный анализ на специфический IgE к продукту пищевую аллергию?](https://meducation-ru.github.io/open-library/answers/allergy/specific-ige-food/)
+- [Пациент с астмой пользуется только сальбутамолом. Что пересмотреть](https://meducation-ru.github.io/open-library/guides/pulmonology/salbutamol-alone/)
+- [Реакция на еду у ребёнка. Как восстановить состав блюда и ход событий](https://meducation-ru.github.io/open-library/guides/allergy/food-reaction-child/)
+- [Что проверить перед усилением терапии, если астма плохо контролируется?](https://meducation-ru.github.io/open-library/answers/pulmonology/asthma-inhaler-check/)
 
 [Указатель программ](https://meducation-ru.github.io/open-library/programs/index.md)
 
@@ -28636,6 +29105,7 @@ c
 
 ## В открытой библиотеке
 
+- [Как разобрать дневник тазовой боли при подозрении на эндометриоз](https://meducation-ru.github.io/open-library/guides/obgyn/pelvic-pain-diary/)
 - [Обучение для врачей по специальностям](https://meducation-ru.github.io/open-library/directions/)
 
 [Указатель программ](https://meducation-ru.github.io/open-library/programs/index.md)
@@ -28680,7 +29150,13 @@ c
 
 ## В открытой библиотеке
 
+- [Как разобрать дневник стула при жалобе на запор](https://meducation-ru.github.io/open-library/guides/gastroenterology/bowel-diary/)
+- [Нужно ли исключать все молочные продукты при непереносимости лактозы?](https://meducation-ru.github.io/open-library/answers/gastroenterology/lactose-dairy/)
+- [Нужно ли исключить орехи и семечки при дивертикулёзе?](https://meducation-ru.github.io/open-library/answers/gastroenterology/diverticulosis-diet/)
+- [Нужно ли проверять эрадикацию Helicobacter pylori, если жалобы прошли?](https://meducation-ru.github.io/open-library/answers/gastroenterology/helicobacter-eradication-check/)
 - [Обучение для врачей по специальностям](https://meducation-ru.github.io/open-library/directions/)
+- [Обязательна ли колоноскопия для подтверждения синдрома раздражённого кишечника?](https://meducation-ru.github.io/open-library/answers/gastroenterology/ibs-colonoscopy/)
+- [Случайная находка дивертикулов и питание без лишних ограничений](https://meducation-ru.github.io/open-library/guides/gastroenterology/diverticulosis-diet/)
 
 [Указатель программ](https://meducation-ru.github.io/open-library/programs/index.md)
 
@@ -28698,6 +29174,9 @@ c
 - [Гинекологическая эндокринология](https://meducation-ru.github.io/open-library/practice/gynendo/)
 - [Исключает ли низкий АМГ возможность самостоятельной беременности?](https://meducation-ru.github.io/open-library/answers/reproductive-medicine/low-amh-conception/)
 - [Когда сдавать прогестерон, чтобы подтвердить овуляцию?](https://meducation-ru.github.io/open-library/answers/reproductive-medicine/progesterone-timing/)
+- [Нужно ли сдавать половые гормоны при обильных менструациях?](https://meducation-ru.github.io/open-library/answers/obgyn/heavy-periods-hormones/)
+- [Обильные менструации. Как описать влияние кровотечения на повседневную жизнь](https://meducation-ru.github.io/open-library/guides/obgyn/menstrual-impact/)
+- [Обильные менструации. С каких анализов начать обследование](https://meducation-ru.github.io/open-library/guides/obgyn/heavy-periods-hormones/)
 
 [Указатель программ](https://meducation-ru.github.io/open-library/programs/index.md)
 
@@ -28797,6 +29276,11 @@ c
 ## В открытой библиотеке
 
 - [Как тренироваться описывать отоскопические изображения](https://meducation-ru.github.io/open-library/guides/otoscopy/)
+- [Когда после острого среднего отита у ребёнка нужно проверить, осталась ли жидкость за барабанной перепонкой?](https://meducation-ru.github.io/open-library/answers/ent/otitis-hearing-follow-up/)
+- [Когда у ребёнка с отитом нужно заподозрить мастоидит?](https://meducation-ru.github.io/open-library/answers/ent/otitis-mastoiditis-signs/)
+- [Можно ли применять ушные капли с лидокаином и феназоном при выделениях из уха у ребёнка с отитом?](https://meducation-ru.github.io/open-library/answers/ent/otitis-analgesic-drops/)
+- [Нужен ли антибиотик при экссудативном среднем отите у ребёнка?](https://meducation-ru.github.io/open-library/answers/ent/effusion-antibiotics/)
+- [Помогают ли сосудосуживающие капли в нос при остром среднем отите у ребёнка?](https://meducation-ru.github.io/open-library/answers/ent/otitis-nasal-decongestants/)
 
 [Указатель программ](https://meducation-ru.github.io/open-library/programs/index.md)
 
@@ -28901,7 +29385,14 @@ c
 
 ## В открытой библиотеке
 
+- [Всем ли взрослым с тиреотоксикозом нужно УЗИ щитовидной железы?](https://meducation-ru.github.io/open-library/answers/endocrinology/thyrotoxicosis-ultrasound/)
+- [Как наблюдать взрослого с доброкачественным зобом при нормальной функции щитовидной железы](https://meducation-ru.github.io/open-library/guides/endocrinology/euthyroid-goitre/)
+- [Как уточнить приём биотина при неожиданных результатах анализов щитовидной железы](https://meducation-ru.github.io/open-library/guides/endocrinology/thyroid-biotin/)
+- [Нужно ли лечить доброкачественный зоб, если функция щитовидной железы в норме?](https://meducation-ru.github.io/open-library/answers/endocrinology/euthyroid-goitre/)
+- [Нужно ли повторно сдавать антитела к ТПО при тиреоидите Хашимото?](https://meducation-ru.github.io/open-library/answers/endocrinology/thyroid-antibodies/)
+- [Нужно ли сразу сдавать ТТГ, свободные Т4 и Т3 при подозрении на нарушение функции щитовидной железы?](https://meducation-ru.github.io/open-library/answers/endocrinology/initial-thyroid-tests/)
 - [Обучение для врачей по специальностям](https://meducation-ru.github.io/open-library/directions/)
+- [Стоит ли проверять ТТГ во время острого заболевания?](https://meducation-ru.github.io/open-library/answers/endocrinology/tsh-acute-illness/)
 
 [Указатель программ](https://meducation-ru.github.io/open-library/programs/index.md)
 
@@ -28918,6 +29409,7 @@ c
 ## В открытой библиотеке
 
 - [Бесплатные лекции Meducation](https://meducation-ru.github.io/open-library/lectures/)
+- [Можно ли поставить диагноз бактериального вагиноза по результату ПАП-теста?](https://meducation-ru.github.io/open-library/answers/obgyn/pap-test-vaginosis/)
 
 [Указатель программ](https://meducation-ru.github.io/open-library/programs/index.md)
 
@@ -29225,6 +29717,8 @@ c
 ## В открытой библиотеке
 
 - [Бесплатные лекции Meducation](https://meducation-ru.github.io/open-library/lectures/)
+- [Можно ли начинать безглютеновую диету до обследования на целиакию?](https://meducation-ru.github.io/open-library/answers/gastroenterology/gluten-before-testing/)
+- [Что уточнить о питании перед разбором обследования на целиакию](https://meducation-ru.github.io/open-library/guides/gastroenterology/celiac-test-context/)
 
 [Указатель программ](https://meducation-ru.github.io/open-library/programs/index.md)
 

@@ -6,6 +6,7 @@
 
 ## В открытой библиотеке
 
+- [Как разобрать дневник тазовой боли при подозрении на эндометриоз](https://meducation-ru.github.io/open-library/guides/obgyn/pelvic-pain-diary/)
 - [Обучение для врачей по специальностям](https://meducation-ru.github.io/open-library/directions/)
 
 [Указатель программ](https://meducation-ru.github.io/open-library/programs/index.md)
