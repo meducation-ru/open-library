@@ -4,6 +4,12 @@ function topicMatches(word, isENT, text) {
   if (word === 'лор' || word === 'ent') return isENT;
   return text.includes(word);
 }
+// Keep short terms (IgG, ТТГ) intact. Search Russian word forms by shared stem.
+function stem(word) {
+  if (word.length < 5 || !/^[а-я]+$/.test(word)) return word;
+  const prefix = word.replace(/(иями|ами|ями|ого|его|ому|ему|ыми|ими|ая|яя|ой|ей|ый|ий|ое|ее|ую|юю|ые|ие|ах|ях|ов|ев|ом|ем|ым|им|ых|их|ам|ям|а|я|ы|и|о|е|у|ю|ь)$/, '');
+  return prefix.length < 4 ? word : prefix;
+}
 const article = document.querySelector('article');
 const url = document.querySelector('link[rel="canonical"]').href;
 if (article) {
@@ -25,12 +31,6 @@ const input = document.getElementById('query');
 if (input) {
   const clean = s => s.toLowerCase().replaceAll('ё','е').replace(/[^а-яa-z0-9]+/g,' ').trim();
   const skip = new Set('в во из к с со без и а как ли для у на от по при что или о об'.split(' '));
-  // Keep short terms (IgG, ТТГ) intact. Search Russian word forms by shared stem.
-  function stem(word) {
-    if (word.length < 5 || !/^[а-я]+$/.test(word)) return word;
-    const prefix = word.replace(/(иями|ами|ями|ого|его|ому|ему|ыми|ими|ая|яя|ой|ей|ый|ий|ое|ее|ую|юю|ые|ие|ах|ях|ов|ев|ом|ем|ым|им|ых|их|ам|ям|а|я|ы|и|о|е|у|ю|ь)$/, '');
-    return prefix.length < 4 ? word : prefix;
-  }
   // Form names and familiar abbreviations. Keep the original title for ranking.
   const aliases = new Map();
   for(const words of [
@@ -132,4 +132,38 @@ if (editionQuery) {
   editionQuery.oninput = filterEditions;
   document.getElementById('edition-filter').hidden = false;
   filterEditions();
+}
+
+const teacherFilter = document.getElementById('teacher-filter');
+if (teacherFilter) {
+  const clean = text => text.toLowerCase().replaceAll('ё','е').replace(/[^а-яa-z0-9]+/g,' ').trim();
+  const query = document.getElementById('teacher-query');
+  const area = document.getElementById('teacher-area');
+  const checked = document.getElementById('teacher-verified');
+  const cards = Array.from(document.querySelectorAll('.teacher'), el => ({
+    el, areas: el.dataset.areas.split(' '), checked: el.dataset.checked === '1',
+    key: clean(el.querySelector('h2').textContent + ' ' + el.dataset.topics)
+  }));
+  function filterTeachers() {
+    const words = clean(query.value).split(' ').filter(Boolean).map(stem);
+    let count = 0;
+    for (const card of cards) {
+      card.el.hidden = (area.value && !card.areas.includes(area.value))
+        || (checked.checked && !card.checked)
+        || !words.every(word => topicMatches(word, card.areas.includes('ent'), card.key));
+      if (!card.el.hidden) count++;
+    }
+    document.getElementById('teacher-count').textContent = count
+      ? 'Показано преподавателей ' + count + ' из ' + cards.length
+      : 'Совпадений нет. Попробуйте часть фамилии или сбросьте фильтры.';
+  }
+  query.oninput = area.onchange = checked.onchange = filterTeachers;
+  document.getElementById('teacher-reset').onclick = () => {
+    query.value = area.value = '';
+    checked.checked = false;
+    filterTeachers();
+    query.focus();
+  };
+  teacherFilter.hidden = false;
+  filterTeachers();
 }

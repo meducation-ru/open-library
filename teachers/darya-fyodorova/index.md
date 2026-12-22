@@ -2,17 +2,21 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/teachers/darya-fyodorova/)
 
-Дарья Фёдорова · [Подход к пациенту с жалобами на кровоточивость](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya) в Медюкейшн
+Дарья Фёдорова, гематолог.
 
-## Памятки по теме занятий
+Разделы библиотеки · [Гематология](https://meducation-ru.github.io/open-library/directions/#hematology)
 
-- [Как собрать анамнез кровоточивости перед консультацией гематолога](https://meducation-ru.github.io/open-library/guides/hematology/bleeding-history/)
+## Проверенные материалы
 
-## Памятки по смежным темам
+Редакция подтверждает участие преподавателя в проверке этих версий. [Независимую врачебную рецензию](https://meducation-ru.github.io/open-library/authors/) редакция отмечает отдельно.
 
-- [Бывает ли наследственная гемофилия у женщин?](https://meducation-ru.github.io/open-library/answers/hematology/hemophilia-women/)
+- [Как собрать анамнез кровоточивости перед консультацией гематолога](https://meducation-ru.github.io/open-library/guides/hematology/bleeding-history/) · Памятка
 
-Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
+- [Бывает ли наследственная гемофилия у женщин?](https://meducation-ru.github.io/open-library/answers/hematology/hemophilia-women/) · Короткий ответ · смежная тема
+
+## Занятия и программы
+
+- [Подход к пациенту с жалобами на кровоточивость](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya) · роль указана в программе
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/teachers/darya-fyodorova.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/teachers/darya-fyodorova.md)
 

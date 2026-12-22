@@ -2,406 +2,606 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/teachers/)
 
-На странице каждого преподавателя собраны занятия и материалы по теме. Участие в программе само по себе не означает рецензирования памяток.
+В профилях собраны занятия и открытые материалы. Отдельно указано, какие тексты проверил преподаватель. [Как редакция подтверждает проверку](https://meducation-ru.github.io/open-library/authors/)
 
 ## [Светлана Авдейчик](https://meducation-ru.github.io/open-library/teachers/svetlana-avdeychik/)
 
-Хромосомный мозаицизм у эмбрионов человека
+Генетик
+
+Эмбриология · Участие в проверке текстов (2)
 
 ## [Екатерина Андреева](https://meducation-ru.github.io/open-library/teachers/ekaterina-andreeva/)
 
-врач ультразвуковой и пренатальной диагностики
+Врач ультразвуковой и пренатальной диагностики
+
+Ультразвуковая диагностика · Участие в проверке текстов (2)
 
 ## [Мария Анисимова](https://meducation-ru.github.io/open-library/teachers/mariya-anisimova/)
 
-Гинеколог и онколог – где проходит граница ответственности?
+Акушер-гинеколог
+
+Онкология · Участие в проверке текстов (1)
 
 ## [Арман Арасил](https://meducation-ru.github.io/open-library/teachers/arman-arasil/)
 
-оториноларинголог
+Оториноларинголог
+
+Оториноларингология · Участие в проверке текстов (1)
 
 ## [Галия Багдалова](https://meducation-ru.github.io/open-library/teachers/galiya-bagdalova/)
 
-Навыки коммуникации. Трёхсторонний диалог
+Педиатр
+
+Медицинская коммуникация · Участие в проверке текстов (1)
 
 ## [Олеся Барзаева](https://meducation-ru.github.io/open-library/teachers/olesya-barzaeva/)
 
-Насыщенные и ненасыщенные жиры, Питание у Older Adults
+Нутрициолог
+
+Диетология · Участие в проверке текстов (1)
 
 ## [Анастасия Белова](https://meducation-ru.github.io/open-library/teachers/anastasiya-belova/)
 
-Мигрень – междисциплинарный подход. Взгляд гинеколога
+Акушер-гинеколог
+
+Неврология · Участие в проверке текстов (1)
 
 ## [Оксана Богдашевская](https://meducation-ru.github.io/open-library/teachers/oksana-bogdashevskaya/)
 
-гинеколог
+Гинеколог
+
+Ультразвуковая диагностика · Акушерство и гинекология · Сексология · Участие в проверке текстов (10)
 
 ## [Юлия Будик](https://meducation-ru.github.io/open-library/teachers/yuliya-budik/)
 
-онколог-маммолог
+Онколог-маммолог
+
+Сексология · Участие в проверке текстов (1)
 
 ## [Снежана Бурякова](https://meducation-ru.github.io/open-library/teachers/snezhana-buryakova/)
 
-врач ультразвуковой диагностики
+Врач ультразвуковой диагностики
+
+Ультразвуковая диагностика · Участие в проверке текстов (1)
 
 ## [Ильдар Валиуллин](https://meducation-ru.github.io/open-library/teachers/ildar-valiullin/)
 
-Тренировочные перекусы
+Врач спортивной медицины и ЛФК, реабилитолог, мануальный терапевт
+
+Реабилитация · Ревматология
 
 ## [Варвара Веретюк](https://meducation-ru.github.io/open-library/teachers/varvara-veretyuk/)
 
-Синдром запора
+Терапевт, гастроэнтеролог
+
+Гастроэнтерология · Участие в проверке текстов (1)
 
 ## [Виктория Власова](https://meducation-ru.github.io/open-library/teachers/viktoriya-vlasova/)
 
-Базовая фониатрия. Как ЛОР-врачу смотреть гортань. Оценка функции глотания
+Фониатр
+
+Междисциплинарное обучение · Участие в проверке текстов (2)
 
 ## [Вера Воронина](https://meducation-ru.github.io/open-library/teachers/vera-voronina/)
 
-дерматолог, трихолог
+Дерматолог, трихолог
+
+Дерматология · Участие в проверке текстов (1)
 
 ## [Оксана Вялых](https://meducation-ru.github.io/open-library/teachers/oksana-vyalykh/)
 
-СПЯ. Гинекологический детектив: узнать и обезвредить. Клинический случай
+Гинеколог и детский гинеколог
+
+Ультразвуковая диагностика · Участие в проверке текстов (1)
 
 ## [Эмилия Гаврилова](https://meducation-ru.github.io/open-library/teachers/emiliya-gavrilova/)
 
-Генетика и биохимия spina bifida
+Педиатр
+
+Акушерство и гинекология · Участие в проверке текстов (1)
 
 ## [Дианна Геворгян](https://meducation-ru.github.io/open-library/teachers/dianna-gevorgyan/)
 
-Аномальное маточное кровотечение
+Акушер-гинеколог
+
+Акушерство и гинекология · Участие в проверке текстов (3)
 
 ## [Юлия Глоба](https://meducation-ru.github.io/open-library/teachers/globa/)
 
-гинеколог-хирург
+Гинеколог-хирург
+
+Акушерство и гинекология · Участие в проверке текстов (1)
 
 ## [Надежда Гордеева](https://meducation-ru.github.io/open-library/teachers/nadezhda-gordeeva/)
 
-Банкинг ооцитов. Оптимальное время для заморозки ооцитов
+Репродуктолог
+
+Репродуктология · Участие в проверке текстов (1)
 
 ## [Екатерина Грязнова](https://meducation-ru.github.io/open-library/teachers/ekaterina-gryaznova/)
 
-Аутоиммунные заболевания ЖКТ
+Гастроэнтеролог, педиатр
+
+Педиатрия · Участие в проверке текстов (1)
 
 ## [Кирилл Дворцов](https://meducation-ru.github.io/open-library/teachers/kirill-dvortsov/)
 
-репродуктолог
+Репродуктолог
+
+Репродуктология · Участие в проверке текстов (2)
 
 ## [Анастасия Дегтева](https://meducation-ru.github.io/open-library/teachers/degteva/)
 
-Гинекологическая эндокринология
+Акушер-гинеколог
+
+Акушерство и гинекология
 
 ## [Владимир Демченко](https://meducation-ru.github.io/open-library/teachers/vladimir-demchenko/)
 
-Тазовая боль и поясница: есть ли связь?
+Врач спортивной медицины, мануальный терапевт
+
+Реабилитация · Участие в проверке текстов (1)
 
 ## [Татьяна Денисова](https://meducation-ru.github.io/open-library/teachers/tatyana-denisova/)
 
-эндокринолог, диетолог
+Эндокринолог, диетолог
+
+Диетология · Ультразвуковая диагностика · Терапия · Участие в проверке текстов (2)
 
 ## [Татьяна Дзядук](https://meducation-ru.github.io/open-library/teachers/tatyana-dzyaduk/)
 
-аллерголог-иммунолог
+Аллерголог-иммунолог
+
+Аллергология и иммунология · Участие в проверке текстов (1)
 
 ## [Марта Добрякова](https://meducation-ru.github.io/open-library/teachers/marta-dobryakova/)
 
-оториноларинголог
+Оториноларинголог
+
+Оториноларингология · Участие в проверке текстов (1)
 
 ## [Камила Едиханова](https://meducation-ru.github.io/open-library/teachers/kamila-edikhanova/)
 
-стоматолог-терапевт
+Стоматолог-терапевт
+
+Стоматология · Участие в проверке текстов (2)
 
 ## [Валерия Ефименко](https://meducation-ru.github.io/open-library/teachers/valeriya-efimenko/)
 
-Овощи, фрукты, добавленный сахар в новых рекомендациях
+Нутрициолог
+
+Диетология · Участие в проверке текстов (1)
 
 ## [Мария Журавлёва](https://meducation-ru.github.io/open-library/teachers/mariya-zhuravlyova/)
 
-дерматолог
+Дерматолог
+
+Аллергология и иммунология · Дерматология · Участие в проверке текстов (8)
 
 ## [Светлана Заболотная](https://meducation-ru.github.io/open-library/teachers/svetlana-zabolotnaya/)
 
-Боль у беременных. Головная боль и мигрень. Боль в спине
+Невролог, алголог
+
+Неврология · Участие в проверке текстов (1)
 
 ## [Екатерина Зорина](https://meducation-ru.github.io/open-library/teachers/ekaterina-zorina/)
 
-ОКС / ИБС и беременность
+Занятие «ОКС / ИБС и беременность»
+
+Функциональная диагностика · Участие в проверке текстов (2)
 
 ## [Надежда Ильина](https://meducation-ru.github.io/open-library/teachers/nadezhda-ilina/)
 
-Депрессия и аутоагрессия при РПП: как не пропустить опасность
+Психиатр, психотерапевт
+
+Психиатрия · Сексология · Участие в проверке текстов (3)
 
 ## [Евгений Илюхин](https://meducation-ru.github.io/open-library/teachers/evgeniy-ilyukhin/)
 
-Тромбофилии
+Хирург-флеболог
+
+Гематология · Участие в проверке текстов (2)
 
 ## [Яна Исаева](https://meducation-ru.github.io/open-library/teachers/isaeva/)
 
-пульмонолог
+Пульмонолог
+
+Пульмонология · Функциональная диагностика · Терапия · Участие в проверке текстов (5)
 
 ## [Елена Калемберг](https://meducation-ru.github.io/open-library/teachers/elena-kalemberg/)
 
-Аритмии и беременность
+Занятие «Аритмии и беременность»
+
+Кардиология · Участие в проверке текстов (1)
 
 ## [Алёна Карпова](https://meducation-ru.github.io/open-library/teachers/alyona-karpova/)
 
-детский нефролог
+Детский нефролог
+
+Педиатрия · Участие в проверке текстов (2)
 
 ## [Юрий Кастрикин](https://meducation-ru.github.io/open-library/teachers/yuriy-kastrikin/)
 
-андролог
+Андролог
+
+Репродуктология · Междисциплинарное обучение · Участие в проверке текстов (2)
 
 ## [Этери Колесник](https://meducation-ru.github.io/open-library/teachers/eteri-kolesnik/)
 
-Новое в рекомендациях ESC 2026 по сердечной недостаточности
+Кардиолог, терапевт, врач функциональной диагностики
+
+Хирургия · Участие в проверке текстов (2)
 
 ## [Яна Комиссарова](https://meducation-ru.github.io/open-library/teachers/yana-komissarova/)
 
-Инфекции мочевыводящих путей при беременности
+Терапевт, нефролог
+
+Урология · Участие в проверке текстов (1)
 
 ## [Валерия Король](https://meducation-ru.github.io/open-library/teachers/valeriya-korol/)
 
-Псориатический артрит: взгляд ревматолога
+Ревматолог
+
+Ревматология · Участие в проверке текстов (1)
 
 ## [Андрей Корсунов](https://meducation-ru.github.io/open-library/teachers/andrey-korsunov/)
 
-педиатр, гематолог
+Педиатр, гематолог
+
+Педиатрия · Участие в проверке текстов (2)
 
 ## [Аристица Костинова](https://meducation-ru.github.io/open-library/teachers/aristitsa-kostinova/)
 
-аллерголог-иммунолог
+Аллерголог-иммунолог
+
+Пульмонология · Участие в проверке текстов (5)
 
 ## [Елена Кузнецова](https://meducation-ru.github.io/open-library/teachers/elena-kuznetsova/)
 
-репродуктолог
+Репродуктолог
+
+Репродуктология · Участие в проверке текстов (1)
 
 ## [Сергей Ладыгин](https://meducation-ru.github.io/open-library/teachers/sergey-ladygin/)
 
-Стандартизация протокола ЭКО
+Занятие «Стандартизация протокола ЭКО»
+
+Эмбриология · Участие в проверке текстов (1)
 
 ## [Дарья Левина](https://meducation-ru.github.io/open-library/teachers/darya-levina/)
 
-Пищевая аллергия у детей. Часть 1
+Аллерголог-иммунолог, педиатр
+
+Аллергология и иммунология · Участие в проверке текстов (5)
 
 ## [Артём Локтев](https://meducation-ru.github.io/open-library/teachers/artyom-loktev/)
 
-Бактериальный цистит
+Уролог
+
+Урология · Ультразвуковая диагностика · Участие в проверке текстов (3)
 
 ## [Иван Луев](https://meducation-ru.github.io/open-library/teachers/ivan-luev/)
 
-онколог, маммолог, химиотерапевт
+Онколог, маммолог, химиотерапевт
+
+Генетика · Участие в проверке текстов (6)
 
 ## [Анна Луничева](https://meducation-ru.github.io/open-library/teachers/anna-lunicheva/)
 
-оториноларинголог
+Оториноларинголог
+
+Функциональная диагностика · Участие в проверке текстов (1)
 
 ## [Айман Маканова](https://meducation-ru.github.io/open-library/teachers/ayman-makanova/)
 
-Первичная консультация и документооборот на детском приеме глазами главного врача
+Стоматолог-терапевт, стоматолог-ортопед
+
+Стоматология · Участие в проверке текстов (1)
 
 ## [Наталья Мальцева](https://meducation-ru.github.io/open-library/teachers/natalya-maltseva/)
 
-аллерголог-иммунолог
+Аллерголог-иммунолог
+
+Междисциплинарное обучение · Аллергология и иммунология · Участие в проверке текстов (4)
 
 ## [Елена Маслова](https://meducation-ru.github.io/open-library/teachers/elena-maslova/)
 
-эндокринолог
+Эндокринолог
+
+Эндокринология · Участие в проверке текстов (1)
 
 ## [Анна Мгоян](https://meducation-ru.github.io/open-library/teachers/anna-mgoyan/)
 
-Перенос эмбриона (техника, необходимое оснащение)
+Гинеколог-репродуктолог
+
+Эмбриология · Участие в проверке текстов (2)
 
 ## [Анастасия Минаева](https://meducation-ru.github.io/open-library/teachers/minaeva/)
 
-гинеколог
+Гинеколог
+
+Акушерство и гинекология · Сексология · Участие в проверке текстов (3)
 
 ## [Анастасия Михайлова](https://meducation-ru.github.io/open-library/teachers/anastasiya-mikhaylova/)
 
-эндокринолог, диетолог
+Эндокринолог, диетолог
+
+Эндокринология · Диетология · Участие в проверке текстов (3)
 
 ## [Алина Мишарова](https://meducation-ru.github.io/open-library/teachers/alina-misharova/)
 
-эндокринолог
+Эндокринолог
+
+Онкология · Участие в проверке текстов (1)
 
 ## [Вера Мокийчук](https://meducation-ru.github.io/open-library/teachers/vera-mokiychuk/)
 
-гинеколог
+Гинеколог
+
+Репродуктология · Участие в проверке текстов (1)
 
 ## [Олеся Набокова](https://meducation-ru.github.io/open-library/teachers/olesya-nabokova/)
 
-Оценка сердечно-сосудистого риска у пациентов с дислипидемией согласно обновленным клиническим рекомендациям 2023 г.
+Занятие «Оценка сердечно-сосудистого риска у пациентов с дислипидемией согласно обновленным клиническим рекомендациям 2023 г.»
+
+Терапия
 
 ## [Наталия Надарян](https://meducation-ru.github.io/open-library/teachers/nataliya-nadaryan/)
 
-Параметры оценки качества эмбрионов. Выбор эмбриона на перенос
+Эмбриолог, специалист по ВРТ
+
+Эмбриология · Участие в проверке текстов (2)
 
 ## [Антонина Обласова](https://meducation-ru.github.io/open-library/teachers/antonina-oblasova/)
 
-Кто главный: разграничение полномочий при решении вопроса о противопоказаниях к вакцинации
+Биолог
+
+Междисциплинарное обучение · Участие в проверке текстов (1)
 
 ## [София Овчинникова](https://meducation-ru.github.io/open-library/teachers/sofiya-ovchinnikova/)
 
-СОАС – базовый минимум и роскошный максимум
+Занятие «СОАС – базовый минимум и роскошный максимум»
+
+Функциональная диагностика · Участие в проверке текстов (1)
 
 ## [Дарья Огнева](https://meducation-ru.github.io/open-library/teachers/darya-ogneva/)
 
-гинеколог
+Гинеколог
+
+Сексология · Участие в проверке текстов (2)
 
 ## [Анастасия Петренко](https://meducation-ru.github.io/open-library/teachers/petrenko/)
 
-УЗИ в гинекологии
+Акушер-гинеколог
+
+Ультразвуковая диагностика · Онкология · Участие в проверке текстов (2)
 
 ## [Ольга Пособнова](https://meducation-ru.github.io/open-library/teachers/olga-posobnova/)
 
-гематолог
+Гематолог
+
+Гематология · Участие в проверке текстов (4)
 
 ## [Анна Постникова](https://meducation-ru.github.io/open-library/teachers/anna-postnikova/)
 
-Хроническая АГ и беременность: планирование, ведение и безопасность терапии
+Занятие «Хроническая АГ и беременность: планирование, ведение и безопасность терапии»
+
+Кардиология · Участие в проверке текстов (2)
 
 ## [Лиана Рагонина](https://meducation-ru.github.io/open-library/teachers/ragonina/)
 
-Тимпанометрия
+Оториноларинголог, сурдолог, отоневролог
+
+Оториноларингология
 
 ## [Руслан Рахматуллов](https://meducation-ru.github.io/open-library/teachers/ruslan-rakhmatullov/)
 
-кардиолог
+Кардиолог
+
+Кардиология · Функциональная диагностика · Участие в проверке текстов (4)
 
 ## [Елизавета Редько](https://meducation-ru.github.io/open-library/teachers/elizaveta-redko/)
 
-Аллергический ринит и аллергический конъюнктивит
+Педиатр, детский аллерголог, иммунолог
+
+Офтальмология · Участие в проверке текстов (2)
 
 ## [Татьяна Румянцева](https://meducation-ru.github.io/open-library/teachers/tatyana-rumyantseva/)
 
-гинеколог
+Гинеколог
+
+Сексология · Онкология · Участие в проверке текстов (3)
 
 ## [Виктория Садовская](https://meducation-ru.github.io/open-library/teachers/viktoriya-sadovskaya/)
 
-эндокринолог, диетолог
+Эндокринолог, диетолог
+
+Эндокринология · Онкология · Участие в проверке текстов (3)
 
 ## [Наталья Сажина](https://meducation-ru.github.io/open-library/teachers/natalya-sazhina/)
 
-гастроэнтеролог
+Гастроэнтеролог
+
+Хирургия · Ультразвуковая диагностика · Участие в проверке текстов (2)
 
 ## [Маргарита Самсонова](https://meducation-ru.github.io/open-library/teachers/margarita-samsonova/)
 
-эндокринолог
+Эндокринолог
+
+Эндокринология · Участие в проверке текстов (4)
 
 ## [Седа Сатуева](https://meducation-ru.github.io/open-library/teachers/seda-satueva/)
 
-Сбор анамнеза и жалоб в сурдологии
+Оториноларинголог, сурдолог
 
-## [Елена Семенова](https://meducation-ru.github.io/open-library/teachers/elena-semenova/)
-
-гастроэнтеролог
+Оториноларингология · Участие в проверке текстов (1)
 
 ## [Екатерина Семёнова](https://meducation-ru.github.io/open-library/teachers/ekaterina-semyonova/)
 
-Особенности расчёта скорости клубочковой фильтрации у детей. Вопросы преемственности между взрослым и детским нефрологом
+Педиатр, детский нефролог
+
+Нефрология · Участие в проверке текстов (2)
+
+## [Елена Семенова](https://meducation-ru.github.io/open-library/teachers/elena-semenova/)
+
+Гастроэнтеролог
+
+Гастроэнтерология · Педиатрия · Терапия · Междисциплинарное обучение · Участие в проверке текстов (5)
 
 ## [Евгений Сенюта](https://meducation-ru.github.io/open-library/teachers/evgeniy-senyuta/)
 
-оториноларинголог
+Оториноларинголог
+
+Оториноларингология · Участие в проверке текстов (3)
 
 ## [Анна Симбирцева](https://meducation-ru.github.io/open-library/teachers/anna-simbirtseva/)
 
-терапевт, диетолог
+Терапевт, диетолог
+
+Ревматология · Участие в проверке текстов (1)
 
 ## [Ольга Симоненко](https://meducation-ru.github.io/open-library/teachers/olga-simonenko/)
 
-Эра Оземпика: рацион пациента при терапии агонистами ГПП-1. Профилактика саркопении и нутритивных дефицитов
+Нутрициолог
+
+Терапия
 
 ## [Кирилл Скоробогатых](https://meducation-ru.github.io/open-library/teachers/kirill-skorobogatykh/)
 
-Головные боли у женщин
+Невролог
+
+Неврология · Участие в проверке текстов (1)
 
 ## [Анастасия Слепова](https://meducation-ru.github.io/open-library/teachers/anastasiya-slepova/)
 
-Навигатор по контрацепции. От презерватива до спиралей
+Гинеколог
+
+Сексология · Участие в проверке текстов (1)
 
 ## [Анна Смирнова](https://meducation-ru.github.io/open-library/teachers/anna-smirnova/)
 
-репродуктолог
+Репродуктолог
+
+Репродуктология · Хирургия · Участие в проверке текстов (4)
 
 ## [Анна Тарасова](https://meducation-ru.github.io/open-library/teachers/anna-tarasova/)
 
-ревматолог, терапевт
+Ревматолог, терапевт
+
+Ревматология · Участие в проверке текстов (1)
 
 ## [Анна Тихоненко](https://meducation-ru.github.io/open-library/teachers/anna-tikhonenko/)
 
-Чтение этикеток продуктов питания
+Консультант по питанию, провизор-технолог
+
+Диетология · Участие в проверке текстов (3)
 
 ## [Марина Трубникова](https://meducation-ru.github.io/open-library/teachers/marina-trubnikova/)
 
-Новое и главное из гайдлайна ESC и ERA 2026 по ведению пациентов с сердечно-сосудистыми заболеваниями и хронической болезнью почек
+Нефролог, терапевт
 
-## [Мария Фишер](https://meducation-ru.github.io/open-library/teachers/mariya-fisher/)
-
-Есть VOUS, а будет ли ПГТ-М?
-
-## [Татьяна Фролова](https://meducation-ru.github.io/open-library/teachers/tatyana-frolova/)
-
-эндокринолог, диетолог
+Нефрология · Участие в проверке текстов (2)
 
 ## [Дарья Фёдорова](https://meducation-ru.github.io/open-library/teachers/darya-fyodorova/)
 
-Подход к пациенту с жалобами на кровоточивость
+Гематолог
+
+Гематология · Участие в проверке текстов (2)
+
+## [Мария Фишер](https://meducation-ru.github.io/open-library/teachers/mariya-fisher/)
+
+Генетик
+
+Генетика · Участие в проверке текстов (2)
+
+## [Татьяна Фролова](https://meducation-ru.github.io/open-library/teachers/tatyana-frolova/)
+
+Эндокринолог, диетолог
+
+Нефрология · Урология · Участие в проверке текстов (3)
 
 ## [Юлия Хабарова](https://meducation-ru.github.io/open-library/teachers/yuliya-khabarova/)
 
-гастроэнтеролог
+Гастроэнтеролог
+
+Гастроэнтерология · Терапия · Педиатрия · Междисциплинарное обучение · Участие в проверке текстов (8)
 
 ## [Григорий Хабас](https://meducation-ru.github.io/open-library/teachers/grigoriy-khabas/)
 
-Пограничные опухоли яичников. От амбулаторного этапа до хирургии и динамического наблюдения. Акцент на органосохранении
+Онколог, гинеколог
+
+Онкология
 
 ## [Влада Хасанова](https://meducation-ru.github.io/open-library/teachers/vlada-khasanova/)
 
-Кто виноват в проблемах с глазом или на что обратить внимание, когда в соседнем кабинете нет офтальмолога
+Офтальмолог
+
+Офтальмология · Участие в проверке текстов (2)
 
 ## [Анна Хасина](https://meducation-ru.github.io/open-library/teachers/anna-khasina/)
 
-Калгари-Кембриджская модель
+Эксперт по дружелюбному сервису и корпоративной культуре в медицине
+
+Медицинская коммуникация · Терапия · Хирургия · Офтальмология · Участие в проверке текстов (9)
 
 ## [Шазмим Хоссаин](https://meducation-ru.github.io/open-library/teachers/shazmim-khossain/)
 
-стоматолог-хирург
+Стоматолог-хирург
+
+Стоматология · Участие в проверке текстов (2)
 
 ## [Виктория Черкезия](https://meducation-ru.github.io/open-library/teachers/viktoriya-cherkeziya/)
 
-оториноларинголог, сурдолог
+Оториноларинголог, сурдолог
+
+Оториноларингология · Участие в проверке текстов (2)
 
 ## [Ольга Чернобаева](https://meducation-ru.github.io/open-library/teachers/olga-chernobaeva/)
 
-оториноларинголог, сурдолог
+Оториноларинголог, сурдолог
+
+Оториноларингология · Неврология · Участие в проверке текстов (5)
 
 ## [Алена Чубарова](https://meducation-ru.github.io/open-library/teachers/alena-chubarova/)
 
-педиатр, детский гастроэнтеролог
+Педиатр, детский гастроэнтеролог
+
+Педиатрия · Участие в проверке текстов (1)
 
 ## [Полина Шадрова](https://meducation-ru.github.io/open-library/teachers/polina-shadrova/)
 
-Бактериальный вагиноз
+Акушер-гинеколог
+
+Акушерство и гинекология · Сексология · Участие в проверке текстов (2)
 
 ## [Михаил Швецов](https://meducation-ru.github.io/open-library/teachers/mikhail-shvetsov/)
 
-нефролог
+Нефролог
+
+Нефрология · Участие в проверке текстов (3)
 
 ## [Анжелика Шишкина](https://meducation-ru.github.io/open-library/teachers/anzhelika-shishkina/)
 
-Тренировка мочевого пузыря
+Уролог
+
+Урология · Участие в проверке текстов (1)
 
 ## [Анна Яковлева](https://meducation-ru.github.io/open-library/teachers/anna-yakovleva/)
 
-оториноларинголог
+Оториноларинголог
+
+Терапия · Участие в проверке текстов (1)
 
 ## [Дмитрий Якушев](https://meducation-ru.github.io/open-library/teachers/dmitriy-yakushev/)
 
-оториноларинголог
+Оториноларинголог
+
+Оториноларингология · Участие в проверке текстов (8)
 
 ## [Елизавета Янкелевич](https://meducation-ru.github.io/open-library/teachers/elizaveta-yankelevich/)
 
-Взрослый «типичный» псориазник: кто он?
+Дерматовенеролог
+
+Дерматология · Участие в проверке текстов (1)
 
 Медюкейшн · [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/teachers/README.md)

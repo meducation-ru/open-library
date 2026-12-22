@@ -2,13 +2,19 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/teachers/grigoriy-khabas/)
 
-Григорий Хабас · [Пограничные опухоли яичников. От амбулаторного этапа до хирургии и динамического наблюдения. Акцент на органосохранении](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/opuholi-yaichnikov) в Медюкейшн
+Григорий Хабас, онколог, гинеколог.
 
-## Памятки по смежным темам
+Разделы библиотеки · [Онкология](https://meducation-ru.github.io/open-library/directions/#oncology)
 
-- [Как передать терапевту план наблюдения после противоопухолевого лечения](https://meducation-ru.github.io/open-library/guides/oncology/follow-up-summary/)
+## По теме занятий
 
-Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
+Подборка редакции. Участие в занятии само по себе не подтверждает проверку текста.
+
+- [Как передать терапевту план наблюдения после противоопухолевого лечения](https://meducation-ru.github.io/open-library/guides/oncology/follow-up-summary/) · Памятка · смежная тема
+
+## Занятия и программы
+
+- [Пограничные опухоли яичников. От амбулаторного этапа до хирургии и динамического наблюдения. Акцент на органосохранении](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/opuholi-yaichnikov) · роль указана в программе
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/teachers/grigoriy-khabas.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/teachers/grigoriy-khabas.md)
 

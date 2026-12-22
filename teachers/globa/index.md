@@ -6,6 +6,14 @@
 
 Гинеколог-хирург. [Профиль на сайте клиники](https://fomin-clinic.ru/doctors/globa-yuliya-sergeevna/)
 
+Разделы библиотеки · [Акушерство и гинекология](https://meducation-ru.github.io/open-library/directions/#obgyn)
+
+## Проверенные материалы
+
+Редакция подтверждает участие преподавателя в проверке этих версий. [Независимую врачебную рецензию](https://meducation-ru.github.io/open-library/authors/) редакция отмечает отдельно.
+
+- [Как выбрать очный практикум по офисной гистероскопии](https://meducation-ru.github.io/open-library/guides/workshop/) · Памятка
+
 ## Занятия и программы
 
 - [Посмотреть запись вебинара](https://www.mymeducation.ru/office-hysteroscopy)
@@ -18,7 +26,7 @@
 
 Какие этапы процедуры можно отработать самостоятельно? Сопоставьте программу практикума с вопросами в конце тренажёра.
 
-[Решить задания по теме «Гистероскопия»](https://meducation-ru.github.io/open-library/practice/hysteroscopy/) · [Памятка по теме](https://meducation-ru.github.io/open-library/guides/workshop/)
+[Решить задания по теме «Гистероскопия»](https://meducation-ru.github.io/open-library/practice/hysteroscopy/)
 
 Приведённые задания подобраны редакцией. Статус проверки указан в самом тренажёре.
 

@@ -4,6 +4,10 @@
 
 Оториноларинголог и сурдолог, входит в состав преподавателей курса «PROслух». В программе есть раздел о методах исследования слуха.
 
+В программе также указана отоневрология. [Программа Медюкейшн](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/surdologiya)
+
+Разделы библиотеки · [Оториноларингология](https://meducation-ru.github.io/open-library/directions/#ent)
+
 ## Занятия и программы
 
 - [Курс «PROслух. Сурдология для ЛОР-врачей и не только»](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/surdologiya)

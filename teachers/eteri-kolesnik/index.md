@@ -2,15 +2,21 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/teachers/eteri-kolesnik/)
 
-Этери Колесник · [Новое в рекомендациях ESC 2026 по сердечной недостаточности](https://www.mymeducation.ru/esc-2026) в Медюкейшн
+Этери Колесник, кардиолог, терапевт, врач функциональной диагностики.
 
-## Памятки по смежным темам
+Разделы библиотеки · [Хирургия](https://meducation-ru.github.io/open-library/directions/#surgery)
 
-- [Нужно ли всем взрослым делать ЭхоКГ перед плановой операцией?](https://meducation-ru.github.io/open-library/answers/surgery/preoperative-echo/)
+## Проверенные материалы
 
-- [ЭхоКГ перед плановой операцией. Что влияет на решение](https://meducation-ru.github.io/open-library/guides/surgery/preoperative-echo/)
+Редакция подтверждает участие преподавателя в проверке этих версий. [Независимую врачебную рецензию](https://meducation-ru.github.io/open-library/authors/) редакция отмечает отдельно.
 
-Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
+- [Нужно ли всем взрослым делать ЭхоКГ перед плановой операцией?](https://meducation-ru.github.io/open-library/answers/surgery/preoperative-echo/) · Короткий ответ · смежная тема
+
+- [ЭхоКГ перед плановой операцией. Что влияет на решение](https://meducation-ru.github.io/open-library/guides/surgery/preoperative-echo/) · Памятка · смежная тема
+
+## Занятия и программы
+
+- [Новое в рекомендациях ESC 2026 по сердечной недостаточности](https://www.mymeducation.ru/esc-2026) · роль указана в программе
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/teachers/eteri-kolesnik.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/teachers/eteri-kolesnik.md)
 

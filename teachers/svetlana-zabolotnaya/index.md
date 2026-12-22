@@ -2,13 +2,19 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/teachers/svetlana-zabolotnaya/)
 
-Светлана Заболотная · [Боль у беременных. Головная боль и мигрень. Боль в спине](https://www.mymeducation.ru/pain-pregnant-women) в Медюкейшн
+Светлана Заболотная, невролог, алголог.
 
-## Памятки по смежным темам
+Разделы библиотеки · [Неврология](https://meducation-ru.github.io/open-library/directions/#neurology)
 
-- [Что делать, если внезапная головная боль почти сразу достигла максимума?](https://meducation-ru.github.io/open-library/answers/neurology/thunderclap-headache/)
+## Проверенные материалы
 
-Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
+Редакция подтверждает участие преподавателя в проверке этих версий. [Независимую врачебную рецензию](https://meducation-ru.github.io/open-library/authors/) редакция отмечает отдельно.
+
+- [Что делать, если внезапная головная боль почти сразу достигла максимума?](https://meducation-ru.github.io/open-library/answers/neurology/thunderclap-headache/) · Короткий ответ · смежная тема
+
+## Занятия и программы
+
+- [Боль у беременных. Головная боль и мигрень. Боль в спине](https://www.mymeducation.ru/pain-pregnant-women) · роль указана в программе
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/teachers/svetlana-zabolotnaya.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/teachers/svetlana-zabolotnaya.md)
 

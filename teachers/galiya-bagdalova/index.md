@@ -2,13 +2,19 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/teachers/galiya-bagdalova/)
 
-Галия Багдалова · [Навыки коммуникации. Трёхсторонний диалог](https://www.mymeducation.ru/kursy-dlya-vrachey/pediatriya/neochevidnaya-pediatriya) в Медюкейшн
+Галия Багдалова, педиатр.
 
-## Памятки по теме занятий
+Разделы библиотеки · [Медицинская коммуникация](https://meducation-ru.github.io/open-library/directions/#communication)
 
-- [Как вовлечь близкого человека в обсуждение лечения на приёме?](https://meducation-ru.github.io/open-library/answers/communication/relative-visit/)
+## Проверенные материалы
 
-Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
+Редакция подтверждает участие преподавателя в проверке этих версий. [Независимую врачебную рецензию](https://meducation-ru.github.io/open-library/authors/) редакция отмечает отдельно.
+
+- [Как вовлечь близкого человека в обсуждение лечения на приёме?](https://meducation-ru.github.io/open-library/answers/communication/relative-visit/) · Короткий ответ
+
+## Занятия и программы
+
+- [Навыки коммуникации. Трёхсторонний диалог](https://www.mymeducation.ru/kursy-dlya-vrachey/pediatriya/neochevidnaya-pediatriya) · роль указана в программе
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/teachers/galiya-bagdalova.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/teachers/galiya-bagdalova.md)
 

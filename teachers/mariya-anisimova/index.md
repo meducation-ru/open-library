@@ -2,13 +2,19 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/teachers/mariya-anisimova/)
 
-Мария Анисимова · [Гинеколог и онколог – где проходит граница ответственности?](https://www.mymeducation.ru/gynecology-and-oncology-2) в Медюкейшн
+Мария Анисимова, акушер-гинеколог.
 
-## Памятки по смежным темам
+Разделы библиотеки · [Онкология](https://meducation-ru.github.io/open-library/directions/#oncology)
 
-- [Как сверить патолого-анатомическое заключение и дополнения к нему](https://meducation-ru.github.io/open-library/guides/oncology/pathology-report/)
+## Проверенные материалы
 
-Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
+Редакция подтверждает участие преподавателя в проверке этих версий. [Независимую врачебную рецензию](https://meducation-ru.github.io/open-library/authors/) редакция отмечает отдельно.
+
+- [Как сверить патолого-анатомическое заключение и дополнения к нему](https://meducation-ru.github.io/open-library/guides/oncology/pathology-report/) · Памятка · смежная тема
+
+## Занятия и программы
+
+- [Гинеколог и онколог – где проходит граница ответственности?](https://www.mymeducation.ru/gynecology-and-oncology-2) · роль указана в программе
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/teachers/mariya-anisimova.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/teachers/mariya-anisimova.md)
 

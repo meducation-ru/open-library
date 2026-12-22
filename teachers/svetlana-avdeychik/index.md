@@ -2,15 +2,21 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/teachers/svetlana-avdeychik/)
 
-Светлана Авдейчик · [Хромосомный мозаицизм у эмбрионов человека](https://www.mymeducation.ru/khromosomnyj-mozaiczizm) в Медюкейшн
+Светлана Авдейчик, генетик.
 
-## Памятки по теме занятий
+Разделы библиотеки · [Эмбриология](https://meducation-ru.github.io/open-library/directions/#embryology)
 
-- [Исключает ли ПГТ-А риск выкидыша после переноса эмбриона?](https://meducation-ru.github.io/open-library/answers/embryology/pgta-miscarriage/)
+## Проверенные материалы
 
-- [Как обсудить мозаичный результат ПГТ-А и границы его интерпретации](https://meducation-ru.github.io/open-library/guides/embryology/pgt-report/)
+Редакция подтверждает участие преподавателя в проверке этих версий. [Независимую врачебную рецензию](https://meducation-ru.github.io/open-library/authors/) редакция отмечает отдельно.
 
-Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
+- [Исключает ли ПГТ-А риск выкидыша после переноса эмбриона?](https://meducation-ru.github.io/open-library/answers/embryology/pgta-miscarriage/) · Короткий ответ
+
+- [Как обсудить мозаичный результат ПГТ-А и границы его интерпретации](https://meducation-ru.github.io/open-library/guides/embryology/pgt-report/) · Памятка
+
+## Занятия и программы
+
+- [Хромосомный мозаицизм у эмбрионов человека](https://www.mymeducation.ru/khromosomnyj-mozaiczizm) · роль указана в программе
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/teachers/svetlana-avdeychik.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/teachers/svetlana-avdeychik.md)
 

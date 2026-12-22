@@ -6,6 +6,18 @@
 
 Гинеколог. [Профиль на сайте клиники](https://fomin-clinic.ru/doctors/minaeva-anastasiya-vadimovna/)
 
+Разделы библиотеки · [Акушерство и гинекология](https://meducation-ru.github.io/open-library/directions/#obgyn) · [Сексология](https://meducation-ru.github.io/open-library/directions/#sexology)
+
+## Проверенные материалы
+
+Редакция подтверждает участие преподавателя в проверке этих версий. [Независимую врачебную рецензию](https://meducation-ru.github.io/open-library/authors/) редакция отмечает отдельно.
+
+- [Как описать кольпоскопический снимок](https://meducation-ru.github.io/open-library/guides/colposcopy/) · Памятка
+
+- [Нужно ли обследовать партнёра на ВПЧ, если у женщины положительный тест?](https://meducation-ru.github.io/open-library/answers/sexology/hpv-partner-testing/) · Короткий ответ
+
+- [Положительный тест на ВПЧ. Как ответить на вопросы пары](https://meducation-ru.github.io/open-library/guides/sexology/hpv-partner-testing/) · Памятка
+
 ## Занятия и программы
 
 - [Инструкция по работе с кольпоскопом · бесплатная лекция по регистрации](https://www.mymeducation.ru/ringoscope-free)
@@ -16,19 +28,11 @@
 
 - [Новые тренды в диагностике и лечении ВПЧ-ассоциированных заболеваний](https://www.mymeducation.ru/trends-hpv)
 
-## Памятки по теме занятий
-
-- [Нужно ли обследовать партнёра на ВПЧ, если у женщины положительный тест?](https://meducation-ru.github.io/open-library/answers/sexology/hpv-partner-testing/)
-
-- [Положительный тест на ВПЧ. Как ответить на вопросы пары](https://meducation-ru.github.io/open-library/guides/sexology/hpv-partner-testing/)
-
-Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
-
 ## Для самостоятельной работы
 
 Сравните последовательные кадры и отметьте, какую границу удаётся проследить на каждом этапе осмотра.
 
-[Решить задания по теме «Кольпоскопия»](https://meducation-ru.github.io/open-library/practice/colposcopy/) · [Памятка по теме](https://meducation-ru.github.io/open-library/guides/colposcopy/)
+[Решить задания по теме «Кольпоскопия»](https://meducation-ru.github.io/open-library/practice/colposcopy/)
 
 Приведённые задания подобраны редакцией. Статус проверки указан в самом тренажёре.
 

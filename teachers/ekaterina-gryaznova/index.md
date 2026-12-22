@@ -2,13 +2,19 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/teachers/ekaterina-gryaznova/)
 
-Екатерина Грязнова · [Аутоиммунные заболевания ЖКТ](https://www.mymeducation.ru/konferencia-po-pediatrii) в Медюкейшн
+Екатерина Грязнова, гастроэнтеролог, педиатр.
 
-## Памятки по смежным темам
+Разделы библиотеки · [Педиатрия](https://meducation-ru.github.io/open-library/directions/#pediatrics)
 
-- [Нужно ли давать жаропонижающее ребёнку младше пяти лет только ради снижения температуры?](https://meducation-ru.github.io/open-library/answers/pediatrics/fever-discomfort/)
+## Проверенные материалы
 
-Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
+Редакция подтверждает участие преподавателя в проверке этих версий. [Независимую врачебную рецензию](https://meducation-ru.github.io/open-library/authors/) редакция отмечает отдельно.
+
+- [Нужно ли давать жаропонижающее ребёнку младше пяти лет только ради снижения температуры?](https://meducation-ru.github.io/open-library/answers/pediatrics/fever-discomfort/) · Короткий ответ · смежная тема
+
+## Занятия и программы
+
+- [Аутоиммунные заболевания ЖКТ](https://www.mymeducation.ru/konferencia-po-pediatrii) · роль указана в программе
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/teachers/ekaterina-gryaznova.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/teachers/ekaterina-gryaznova.md)
 
