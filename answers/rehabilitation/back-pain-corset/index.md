@@ -2,9 +2,9 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/answers/rehabilitation/back-pain-corset/)
 
-При неспецифической боли в пояснице NICE не рекомендует использовать пояса и корсеты. Это относится и к боли с ишиасом.
+При неспецифической боли в пояснице NICE не рекомендует использовать пояса и корсеты. Это относится и к боли с ишиасом. [NICE NG59](https://www.nice.org.uk/guidance/ng59/chapter/Recommendations#non-invasive-treatments-for-low-back-pain-and-sciatica)
 
-Пациенту советуют по возможности продолжать привычные занятия. При подборе упражнений учитывают его возможности и предпочтения.
+Пациенту советуют по возможности продолжать привычные занятия. При подборе упражнений учитывают его возможности и предпочтения. [NICE NG59](https://www.nice.org.uk/guidance/ng59/chapter/Recommendations#non-invasive-treatments-for-low-back-pain-and-sciatica)
 
 ## Источники
 

@@ -2,9 +2,9 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/answers/psychiatry/social-anxiety-cbt/)
 
-При социальном тревожном расстройстве у взрослых NICE рекомендует сначала предложить индивидуальную когнитивно-поведенческую терапию по программе, разработанной именно для этого расстройства.
+При социальном тревожном расстройстве у взрослых NICE рекомендует сначала предложить индивидуальную когнитивно-поведенческую терапию по программе, разработанной именно для этого расстройства. [NICE CG159](https://www.nice.org.uk/guidance/cg159/chapter/Recommendations#interventions-for-adults-with-social-anxiety-disorder)
 
-Групповая когнитивно-поведенческая терапия тоже может помочь, но индивидуальная в среднем эффективнее.
+Групповая когнитивно-поведенческая терапия тоже может помочь, но индивидуальная в среднем эффективнее. [NICE CG159](https://www.nice.org.uk/guidance/cg159/chapter/Recommendations#interventions-for-adults-with-social-anxiety-disorder)
 
 ## Источники
 

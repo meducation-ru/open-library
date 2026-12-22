@@ -2,17 +2,23 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/answers/ophthalmology/contact-lens-red-eye/)
 
-Попросите пациента сразу снять линзы и срочно обратиться к офтальмологу. При боли и покраснении глаза у человека, который носит контактные линзы, возможен микробный кератит.
+Попросите пациента сразу снять линзы и срочно обратиться к офтальмологу. ([Moorfields](https://www.moorfields.nhs.uk/for-patients/visual-aids/contact-lenses)) При боли и покраснении глаза у человека, который носит контактные линзы, возможен микробный кератит. ([College of Optometrists](https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines/microbialkeratitis_bacterial_fungal))
 
-Предупредите пациента, что надевать линзы снова можно только с разрешения офтальмолога.
+Предупредите пациента, что надевать линзы снова можно только с разрешения офтальмолога. [Moorfields](https://www.moorfields.nhs.uk/for-patients/visual-aids/contact-lenses)
 
 ## Когда нужна срочная помощь
 
-При светобоязни, внезапном затуманивании зрения или усилении боли после снятия линз осмотр нужен немедленно.
+При светобоязни, внезапном затуманивании зрения или усилении боли после снятия линз осмотр нужен немедленно. [FDA](https://www.fda.gov/medical-devices/contact-lenses/contact-lens-risks)
 
 ## Источники
 
 - [CDC. Инфекции глаз при ношении контактных линз, 2025, разделы Microbial keratitis symptoms и Prevention methods](https://www.cdc.gov/contact-lenses/causes/index.html)
+
+- [Глазная больница Moorfields. Контактные линзы. Экстренная помощь](https://www.moorfields.nhs.uk/for-patients/visual-aids/contact-lenses)
+
+- [College of Optometrists. Микробный кератит, проявления и факторы риска](https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines/microbialkeratitis_bacterial_fungal)
+
+- [FDA. Осложнения при ношении контактных линз и действия при появлении симптомов](https://www.fda.gov/medical-devices/contact-lenses/contact-lens-risks)
 
 Материал для врачей. Сверено с источниками 16 декабря 2026 года. При выборе лечения учитывайте клиническую ситуацию и действующие местные рекомендации.
 

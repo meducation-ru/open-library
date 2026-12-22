@@ -2,9 +2,9 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/answers/embryology/icsi-live-birth/)
 
-Если мужского фактора бесплодия нет и прежде не было неудач оплодотворения, для рутинного ИКСИ при ЭКО не показано преимущества по частоте живорождения перед обычным оплодотворением.
+Если мужского фактора бесплодия нет и прежде не было неудач оплодотворения, для рутинного ИКСИ при ЭКО не показано преимущества по частоте живорождения перед обычным оплодотворением. [ASRM](https://www.asrm.org/practice-guidance/practice-committee-documents/intracytoplasmic-sperm-injection-for-nonmale-factor-indications-a-committee-opinion-2026/)
 
-В некоторых исследованиях при необъяснимом бесплодии после ИКСИ доля оплодотворённых яйцеклеток была выше. Это другой исход.
+В некоторых исследованиях при необъяснимом бесплодии после ИКСИ доля оплодотворённых яйцеклеток была выше. Это другой исход. [ASRM](https://www.asrm.org/practice-guidance/practice-committee-documents/intracytoplasmic-sperm-injection-for-nonmale-factor-indications-a-committee-opinion-2026/)
 
 ## Источники
 

@@ -2,9 +2,9 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/answers/interdisciplinary/cold-vaccination/)
 
-По рекомендациям CDC, лёгкая простуда с насморком или небольшим кашлем сама по себе обычно не требует переноса прививки.
+По рекомендациям CDC, лёгкая простуда с насморком или небольшим кашлем сама по себе обычно не требует переноса прививки. [CDC](https://www.cdc.gov/vaccines-children/before-during-after-shots/when-your-child-is-sick.html)
 
-При среднетяжёлом или тяжёлом течении болезни прививку могут отложить. Врач также проверяет противопоказания к конкретной вакцине.
+При среднетяжёлом или тяжёлом течении болезни прививку могут отложить. ([CDC](https://www.cdc.gov/vaccines-children/before-during-after-shots/when-your-child-is-sick.html)) Врач также проверяет противопоказания к конкретной вакцине.
 
 ## Источники
 

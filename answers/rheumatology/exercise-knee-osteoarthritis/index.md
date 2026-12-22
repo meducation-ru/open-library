@@ -4,7 +4,7 @@
 
 [Скачать обе версии в PDF ↓](https://meducation-ru.github.io/open-library/print/rheumatology/exercise-knee-osteoarthritis.pdf)
 
-В начале лечебных упражнений при артрозе колена боль может временно усилиться. Проверьте, подходит ли нагрузка пациенту. Если сустав стал горячим и опух, оцените возможность инфекции. При подозрении на септический артрит немедленно направьте пациента за экстренной помощью.
+В начале лечебных упражнений при артрозе колена боль может временно усилиться. Проверьте, подходит ли нагрузка пациенту. ([NICE NG226](https://www.nice.org.uk/guidance/ng226/chapter/recommendations#non-pharmacological-management)) Если сустав стал горячим и опух, оцените возможность инфекции. При подозрении на септический артрит немедленно направьте пациента за экстренной помощью. ([NICE NG219](https://www.nice.org.uk/guidance/ng219/chapter/recommendations#diagnosis-and-assessment))
 
 [Подробная памятка. Как продолжить упражнения при артрозе колена, если пациенту стало больнее](https://meducation-ru.github.io/open-library/guides/rheumatology/exercise-knee-osteoarthritis/)
 

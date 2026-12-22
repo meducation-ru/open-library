@@ -2,9 +2,9 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/answers/nephrology/albumin-spot-urine/)
 
-Для обычной оценки альбуминурии достаточно определить отношение альбумина к креатинину в разовой порции мочи. Предпочтительна первая утренняя порция.
+Для обычной оценки альбуминурии достаточно определить отношение альбумина к креатинину в разовой порции мочи. Предпочтительна первая утренняя порция. [NIDDK](https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/kidney-disease/identify-manage-patients/evaluate-ckd/assess-urine-albumin)
 
-Если собрать её не удалось, для первичной оценки подойдёт и порция мочи, полученная во время визита.
+Если собрать её не удалось, для первичной оценки подойдёт и порция мочи, полученная во время визита. [NIDDK](https://www.niddk.nih.gov/health-information/professionals/clinical-tools-patient-management/kidney-disease/identify-manage-patients/evaluate-ckd/assess-urine-albumin)
 
 ## Источники
 

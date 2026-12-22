@@ -4,9 +4,9 @@
 
 [Проверить себя · Гинекологическая эндокринология →](https://meducation-ru.github.io/open-library/practice/gynendo/)
 
-Для оценки овариального резерва кровь на антимюллеров гормон (АМГ) можно сдавать в любой день менструального цикла.
+Для оценки овариального резерва кровь на антимюллеров гормон (АМГ) можно сдавать в любой день менструального цикла. [ASRM](https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026/)
 
-Результат помогает оценить ожидаемый ответ яичников на стимуляцию. По одному значению АМГ нельзя надёжно предсказать вероятность естественной беременности.
+Результат помогает оценить ожидаемый ответ яичников на стимуляцию. По одному значению АМГ нельзя надёжно предсказать вероятность естественной беременности. [ASRM](https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026/)
 
 ## Источники
 

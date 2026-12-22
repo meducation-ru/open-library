@@ -2,9 +2,9 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/answers/sexology/menopause-dryness-after-breast-cancer/)
 
-Если сухость связана с менопаузой, пациентке с раком молочной железы в анамнезе NICE рекомендует предложить негормональные вагинальные увлажняющие средства или лубриканты.
+Если сухость связана с менопаузой, пациентке с раком молочной железы в анамнезе NICE рекомендует предложить негормональные вагинальные увлажняющие средства или лубриканты. [NICE NG23](https://www.nice.org.uk/guidance/ng23/chapter/recommendations#managing-symptoms-associated-with-menopause-in-people-aged-40-or-over)
 
-Если жалобы сохраняются и пациентка получает ингибитор ароматазы в качестве адъювантной терапии, дальнейшее лечение подбирают вместе с онкологом, который ведёт пациентку.
+Если жалобы сохраняются и пациентка получает ингибитор ароматазы в качестве адъювантной терапии, дальнейшее лечение подбирают вместе с онкологом, который ведёт пациентку. [NICE NG23](https://www.nice.org.uk/guidance/ng23/chapter/recommendations#managing-symptoms-associated-with-menopause-in-people-aged-40-or-over)
 
 ## Источники
 

@@ -4,7 +4,7 @@
 
 [Скачать обе версии в PDF ↓](https://meducation-ru.github.io/open-library/print/communication/time-to-decide.pdf)
 
-Да, если клиническая ситуация допускает паузу и пациенту нужно время на выбор. Уточните, что осталось непонятным, договоритесь о следующем контакте и объясните, как связаться раньше. Памятка помогает сравнить варианты, но обсуждение с врачом всё равно нужно.
+Да, если клиническая ситуация допускает паузу и пациенту нужно время на выбор. Уточните, что осталось непонятным, договоритесь о следующем контакте и объясните, как связаться раньше. ([NICE NG197](https://www.nice.org.uk/guidance/ng197/chapter/recommendations#putting-shared-decision-making-into-practice)) Памятка помогает сравнить варианты, но обсуждение с врачом всё равно нужно. ([NICE NG197](https://www.nice.org.uk/guidance/ng197/chapter/recommendations#patient-decision-aids))
 
 [Подробная памятка. Пациент хочет подумать. Как завершить консультацию](https://meducation-ru.github.io/open-library/guides/communication/time-to-decide/)
 

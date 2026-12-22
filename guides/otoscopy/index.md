@@ -4,7 +4,7 @@
 
 [Проверить себя · Отоскопия →](https://meducation-ru.github.io/open-library/practice/otoscopy/)
 
-Если после чтения подписи всё кажется очевидным, попробуйте сначала описать изображение с закрытым пояснением. Сохраните первый вариант. При сравнении будет видно, что именно изменилось после подсказки.
+Если после чтения подписи всё кажется очевидным, попробуйте сначала описать изображение с закрытым пояснением. ([Обучение на ошибках](https://www.columbia.edu/cu/psychology/metcalfe/PDFs/Learning%20from%20errorsAnnual%20ReviewMetcalfe2016.pdf)) Сохраните первый вариант. При сравнении будет видно, что именно изменилось после подсказки.
 
 ## Карточка для одного изображения
 
@@ -29,6 +29,10 @@
 На [странице атласа «Отоскопия без сомнений»](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/otoskopiya#rec2144343021) есть демонстрационный пример. В [программе «Отиатрия»](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/otiatriya) можно посмотреть, на каком занятии разбирают технику осмотра.
 
 Карточка предназначена для разбора учебной фотографии. Она не устанавливает диагностические критерии.
+
+## Открытые источники
+
+- [Метод обучения. Metcalfe J. Learning from Errors, 2017](https://www.columbia.edu/cu/psychology/metcalfe/PDFs/Learning%20from%20errorsAnnual%20ReviewMetcalfe2016.pdf)
 
 ## Кто читал лекции по теме в Медюкейшн
 

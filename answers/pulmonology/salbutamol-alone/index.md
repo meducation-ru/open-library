@@ -4,7 +4,7 @@
 
 [Скачать обе версии в PDF ↓](https://meducation-ru.github.io/open-library/print/pulmonology/salbutamol-alone.pdf)
 
-При подтверждённой астме у взрослого одного сальбутамола недостаточно. По рекомендациям BTS, NICE и SIGN схема должна содержать ингаляционный глюкокортикостероид. Если симптомы нарастают и назначенный препарат для купирования приступа не помогает, нужна неотложная помощь.
+При подтверждённой астме у взрослого одного сальбутамола недостаточно. По рекомендациям BTS, NICE и SIGN схема должна содержать ингаляционный глюкокортикостероид. ([NICE NG245](https://www.nice.org.uk/guidance/ng245/chapter/recommendations#principles-of-pharmacological-treatment)) Если симптомы нарастают и назначенный препарат для купирования приступа не помогает, нужна неотложная помощь. ([MHRA](https://www.gov.uk/drug-safety-update/short-acting-beta-2-agonists-saba-salbutamol-and-terbutaline-reminder-of-the-risks-from-overuse-in-asthma-and-to-be-aware-of-changes-in-the-saba-prescribing-guidelines))
 
 [Подробная памятка. Пациент с астмой пользуется только сальбутамолом. Что пересмотреть](https://meducation-ru.github.io/open-library/guides/pulmonology/salbutamol-alone/)
 

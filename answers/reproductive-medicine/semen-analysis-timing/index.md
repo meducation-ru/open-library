@@ -2,9 +2,9 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/answers/reproductive-medicine/semen-analysis-timing/)
 
-Если пара планирует беременность с использованием спермы партнёра, ASRM рекомендует начинать обследование обоих одновременно. Спермограмму назначают уже на первом этапе.
+Если пара планирует беременность с использованием спермы партнёра, ASRM рекомендует начинать обследование обоих одновременно. Спермограмму назначают уже на первом этапе. [ASRM](https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026/)
 
-У партнёра стоит сразу уточнить репродуктивный анамнез и перенесённые заболевания. Ждать, пока женщина завершит все обследования, не нужно.
+У партнёра стоит сразу уточнить репродуктивный анамнез и перенесённые заболевания. Ждать, пока женщина завершит все обследования, не нужно. [ASRM](https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026/)
 
 ## Источники
 

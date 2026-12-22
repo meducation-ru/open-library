@@ -2,7 +2,7 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/answers/internal-medicine/ppi-helicobacter-test/)
 
-Взрослым с диспепсией NICE рекомендует сделать перерыв в две недели после приёма ингибитора протонной помпы. Это касается дыхательного теста и анализа кала на антиген Helicobacter pylori.
+Взрослым с диспепсией NICE рекомендует сделать перерыв в две недели после приёма ингибитора протонной помпы. Это касается дыхательного теста и анализа кала на антиген Helicobacter pylori. [NICE CG184](https://www.nice.org.uk/guidance/cg184/chapter/recommendations#interventions-for-uninvestigated-dyspepsia-2)
 
 При выборе даты исследования уточните, когда пациент принял препарат в последний раз. Перерыв нужен для повышения точности результата.
 

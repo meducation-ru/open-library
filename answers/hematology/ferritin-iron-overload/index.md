@@ -2,13 +2,17 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/answers/hematology/ferritin-iron-overload/)
 
-Повышенный ферритин сам по себе не подтверждает перегрузку железом. При воспалении его концентрация тоже может увеличиваться.
+Повышенный ферритин сам по себе не подтверждает перегрузку железом. При воспалении его концентрация тоже может увеличиваться. [ВОЗ · с. 4](https://cdn.who.int/media/docs/default-source/micronutrients/ferritin-guideline/ferritin-guidelines-executivesummary.pdf#page=4)
 
-Чтобы выяснить причину повышения, результат сопоставляют с клинической картиной и другими лабораторными данными, в том числе с признаками воспаления.
+Чтобы выяснить причину повышения, результат сопоставляют с клинической картиной и другими лабораторными данными, в том числе с признаками воспаления. [ВОЗ · с. 3](https://cdn.who.int/media/docs/default-source/micronutrients/ferritin-guideline/ferritin-guidelines-executivesummary.pdf#page=3)
 
 ## Источники
 
 - [ВОЗ, Use of ferritin concentrations to assess iron status in individuals and populations, раздел о риске перегрузки железом](https://www.who.int/tools/elena/interventions/ferritin-concentrations)
+
+- [ВОЗ. Руководство по применению ферритина для оценки статуса железа. Резюме, с. 4](https://cdn.who.int/media/docs/default-source/micronutrients/ferritin-guideline/ferritin-guidelines-executivesummary.pdf#page=4)
+
+- [ВОЗ. Руководство по применению ферритина для оценки статуса железа. Резюме, с. 3](https://cdn.who.int/media/docs/default-source/micronutrients/ferritin-guideline/ferritin-guidelines-executivesummary.pdf#page=3)
 
 Материал для врачей. Сверено с источниками 16 декабря 2026 года. При выборе лечения учитывайте клиническую ситуацию и действующие местные рекомендации.
 

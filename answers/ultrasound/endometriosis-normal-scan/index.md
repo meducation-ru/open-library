@@ -2,9 +2,9 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/answers/ultrasound/endometriosis-normal-scan/)
 
-Нормальные результаты УЗИ малого таза и гинекологического осмотра не исключают эндометриоз.
+Нормальные результаты УЗИ малого таза и гинекологического осмотра не исключают эндометриоз. [NICE NG73](https://www.nice.org.uk/guidance/ng73/chapter/Recommendations#diagnosis-and-referral-for-women-or-people-with-suspected-or-confirmed-endometriosis)
 
-Если боль сохраняется, возвращается или мешает повседневной жизни, NICE рекомендует направить пациентку к гинекологу для дальнейшего обследования даже при нормальном УЗИ.
+Если боль сохраняется, возвращается или мешает повседневной жизни, NICE рекомендует направить пациентку к гинекологу для дальнейшего обследования даже при нормальном УЗИ. [NICE NG73](https://www.nice.org.uk/guidance/ng73/chapter/Recommendations#diagnosis-and-referral-for-women-or-people-with-suspected-or-confirmed-endometriosis)
 
 ## Источники
 

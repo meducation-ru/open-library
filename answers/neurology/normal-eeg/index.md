@@ -2,9 +2,9 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/answers/neurology/normal-eeg/)
 
-Нормальная электроэнцефалограмма не исключает эпилепсию. ЭЭГ может помочь подтвердить предположение врача и уточнить тип приступа.
+Нормальная электроэнцефалограмма не исключает эпилепсию. ЭЭГ может помочь подтвердить предположение врача и уточнить тип приступа. [NICE NG217](https://www.nice.org.uk/guidance/ng217/chapter/1-Diagnosis-and-assessment-of-epilepsy#specialist-assessment-and-diagnosis)
 
-При оценке эпизода важны также рассказ самого человека, данные осмотра и, если они доступны, наблюдения очевидцев или видеозапись события.
+При оценке эпизода важны также рассказ самого человека, данные осмотра и, если они доступны, наблюдения очевидцев или видеозапись события. [NICE NG217](https://www.nice.org.uk/guidance/ng217/chapter/1-Diagnosis-and-assessment-of-epilepsy#specialist-assessment-and-diagnosis)
 
 ## Источники
 

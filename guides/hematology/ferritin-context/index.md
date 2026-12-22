@@ -2,7 +2,7 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/guides/hematology/ferritin-context/)
 
-При сравнении ферритина сохраните обстоятельства каждого исследования. Воспаление может сопровождаться повышением ферритина, а по одному повышенному значению нельзя установить перегрузку железом.
+При сравнении ферритина сохраните обстоятельства каждого исследования. Воспаление может сопровождаться повышением ферритина, а по одному повышенному значению нельзя установить перегрузку железом. ([ВОЗ · с. 3](https://cdn.who.int/media/docs/default-source/micronutrients/ferritin-guideline/ferritin-guidelines-executivesummary.pdf#page=3))
 
 ## Что перенести из бланков в общую таблицу
 
@@ -35,6 +35,8 @@
 ## Открытые источники
 
 - [ВОЗ, оценка запасов железа по концентрации ферритина, раздел о рекомендациях](https://www.who.int/tools/elena/interventions/ferritin-concentrations)
+
+- [ВОЗ. Руководство по применению ферритина для оценки статуса железа. Резюме, с. 3](https://cdn.who.int/media/docs/default-source/micronutrients/ferritin-guideline/ferritin-guidelines-executivesummary.pdf#page=3)
 
 Пример вымышлен. Памятка подготовлена для открытой библиотеки Meducation 16 декабря 2026 года. Она предназначена для обучения и не заменяет клинические рекомендации.
 

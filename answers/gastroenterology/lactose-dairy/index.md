@@ -2,9 +2,9 @@
 
 [Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/answers/gastroenterology/lactose-dairy/)
 
-При непереносимости лактозы большинство людей могут употреблять некоторое её количество без симптомов. Полный отказ от молочных продуктов обычно не требуется.
+При непереносимости лактозы большинство людей могут употреблять некоторое её количество без симптомов. Полный отказ от молочных продуктов обычно не требуется. [NIDDK](https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/eating-diet-nutrition)
 
-Переносимая порция индивидуальна. Некоторые люди лучше переносят йогурт или твёрдые сыры, в которых лактозы меньше, чем в молоке.
+Переносимая порция индивидуальна. Некоторые люди лучше переносят йогурт или твёрдые сыры, в которых лактозы меньше, чем в молоке. [NIDDK](https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/eating-diet-nutrition)
 
 ## Источники
 
