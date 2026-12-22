@@ -6,6 +6,7 @@
 
 ## В открытой библиотеке
 
+- [Можно ли заменить антикоагулянт аспирином при фибрилляции предсердий?](https://meducation-ru.github.io/open-library/answers/cardiology/atrial-fibrillation-aspirin/)
 - [Обучение для врачей по специальностям](https://meducation-ru.github.io/open-library/directions/)
 
 [Указатель программ](https://meducation-ru.github.io/open-library/programs/index.md)

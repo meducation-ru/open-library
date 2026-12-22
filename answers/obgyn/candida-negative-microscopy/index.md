@@ -22,7 +22,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Оксана Богдашевская** · [Молочница на ПОВТОРЕ](https://www.mymeducation.ru/thrush-on-repeate)
+- **[Оксана Богдашевская](https://meducation-ru.github.io/open-library/teachers/oksana-bogdashevskaya/)** · [Молочница на ПОВТОРЕ](https://www.mymeducation.ru/thrush-on-repeate)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

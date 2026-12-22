@@ -24,7 +24,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Полина Шадрова** · [Генитальный герпес](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/infekcii-v-ginekologii)
+- **[Полина Шадрова](https://meducation-ru.github.io/open-library/teachers/polina-shadrova/)** · [Генитальный герпес](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/infekcii-v-ginekologii)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

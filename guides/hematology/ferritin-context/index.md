@@ -44,7 +44,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Ольга Пособнова** · [Дефицит железа и анемии у небеременных](https://www.mymeducation.ru/anemii-i-deficzit-zheleza)
+- **[Ольга Пособнова](https://meducation-ru.github.io/open-library/teachers/olga-posobnova/)** · [Дефицит железа и анемии у небеременных](https://www.mymeducation.ru/anemii-i-deficzit-zheleza)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

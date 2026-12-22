@@ -26,7 +26,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Андрей Корсунов** · [Как не упасть в грязь лицом в сезон ОРВИ: красные флаги, которые нельзя пропустить](https://www.mymeducation.ru/sezon-orvi)
+- **[Андрей Корсунов](https://meducation-ru.github.io/open-library/teachers/andrey-korsunov/)** · [Как не упасть в грязь лицом в сезон ОРВИ: красные флаги, которые нельзя пропустить](https://www.mymeducation.ru/sezon-orvi)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

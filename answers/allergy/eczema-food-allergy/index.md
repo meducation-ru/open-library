@@ -18,9 +18,9 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Мария Журавлёва** · [Атопический дерматит](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
+- **[Мария Журавлёва](https://meducation-ru.github.io/open-library/teachers/mariya-zhuravlyova/)** · [Атопический дерматит](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
 
-- **Дарья Левина** · [Пищевая аллергия у детей. Часть 1](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
+- **[Дарья Левина](https://meducation-ru.github.io/open-library/teachers/darya-levina/)** · [Пищевая аллергия у детей. Часть 1](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 

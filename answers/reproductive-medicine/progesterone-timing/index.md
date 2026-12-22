@@ -24,7 +24,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Вера Мокийчук** · [Недостаточность лютеиновой фазы: миф или реальность?](https://www.mymeducation.ru/lutein-phase-failure)
+- **[Вера Мокийчук](https://meducation-ru.github.io/open-library/teachers/vera-mokiychuk/)** · [Недостаточность лютеиновой фазы: миф или реальность?](https://www.mymeducation.ru/lutein-phase-failure)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

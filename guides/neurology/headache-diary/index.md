@@ -45,7 +45,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Кирилл Скоробогатых** · [Головные боли у женщин](https://www.mymeducation.ru/extra)
+- **[Кирилл Скоробогатых](https://meducation-ru.github.io/open-library/teachers/kirill-skorobogatykh/)** · [Головные боли у женщин](https://www.mymeducation.ru/extra)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

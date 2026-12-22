@@ -40,7 +40,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Юлия Хабарова** · [Дивертикулярная болезнь](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
+- **[Юлия Хабарова](https://meducation-ru.github.io/open-library/teachers/yuliya-khabarova/)** · [Дивертикулярная болезнь](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 

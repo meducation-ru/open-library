@@ -44,7 +44,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Наталья Мальцева** · [Лекарственная аллергия. Общие принципы](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
+- **[Наталья Мальцева](https://meducation-ru.github.io/open-library/teachers/natalya-maltseva/)** · [Лекарственная аллергия. Общие принципы](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

@@ -30,9 +30,11 @@
 - [Гистероскопия](https://meducation-ru.github.io/open-library/practice/hysteroscopy/)
 - [Гинекологическая эндокринология](https://meducation-ru.github.io/open-library/practice/gynendo/)
 - [Кардиотокография (КТГ)](https://meducation-ru.github.io/open-library/practice/ctg/)
+- [Дианна Геворгян](https://meducation-ru.github.io/open-library/teachers/dianna-gevorgyan/)
 - [Юлия Глоба](https://meducation-ru.github.io/open-library/teachers/globa/)
 - [Анастасия Дегтева](https://meducation-ru.github.io/open-library/teachers/degteva/)
 - [Анастасия Минаева](https://meducation-ru.github.io/open-library/teachers/minaeva/)
+- [Полина Шадрова](https://meducation-ru.github.io/open-library/teachers/polina-shadrova/)
 
 ## Аллергология и иммунология
 
@@ -44,6 +46,9 @@
 - [Означает ли аллергия на креветки «аллергию на йод» и противопоказание к КТ с контрастом?](https://meducation-ru.github.io/open-library/answers/allergy/seafood-contrast/)
 - [Означает ли положительный анализ на специфический IgE к продукту пищевую аллергию?](https://meducation-ru.github.io/open-library/answers/allergy/specific-ige-food/)
 - [Могут ли антигистаминные препараты повлиять на результат кожных прик-тестов?](https://meducation-ru.github.io/open-library/answers/allergy/antihistamines-prick-tests/)
+- [Татьяна Дзядук](https://meducation-ru.github.io/open-library/teachers/tatyana-dzyaduk/)
+- [Мария Журавлёва](https://meducation-ru.github.io/open-library/teachers/mariya-zhuravlyova/)
+- [Дарья Левина](https://meducation-ru.github.io/open-library/teachers/darya-levina/)
 
 ## Гастроэнтерология
 
@@ -55,6 +60,9 @@
 - [Нужно ли исключать все молочные продукты при непереносимости лактозы?](https://meducation-ru.github.io/open-library/answers/gastroenterology/lactose-dairy/)
 - [Обязательна ли колоноскопия для подтверждения синдрома раздражённого кишечника?](https://meducation-ru.github.io/open-library/answers/gastroenterology/ibs-colonoscopy/)
 - [Нужно ли проверять эрадикацию Helicobacter pylori, если жалобы прошли?](https://meducation-ru.github.io/open-library/answers/gastroenterology/helicobacter-eradication-check/)
+- [Варвара Веретюк](https://meducation-ru.github.io/open-library/teachers/varvara-veretyuk/)
+- [Елена Семенова](https://meducation-ru.github.io/open-library/teachers/elena-semenova/)
+- [Юлия Хабарова](https://meducation-ru.github.io/open-library/teachers/yuliya-khabarova/)
 
 ## Гематология
 
@@ -66,6 +74,9 @@
 - [Бывает ли наследственная гемофилия у женщин?](https://meducation-ru.github.io/open-library/answers/hematology/hemophilia-women/)
 - [Может ли быть дефицит железа при нормальном гемоглобине?](https://meducation-ru.github.io/open-library/answers/hematology/iron-normal-haemoglobin/)
 - [Исключает ли нормальный ферритин дефицит железа при хроническом воспалении?](https://meducation-ru.github.io/open-library/answers/hematology/ferritin-inflammation/)
+- [Евгений Илюхин](https://meducation-ru.github.io/open-library/teachers/evgeniy-ilyukhin/)
+- [Ольга Пособнова](https://meducation-ru.github.io/open-library/teachers/olga-posobnova/)
+- [Дарья Фёдорова](https://meducation-ru.github.io/open-library/teachers/darya-fyodorova/)
 
 ## Генетика
 
@@ -77,6 +88,7 @@
 - [Исключает ли отрицательный генетический тест наследственную предрасположенность к раку?](https://meducation-ru.github.io/open-library/answers/genetics/hereditary-cancer-negative/)
 - [Что означает вариант неопределённой значимости (VUS) в анализе на наследственный рак?](https://meducation-ru.github.io/open-library/answers/genetics/cancer-variant-uncertain/)
 - [Кого в семье обследовать первым при подозрении на наследственный рак?](https://meducation-ru.github.io/open-library/answers/genetics/cancer-family-first/)
+- [Иван Луев](https://meducation-ru.github.io/open-library/teachers/ivan-luev/)
 
 ## Дерматология
 
@@ -89,6 +101,7 @@
 - [Можно ли назначить противогрибковые таблетки только по внешнему виду ногтя?](https://meducation-ru.github.io/open-library/answers/dermatology/onychomycosis-confirmation/)
 - [Нужен ли антибиотик при мокнутии и корках на фоне экземы?](https://meducation-ru.github.io/open-library/answers/dermatology/eczema-crusting-antibiotics/)
 - [Дерматоскопия](https://meducation-ru.github.io/open-library/practice/dermoscopy/)
+- [Вера Воронина](https://meducation-ru.github.io/open-library/teachers/vera-voronina/)
 
 ## Диетология
 
@@ -100,6 +113,7 @@
 - [Стоит ли рекомендовать некалорийные подсластители для долгосрочного контроля веса?](https://meducation-ru.github.io/open-library/answers/nutrition/sweeteners-weight/)
 - [Можно ли учитывать замороженные и консервированные овощи в ежедневном рационе?](https://meducation-ru.github.io/open-library/answers/nutrition/frozen-vegetables/)
 - [Стоит ли заменять сливочное масло кокосовым, чтобы уменьшить долю насыщенных жиров?](https://meducation-ru.github.io/open-library/answers/nutrition/coconut-oil/)
+- [Татьяна Денисова](https://meducation-ru.github.io/open-library/teachers/tatyana-denisova/)
 
 ## Кардиология
 
@@ -112,6 +126,7 @@
 - [На какой руке измерять давление при первом обследовании по поводу гипертензии?](https://meducation-ru.github.io/open-library/answers/cardiology/pressure-both-arms/)
 - [Что делать, если при вставании кружится голова, но измерения сидя и стоя не выявили падения давления?](https://meducation-ru.github.io/open-library/answers/cardiology/dizziness-on-standing/)
 - [Электрокардиография (ЭКГ)](https://meducation-ru.github.io/open-library/practice/ecg/)
+- [Руслан Рахматуллов](https://meducation-ru.github.io/open-library/teachers/ruslan-rakhmatullov/)
 
 ## Медицинская коммуникация
 
@@ -123,6 +138,7 @@
 - [Как объяснить пациенту, что побочный эффект бывает редко?](https://meducation-ru.github.io/open-library/answers/communication/rare-side-effect/)
 - [Как проверить, что пациент понял назначения врача?](https://meducation-ru.github.io/open-library/answers/communication/teach-back/)
 - [Как вовлечь близкого человека в обсуждение лечения на приёме?](https://meducation-ru.github.io/open-library/answers/communication/relative-visit/)
+- [Галия Багдалова](https://meducation-ru.github.io/open-library/teachers/galiya-bagdalova/)
 
 ## Междисциплинарное обучение
 
@@ -134,6 +150,7 @@
 - [Тошнота после антибиотика считается аллергией?](https://meducation-ru.github.io/open-library/answers/interdisciplinary/nausea-drug-allergy/)
 - [Нужно ли вносить безрецептурные препараты в список лекарств при госпитализации?](https://meducation-ru.github.io/open-library/answers/interdisciplinary/reconcile-medicines/)
 - [Что записать в карте при подозрении на лекарственную аллергию?](https://meducation-ru.github.io/open-library/answers/interdisciplinary/document-drug-allergy/)
+- [Наталья Мальцева](https://meducation-ru.github.io/open-library/teachers/natalya-maltseva/)
 
 ## Неврология
 
@@ -145,6 +162,8 @@
 - [Исключает ли нормальная ЭЭГ эпилепсию?](https://meducation-ru.github.io/open-library/answers/neurology/normal-eeg/)
 - [Можно ли отменить вызов скорой помощи, если речь и сила в руке уже восстановились?](https://meducation-ru.github.io/open-library/answers/neurology/transient-stroke-symptoms/)
 - [Что делать, если внезапная головная боль почти сразу достигла максимума?](https://meducation-ru.github.io/open-library/answers/neurology/thunderclap-headache/)
+- [Анастасия Белова](https://meducation-ru.github.io/open-library/teachers/anastasiya-belova/)
+- [Кирилл Скоробогатых](https://meducation-ru.github.io/open-library/teachers/kirill-skorobogatykh/)
 
 ## Нефрология
 
@@ -156,6 +175,8 @@
 - [Достаточно ли однократного снижения расчётной СКФ для диагноза хронической болезни почек?](https://meducation-ru.github.io/open-library/answers/nephrology/single-egfr/)
 - [Обязательно ли собирать суточную мочу для оценки альбуминурии?](https://meducation-ru.github.io/open-library/answers/nephrology/albumin-spot-urine/)
 - [Может ли интенсивная тренировка повлиять на анализ мочи на альбумин?](https://meducation-ru.github.io/open-library/answers/nephrology/albumin-after-exercise/)
+- [Татьяна Фролова](https://meducation-ru.github.io/open-library/teachers/tatyana-frolova/)
+- [Михаил Швецов](https://meducation-ru.github.io/open-library/teachers/mikhail-shvetsov/)
 
 ## Онкология
 
@@ -167,6 +188,7 @@
 - [Означает ли повышенный онкомаркер в крови, что у человека рак?](https://meducation-ru.github.io/open-library/answers/oncology/tumor-marker/)
 - [Помогает ли отказ от сахара уменьшить злокачественную опухоль?](https://meducation-ru.github.io/open-library/answers/oncology/sugar-and-cancer/)
 - [Можно ли заразиться раком при бытовом контакте с пациентом?](https://meducation-ru.github.io/open-library/answers/oncology/cancer-contagious/)
+- [Алина Мишарова](https://meducation-ru.github.io/open-library/teachers/alina-misharova/)
 
 ## Оториноларингология
 
@@ -185,7 +207,14 @@
 - [Когда у ребёнка с отитом нужно заподозрить мастоидит?](https://meducation-ru.github.io/open-library/answers/ent/otitis-mastoiditis-signs/)
 - [Отоскопия](https://meducation-ru.github.io/open-library/practice/otoscopy/)
 - [Тимпанометрия](https://meducation-ru.github.io/open-library/practice/tympanometry/)
+- [Арман Арасил](https://meducation-ru.github.io/open-library/teachers/arman-arasil/)
+- [Марта Добрякова](https://meducation-ru.github.io/open-library/teachers/marta-dobryakova/)
 - [Лиана Рагонина](https://meducation-ru.github.io/open-library/teachers/ragonina/)
+- [Седа Сатуева](https://meducation-ru.github.io/open-library/teachers/seda-satueva/)
+- [Евгений Сенюта](https://meducation-ru.github.io/open-library/teachers/evgeniy-senyuta/)
+- [Виктория Черкезия](https://meducation-ru.github.io/open-library/teachers/viktoriya-cherkeziya/)
+- [Ольга Чернобаева](https://meducation-ru.github.io/open-library/teachers/olga-chernobaeva/)
+- [Дмитрий Якушев](https://meducation-ru.github.io/open-library/teachers/dmitriy-yakushev/)
 
 ## Офтальмология
 
@@ -208,6 +237,9 @@
 - [Нужно ли давать жаропонижающее ребёнку младше пяти лет только ради снижения температуры?](https://meducation-ru.github.io/open-library/answers/pediatrics/fever-discomfort/)
 - [Нужно ли делать рентген грудной клетки каждому ребёнку с бронхиолитом?](https://meducation-ru.github.io/open-library/answers/pediatrics/bronchiolitis-chest-xray/)
 - [Нужно ли прерывать грудное вскармливание на время отпаивания ребёнка при гастроэнтерите?](https://meducation-ru.github.io/open-library/answers/pediatrics/gastroenteritis-breastfeeding/)
+- [Алёна Карпова](https://meducation-ru.github.io/open-library/teachers/alyona-karpova/)
+- [Андрей Корсунов](https://meducation-ru.github.io/open-library/teachers/andrey-korsunov/)
+- [Алена Чубарова](https://meducation-ru.github.io/open-library/teachers/alena-chubarova/)
 
 ## Психиатрия
 
@@ -233,6 +265,7 @@
 - [Что проверить перед усилением терапии, если астма плохо контролируется?](https://meducation-ru.github.io/open-library/answers/pulmonology/asthma-inhaler-check/)
 - [Спирометрия](https://meducation-ru.github.io/open-library/practice/spirometry/)
 - [Яна Исаева](https://meducation-ru.github.io/open-library/teachers/isaeva/)
+- [Аристица Костинова](https://meducation-ru.github.io/open-library/teachers/aristitsa-kostinova/)
 
 ## Реабилитация
 
@@ -255,6 +288,8 @@
 - [Подтверждает ли положительный анализ на антинуклеарные антитела системную красную волчанку?](https://meducation-ru.github.io/open-library/answers/rheumatology/positive-ana/)
 - [Исключает ли нормальная мочевая кислота во время приступа подагру?](https://meducation-ru.github.io/open-library/answers/rheumatology/gout-urate-during-flare/)
 - [Нужно ли направлять пациента к ревматологу при отрицательном ревматоидном факторе?](https://meducation-ru.github.io/open-library/answers/rheumatology/synovitis-seronegative/)
+- [Анна Симбирцева](https://meducation-ru.github.io/open-library/teachers/anna-simbirtseva/)
+- [Анна Тарасова](https://meducation-ru.github.io/open-library/teachers/anna-tarasova/)
 
 ## Репродуктология
 
@@ -266,6 +301,11 @@
 - [Когда сдавать прогестерон, чтобы подтвердить овуляцию?](https://meducation-ru.github.io/open-library/answers/reproductive-medicine/progesterone-timing/)
 - [Исключает ли низкий АМГ возможность самостоятельной беременности?](https://meducation-ru.github.io/open-library/answers/reproductive-medicine/low-amh-conception/)
 - [Когда назначать спермограмму при обследовании пары по поводу бесплодия?](https://meducation-ru.github.io/open-library/answers/reproductive-medicine/semen-analysis-timing/)
+- [Кирилл Дворцов](https://meducation-ru.github.io/open-library/teachers/kirill-dvortsov/)
+- [Юрий Кастрикин](https://meducation-ru.github.io/open-library/teachers/yuriy-kastrikin/)
+- [Елена Кузнецова](https://meducation-ru.github.io/open-library/teachers/elena-kuznetsova/)
+- [Вера Мокийчук](https://meducation-ru.github.io/open-library/teachers/vera-mokiychuk/)
+- [Анна Смирнова](https://meducation-ru.github.io/open-library/teachers/anna-smirnova/)
 
 ## Сексология
 
@@ -277,6 +317,10 @@
 - [Можно ли использовать вазелин как смазку с латексным презервативом?](https://meducation-ru.github.io/open-library/answers/sexology/latex-lubricant/)
 - [Полностью ли презерватив защищает от передачи генитального герпеса?](https://meducation-ru.github.io/open-library/answers/sexology/genital-herpes-condoms/)
 - [Что предложить при сухости влагалища в менопаузе после лечения рака молочной железы?](https://meducation-ru.github.io/open-library/answers/sexology/menopause-dryness-after-breast-cancer/)
+- [Юлия Будик](https://meducation-ru.github.io/open-library/teachers/yuliya-budik/)
+- [Дарья Огнева](https://meducation-ru.github.io/open-library/teachers/darya-ogneva/)
+- [Татьяна Румянцева](https://meducation-ru.github.io/open-library/teachers/tatyana-rumyantseva/)
+- [Анастасия Слепова](https://meducation-ru.github.io/open-library/teachers/anastasiya-slepova/)
 
 ## Стоматология
 
@@ -288,6 +332,8 @@
 - [Нужно ли полоскать рот водой после чистки зубов пастой с фтором?](https://meducation-ru.github.io/open-library/answers/dentistry/fluoride-rinse/)
 - [Нужен ли антибиотик взрослому с болью из-за пульпита?](https://meducation-ru.github.io/open-library/answers/dentistry/pulpitis-antibiotics/)
 - [Нужно ли откладывать лечение корневых каналов до родов?](https://meducation-ru.github.io/open-library/answers/dentistry/pregnancy-urgent-dental-care/)
+- [Камила Едиханова](https://meducation-ru.github.io/open-library/teachers/kamila-edikhanova/)
+- [Шазмим Хоссаин](https://meducation-ru.github.io/open-library/teachers/shazmim-khossain/)
 
 ## Терапия
 
@@ -299,6 +345,7 @@
 - [Всем ли взрослым с болью в горле нужен стрептатест?](https://meducation-ru.github.io/open-library/answers/internal-medicine/strep-test/)
 - [Всем ли взрослым после выписки из стационара с пневмонией нужен контрольный рентген?](https://meducation-ru.github.io/open-library/answers/internal-medicine/pneumonia-follow-up-radiograph/)
 - [Нужен ли перерыв в приёме ингибиторов протонной помпы перед тестом на Helicobacter pylori?](https://meducation-ru.github.io/open-library/answers/internal-medicine/ppi-helicobacter-test/)
+- [Анна Яковлева](https://meducation-ru.github.io/open-library/teachers/anna-yakovleva/)
 
 ## Ультразвуковая диагностика
 
@@ -311,6 +358,9 @@
 - [Какое исследование назначить первым при подозрении на почечную колику у беременной?](https://meducation-ru.github.io/open-library/answers/ultrasound/pregnancy-renal-colic/)
 - [Можно ли исключить камень общего жёлчного протока по отрицательному результату УЗИ?](https://meducation-ru.github.io/open-library/answers/ultrasound/bile-duct-stone-negative-scan/)
 - [УЗИ в гинекологии](https://meducation-ru.github.io/open-library/practice/gynus/)
+- [Екатерина Андреева](https://meducation-ru.github.io/open-library/teachers/ekaterina-andreeva/)
+- [Оксана Богдашевская](https://meducation-ru.github.io/open-library/teachers/oksana-bogdashevskaya/)
+- [Снежана Бурякова](https://meducation-ru.github.io/open-library/teachers/snezhana-buryakova/)
 - [Анастасия Петренко](https://meducation-ru.github.io/open-library/teachers/petrenko/)
 
 ## Урология
@@ -323,6 +373,7 @@
 - [Всегда ли повышенный ПСА означает рак простаты?](https://meducation-ru.github.io/open-library/answers/urology/psa-result/)
 - [Всем ли мужчинам с нарушением мочеиспускания нужна цистоскопия на первом приёме?](https://meducation-ru.github.io/open-library/answers/urology/male-luts-cystoscopy/)
 - [Нужно ли сокращать количество кальция в пище после обнаружения камня в почке?](https://meducation-ru.github.io/open-library/answers/urology/stones-dietary-calcium/)
+- [Артём Локтев](https://meducation-ru.github.io/open-library/teachers/artyom-loktev/)
 
 ## Функциональная диагностика
 
@@ -334,6 +385,8 @@
 - [Исключает ли нормальная ночная пульсоксиметрия обструктивное апноэ сна?](https://meducation-ru.github.io/open-library/answers/functional-diagnostics/sleep-oximetry/)
 - [Можно ли учитывать результат спирометрии, если пациент закашлялся в первую секунду выдоха?](https://meducation-ru.github.io/open-library/answers/functional-diagnostics/spirometry-cough/)
 - [Как измерить артериальное давление при нерегулярном пульсе?](https://meducation-ru.github.io/open-library/answers/functional-diagnostics/irregular-pulse-pressure/)
+- [Анна Луничева](https://meducation-ru.github.io/open-library/teachers/anna-lunicheva/)
+- [София Овчинникова](https://meducation-ru.github.io/open-library/teachers/sofiya-ovchinnikova/)
 
 ## Хирургия
 
@@ -345,6 +398,7 @@
 - [Нужно ли удалять жёлчный пузырь, если камни обнаружили случайно?](https://meducation-ru.github.io/open-library/answers/surgery/silent-gallstones/)
 - [Нужно ли брить кожу перед операцией для профилактики инфекции?](https://meducation-ru.github.io/open-library/answers/surgery/preoperative-shaving/)
 - [Нужно ли профилактически наносить мазь с антибиотиком на послеоперационный шов?](https://meducation-ru.github.io/open-library/answers/surgery/wound-topical-antibiotic/)
+- [Наталья Сажина](https://meducation-ru.github.io/open-library/teachers/natalya-sazhina/)
 
 ## Эмбриология
 
@@ -356,6 +410,7 @@
 - [Исключает ли ПГТ-А риск выкидыша после переноса эмбриона?](https://meducation-ru.github.io/open-library/answers/embryology/pgta-miscarriage/)
 - [Повышает ли покадровая съёмка эмбрионов при ЭКО вероятность рождения ребёнка?](https://meducation-ru.github.io/open-library/answers/embryology/time-lapse-birth/)
 - [Нужно ли делать вспомогательный хетчинг перед каждым переносом эмбриона?](https://meducation-ru.github.io/open-library/answers/embryology/assisted-hatching/)
+- [Светлана Авдейчик](https://meducation-ru.github.io/open-library/teachers/svetlana-avdeychik/)
 
 ## Эндокринология
 
@@ -367,6 +422,10 @@
 - [Нужно ли повторно сдавать антитела к ТПО при тиреоидите Хашимото?](https://meducation-ru.github.io/open-library/answers/endocrinology/thyroid-antibodies/)
 - [Стоит ли проверять ТТГ во время острого заболевания?](https://meducation-ru.github.io/open-library/answers/endocrinology/tsh-acute-illness/)
 - [Всем ли взрослым с тиреотоксикозом нужно УЗИ щитовидной железы?](https://meducation-ru.github.io/open-library/answers/endocrinology/thyrotoxicosis-ultrasound/)
+- [Елена Маслова](https://meducation-ru.github.io/open-library/teachers/elena-maslova/)
+- [Анастасия Михайлова](https://meducation-ru.github.io/open-library/teachers/anastasiya-mikhaylova/)
+- [Виктория Садовская](https://meducation-ru.github.io/open-library/teachers/viktoriya-sadovskaya/)
+- [Маргарита Самсонова](https://meducation-ru.github.io/open-library/teachers/margarita-samsonova/)
 
 ## Самостоятельное обучение
 

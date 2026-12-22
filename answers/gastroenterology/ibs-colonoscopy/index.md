@@ -22,9 +22,9 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Юлия Хабарова** · [Синдром раздраженного кишечника. Диагностика](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
+- **[Юлия Хабарова](https://meducation-ru.github.io/open-library/teachers/yuliya-khabarova/)** · [Синдром раздраженного кишечника. Диагностика](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
 
-- **Елена Семенова, Юлия Хабарова** · [Римские критерии V. Изучаем, разбираем, применяем. Часть 2](https://www.mymeducation.ru/roman-criteria-v-2-part)
+- **[Елена Семенова](https://meducation-ru.github.io/open-library/teachers/elena-semenova/) , [Юлия Хабарова](https://meducation-ru.github.io/open-library/teachers/yuliya-khabarova/)** · [Римские критерии V. Изучаем, разбираем, применяем. Часть 2](https://www.mymeducation.ru/roman-criteria-v-2-part)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

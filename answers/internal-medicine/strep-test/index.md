@@ -22,7 +22,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Анна Яковлева** · [Боль в горле: что важно не упустить на приёме](https://www.mymeducation.ru/evident2025)
+- **[Анна Яковлева](https://meducation-ru.github.io/open-library/teachers/anna-yakovleva/)** · [Боль в горле: что важно не упустить на приёме](https://www.mymeducation.ru/evident2025)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

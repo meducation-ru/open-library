@@ -24,9 +24,9 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Яна Исаева** · [Расшифровка спирометрии](https://www.mymeducation.ru/kursy-dlya-vrachey/pulmonologiya/spirometriya)
+- **[Яна Исаева](https://meducation-ru.github.io/open-library/teachers/isaeva/)** · [Расшифровка спирометрии](https://www.mymeducation.ru/kursy-dlya-vrachey/pulmonologiya/spirometriya)
 
-- **Яна Исаева** · [Техника проведения спирометрии](https://www.mymeducation.ru/kursy-dlya-vrachey/pulmonologiya/spirometriya)
+- **[Яна Исаева](https://meducation-ru.github.io/open-library/teachers/isaeva/)** · [Техника проведения спирометрии](https://www.mymeducation.ru/kursy-dlya-vrachey/pulmonologiya/spirometriya)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

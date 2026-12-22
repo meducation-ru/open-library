@@ -18,7 +18,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Артём Локтев** · [Бактериальный цистит](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/seksualnoe-zdorovye)
+- **[Артём Локтев](https://meducation-ru.github.io/open-library/teachers/artyom-loktev/)** · [Бактериальный цистит](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/seksualnoe-zdorovye)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 

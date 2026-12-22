@@ -22,7 +22,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Виктория Черкезия** · [«Успеть за 72 часа» – внезапная сенсоневральная тугоухость у детей и взрослых](https://www.mymeducation.ru/evident2026)
+- **[Виктория Черкезия](https://meducation-ru.github.io/open-library/teachers/viktoriya-cherkeziya/)** · [«Успеть за 72 часа» – внезапная сенсоневральная тугоухость у детей и взрослых](https://www.mymeducation.ru/evident2026)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 

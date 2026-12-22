@@ -22,7 +22,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Анастасия Михайлова** · [Тиреотоксикоз](https://www.mymeducation.ru/kursy-dlya-vrachey/endokrinologiya/shchitovidnaya-zheleza)
+- **[Анастасия Михайлова](https://meducation-ru.github.io/open-library/teachers/anastasiya-mikhaylova/)** · [Тиреотоксикоз](https://www.mymeducation.ru/kursy-dlya-vrachey/endokrinologiya/shchitovidnaya-zheleza)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

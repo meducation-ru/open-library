@@ -44,7 +44,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Татьяна Денисова** · [Level up стройности: от причин набора веса к снижению и стойким привычкам](https://www.mymeducation.ru/level-up-stroynosti)
+- **[Татьяна Денисова](https://meducation-ru.github.io/open-library/teachers/tatyana-denisova/)** · [Level up стройности: от причин набора веса к снижению и стойким привычкам](https://www.mymeducation.ru/level-up-stroynosti)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

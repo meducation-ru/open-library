@@ -22,7 +22,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Аристица Костинова** · [Бронхиальная астма у взрослых](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
+- **[Аристица Костинова](https://meducation-ru.github.io/open-library/teachers/aristitsa-kostinova/)** · [Бронхиальная астма у взрослых](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

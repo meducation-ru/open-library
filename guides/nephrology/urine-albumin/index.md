@@ -44,7 +44,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Михаил Швецов** · [Протеинурия: патогенез, дифференциальная диагностика](https://www.mymeducation.ru/conf-nephrology)
+- **[Михаил Швецов](https://meducation-ru.github.io/open-library/teachers/mikhail-shvetsov/)** · [Протеинурия: патогенез, дифференциальная диагностика](https://www.mymeducation.ru/conf-nephrology)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

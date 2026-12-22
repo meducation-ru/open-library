@@ -40,7 +40,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Евгений Илюхин** · [Тромбофилии](https://www.mymeducation.ru/hemostasis)
+- **[Евгений Илюхин](https://meducation-ru.github.io/open-library/teachers/evgeniy-ilyukhin/)** · [Тромбофилии](https://www.mymeducation.ru/hemostasis)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 

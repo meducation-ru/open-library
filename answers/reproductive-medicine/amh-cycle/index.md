@@ -24,7 +24,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Кирилл Дворцов** · [Сниженный овариальный резерв – приговор?](https://www.mymeducation.ru/repro-best-time)
+- **[Кирилл Дворцов](https://meducation-ru.github.io/open-library/teachers/kirill-dvortsov/)** · [Сниженный овариальный резерв – приговор?](https://www.mymeducation.ru/repro-best-time)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

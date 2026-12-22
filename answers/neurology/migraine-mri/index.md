@@ -30,7 +30,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Анастасия Белова** · [Мигрень – междисциплинарный подход. Взгляд гинеколога](https://www.mymeducation.ru/extra)
+- **[Анастасия Белова](https://meducation-ru.github.io/open-library/teachers/anastasiya-belova/)** · [Мигрень – междисциплинарный подход. Взгляд гинеколога](https://www.mymeducation.ru/extra)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

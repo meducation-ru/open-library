@@ -22,7 +22,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Татьяна Фролова** · [Питание при ХБП С4-5 и СД2](https://www.mymeducation.ru/conf-nephrology)
+- **[Татьяна Фролова](https://meducation-ru.github.io/open-library/teachers/tatyana-frolova/)** · [Питание при ХБП С4-5 и СД2](https://www.mymeducation.ru/conf-nephrology)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

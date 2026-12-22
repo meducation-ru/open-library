@@ -22,9 +22,9 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Оксана Богдашевская** · [ГУМС – из пустыни в оазис](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/menopauza-i-perimenopauza)
+- **[Оксана Богдашевская](https://meducation-ru.github.io/open-library/teachers/oksana-bogdashevskaya/)** · [ГУМС – из пустыни в оазис](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/menopauza-i-perimenopauza)
 
-- **Юлия Будик** · [МГТ и рак молочной железы: онкологические риски, стратегии профилактики и тактика у женщин с РМЖ в анамнезе](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/menopauza-i-perimenopauza)
+- **[Юлия Будик](https://meducation-ru.github.io/open-library/teachers/yuliya-budik/)** · [МГТ и рак молочной железы: онкологические риски, стратегии профилактики и тактика у женщин с РМЖ в анамнезе](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/menopauza-i-perimenopauza)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

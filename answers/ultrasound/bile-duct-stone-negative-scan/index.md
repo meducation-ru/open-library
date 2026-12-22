@@ -28,7 +28,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Наталья Сажина** · [Желчекаменная болезнь](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
+- **[Наталья Сажина](https://meducation-ru.github.io/open-library/teachers/natalya-sazhina/)** · [Желчекаменная болезнь](https://www.mymeducation.ru/kursy-dlya-vrachey/gastroenterologiya/gastroenterologiya-dlya-svoih)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

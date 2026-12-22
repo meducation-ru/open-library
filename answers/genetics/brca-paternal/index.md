@@ -22,7 +22,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Иван Луев** · [Здоровье молочной железы](https://www.mymeducation.ru/mammologicheskij-intensiv)
+- **[Иван Луев](https://meducation-ru.github.io/open-library/teachers/ivan-luev/)** · [Здоровье молочной железы](https://www.mymeducation.ru/mammologicheskij-intensiv)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

@@ -22,7 +22,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Елена Семенова** · [Рекомендации по целиакии](https://www.mymeducation.ru/eliac-disease)
+- **[Елена Семенова](https://meducation-ru.github.io/open-library/teachers/elena-semenova/)** · [Рекомендации по целиакии](https://www.mymeducation.ru/eliac-disease)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

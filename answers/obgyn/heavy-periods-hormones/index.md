@@ -20,9 +20,9 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Дианна Геворгян** · [Аномальное маточное кровотечение](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)
+- **[Дианна Геворгян](https://meducation-ru.github.io/open-library/teachers/dianna-gevorgyan/)** · [Аномальное маточное кровотечение](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)
 
-- **Оксана Богдашевская** · [Аномальные маточные кровотечения](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)
+- **[Оксана Богдашевская](https://meducation-ru.github.io/open-library/teachers/oksana-bogdashevskaya/)** · [Аномальные маточные кровотечения](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 

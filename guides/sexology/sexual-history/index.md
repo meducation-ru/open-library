@@ -43,7 +43,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Дарья Огнева** · [Консультирование пациенток с проблемами в сексуальной сфере](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/seksualnoe-zdorovye)
+- **[Дарья Огнева](https://meducation-ru.github.io/open-library/teachers/darya-ogneva/)** · [Консультирование пациенток с проблемами в сексуальной сфере](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/seksualnoe-zdorovye)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

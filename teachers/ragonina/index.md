@@ -14,7 +14,7 @@
 
 [Решить задания по теме «Тимпанометрия»](https://meducation-ru.github.io/open-library/practice/tympanometry/) · [Памятка по теме](https://meducation-ru.github.io/open-library/guides/ent/speech-in-noise/)
 
-Сведения о преподавателе взяты из программ Медюкейшн. Приведённые задания подобраны редакцией. Статус проверки указан в самом тренажёре.
+Приведённые задания подобраны редакцией. Статус проверки указан в самом тренажёре.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/teachers/ragonina.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/teachers/ragonina.md)
 

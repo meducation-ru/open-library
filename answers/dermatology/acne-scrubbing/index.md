@@ -22,7 +22,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Мария Журавлёва** · [Акне. Диагностика. Возможности местной и системной терапии](https://www.mymeducation.ru/kursy-dlya-vrachey/pediatriya/kak-lechit-podrostkov)
+- **[Мария Журавлёва](https://meducation-ru.github.io/open-library/teachers/mariya-zhuravlyova/)** · [Акне. Диагностика. Возможности местной и системной терапии](https://www.mymeducation.ru/kursy-dlya-vrachey/pediatriya/kak-lechit-podrostkov)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

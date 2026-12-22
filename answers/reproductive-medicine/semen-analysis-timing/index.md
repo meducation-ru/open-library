@@ -22,7 +22,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Юрий Кастрикин** · [Анализ спермограммы в соответствии с руководством ВОЗ](https://www.mymeducation.ru/andro-old)
+- **[Юрий Кастрикин](https://meducation-ru.github.io/open-library/teachers/yuriy-kastrikin/)** · [Анализ спермограммы в соответствии с руководством ВОЗ](https://www.mymeducation.ru/andro-old)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

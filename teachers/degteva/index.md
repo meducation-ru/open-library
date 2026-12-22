@@ -16,7 +16,7 @@
 
 [Решить задания по теме «Гинекологическая эндокринология»](https://meducation-ru.github.io/open-library/practice/gynendo/) · [Памятка по теме](https://meducation-ru.github.io/open-library/answers/reproductive-medicine/low-amh-conception/)
 
-Сведения о преподавателе взяты из программ Медюкейшн. Приведённые задания подобраны редакцией. Статус проверки указан в самом тренажёре.
+Приведённые задания подобраны редакцией. Статус проверки указан в самом тренажёре.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/teachers/degteva.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/teachers/degteva.md)
 

@@ -22,7 +22,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Вера Воронина** · [Псориаз, о котором не принято говорить](https://www.mymeducation.ru/kursy-dlya-vrachey/dermatologiya/psoriaz)
+- **[Вера Воронина](https://meducation-ru.github.io/open-library/teachers/vera-voronina/)** · [Псориаз, о котором не принято говорить](https://www.mymeducation.ru/kursy-dlya-vrachey/dermatologiya/psoriaz)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

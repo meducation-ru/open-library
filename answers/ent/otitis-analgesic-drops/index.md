@@ -40,7 +40,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Дмитрий Якушев** · [Острый средний отит](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/otiatriya)
+- **[Дмитрий Якушев](https://meducation-ru.github.io/open-library/teachers/dmitriy-yakushev/)** · [Острый средний отит](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/otiatriya)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

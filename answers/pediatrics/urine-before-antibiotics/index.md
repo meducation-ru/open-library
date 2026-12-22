@@ -20,7 +20,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Алёна Карпова** · [ИМВП у детей, особенности сбора анализа мочи у детей](https://www.mymeducation.ru/conf-nephrology)
+- **[Алёна Карпова](https://meducation-ru.github.io/open-library/teachers/alyona-karpova/)** · [ИМВП у детей, особенности сбора анализа мочи у детей](https://www.mymeducation.ru/conf-nephrology)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 

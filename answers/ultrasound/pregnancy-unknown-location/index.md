@@ -18,9 +18,9 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Оксана Богдашевская** · [Два берега одной проблемы: российские и международные рекомендации по ведению эктопической беременности](https://www.mymeducation.ru/ectopic-pregnancy)
+- **[Оксана Богдашевская](https://meducation-ru.github.io/open-library/teachers/oksana-bogdashevskaya/)** · [Два берега одной проблемы: российские и международные рекомендации по ведению эктопической беременности](https://www.mymeducation.ru/ectopic-pregnancy)
 
-- **Екатерина Андреева** · [Эктопическая беременность: где искать и когда можно сказать «нашёл». Ультразвуковая анатомия, алгоритм поиска и диагностическая уверенность](https://www.mymeducation.ru/ectopic-pregnancy)
+- **[Екатерина Андреева](https://meducation-ru.github.io/open-library/teachers/ekaterina-andreeva/)** · [Эктопическая беременность: где искать и когда можно сказать «нашёл». Ультразвуковая анатомия, алгоритм поиска и диагностическая уверенность](https://www.mymeducation.ru/ectopic-pregnancy)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 

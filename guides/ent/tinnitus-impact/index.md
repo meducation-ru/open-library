@@ -44,7 +44,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Ольга Чернобаева** · [Ушной шум: алгоритмы диагностики и тактики ведения в рамках амбулаторного приема](https://www.mymeducation.ru/ear-noise)
+- **[Ольга Чернобаева](https://meducation-ru.github.io/open-library/teachers/olga-chernobaeva/)** · [Ушной шум: алгоритмы диагностики и тактики ведения в рамках амбулаторного приема](https://www.mymeducation.ru/ear-noise)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

@@ -32,9 +32,9 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Арман Арасил** · [Ухо: отоскопия и эндоскопия среднего уха](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/endoskopiya)
+- **[Арман Арасил](https://meducation-ru.github.io/open-library/teachers/arman-arasil/)** · [Ухо: отоскопия и эндоскопия среднего уха](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/endoskopiya)
 
-- **Дмитрий Якушев** · [Что такое отоскоп и как им пользоваться](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/otiatriya)
+- **[Дмитрий Якушев](https://meducation-ru.github.io/open-library/teachers/dmitriy-yakushev/)** · [Что такое отоскоп и как им пользоваться](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/otiatriya)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

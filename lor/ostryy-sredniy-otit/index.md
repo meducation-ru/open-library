@@ -58,7 +58,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Дмитрий Якушев, Евгений Сенюта** · [Антибиотики при отите: назначать нельзя выжидать](https://www.mymeducation.ru/antibiotiki)
+- **[Дмитрий Якушев](https://meducation-ru.github.io/open-library/teachers/dmitriy-yakushev/) , [Евгений Сенюта](https://meducation-ru.github.io/open-library/teachers/evgeniy-senyuta/)** · [Антибиотики при отите: назначать нельзя выжидать](https://www.mymeducation.ru/antibiotiki)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

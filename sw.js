@@ -2,7 +2,7 @@
 // Dedicated to the project path. Other sites on the same GitHub Pages origin are out of scope.
 const scope = self.registration.scope;
 const shellPrefix = 'meducation.library.shell.';
-const version = shellPrefix+'cfff6b1517f874bf';
+const version = shellPrefix+'e0104f135e3b865b';
 const copies = 'meducation.library.copy.';
 const shell=['','practice/','library.js','library.css','practice.js','participate.js','acquisition.js','measurement.js','practice.css','personal.js',
              'logo.svg','icon.svg','app.webmanifest','icon-192.png','icon-512.png','search.json','directory.json'];

@@ -46,7 +46,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Мария Журавлёва** · [Как описывать сыпь](https://www.mymeducation.ru/kursy-dlya-vrachey/pediatriya/neochevidnaya-pediatriya)
+- **[Мария Журавлёва](https://meducation-ru.github.io/open-library/teachers/mariya-zhuravlyova/)** · [Как описывать сыпь](https://www.mymeducation.ru/kursy-dlya-vrachey/pediatriya/neochevidnaya-pediatriya)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

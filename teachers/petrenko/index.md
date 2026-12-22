@@ -8,13 +8,21 @@
 
 - [Вебинар «Не просто киста» об УЗИ образований яичников](https://www.mymeducation.ru/ne-prosto-kista)
 
+- [Не просто киста: от ультразвуковой диагностики к тактике ведения образований яичников](https://www.mymeducation.ru/ne-prosto-kista)
+
+## Памятки по теме занятий
+
+- [Означает ли повышенный онкомаркер в крови, что у человека рак?](https://meducation-ru.github.io/open-library/answers/oncology/tumor-marker/)
+
+Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
+
 ## Для самостоятельной работы
 
 На эхограмме найдите ориентиры, по которым можно сопоставить разные срезы. Сверьте свои наблюдения с подписью к изображению.
 
 [Решить задания по теме «УЗИ в гинекологии»](https://meducation-ru.github.io/open-library/practice/gynus/) · [Памятка по теме](https://meducation-ru.github.io/open-library/guides/ultrasound/prior-exams/)
 
-Сведения о преподавателе взяты из программ Медюкейшн. Приведённые задания подобраны редакцией. Статус проверки указан в самом тренажёре.
+Приведённые задания подобраны редакцией. Статус проверки указан в самом тренажёре.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/teachers/petrenko.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/teachers/petrenko.md)
 

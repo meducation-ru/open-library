@@ -1,0 +1,21 @@
+# Шазмим Хоссаин
+
+[Медюкейшн · Оригинал](https://meducation-ru.github.io/open-library/teachers/shazmim-khossain/)
+
+Шазмим Хоссаин, стоматолог-хирург. [Профиль на сайте клиники](https://fomin-clinic.ru/doctors/khossain-shazmim-dzhakhan/)
+
+## Занятия и программы
+
+- [Неотложная помощь: острая боль, удаление зубов и антибиотикотерапия](https://www.mymeducation.ru/dentistry-for-pregnant)
+
+## Памятки по теме занятий
+
+- [Нужно ли откладывать лечение корневых каналов до родов?](https://meducation-ru.github.io/open-library/answers/dentistry/pregnancy-urgent-dental-care/)
+
+Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
+
+[Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/teachers/shazmim-khossain.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/teachers/shazmim-khossain.md)
+
+**Как сослаться на материал**
+
+Медюкейшн. Шазмим Хоссаин https://meducation-ru.github.io/open-library/teachers/shazmim-khossain/

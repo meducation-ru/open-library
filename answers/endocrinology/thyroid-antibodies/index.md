@@ -24,7 +24,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Елена Маслова** · [Тиреоидиты](https://www.mymeducation.ru/kursy-dlya-vrachey/endokrinologiya/shchitovidnaya-zheleza)
+- **[Елена Маслова](https://meducation-ru.github.io/open-library/teachers/elena-maslova/)** · [Тиреоидиты](https://www.mymeducation.ru/kursy-dlya-vrachey/endokrinologiya/shchitovidnaya-zheleza)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

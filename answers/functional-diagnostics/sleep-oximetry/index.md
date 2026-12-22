@@ -22,9 +22,9 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **София Овчинникова** · [СОАС – базовый минимум и роскошный максимум](https://www.mymeducation.ru/evident2026)
+- **[София Овчинникова](https://meducation-ru.github.io/open-library/teachers/sofiya-ovchinnikova/)** · [СОАС – базовый минимум и роскошный максимум](https://www.mymeducation.ru/evident2026)
 
-- **Анна Луничева** · [Выбор метода диагностики СОАС по типу пациента](https://www.mymeducation.ru/konferencia-evident2026)
+- **[Анна Луничева](https://meducation-ru.github.io/open-library/teachers/anna-lunicheva/)** · [Выбор метода диагностики СОАС по типу пациента](https://www.mymeducation.ru/konferencia-evident2026)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

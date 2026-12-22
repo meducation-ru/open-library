@@ -22,7 +22,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Полина Шадрова** · [Бактериальный вагиноз](https://www.mymeducation.ru/bacterial-vaginosis)
+- **[Полина Шадрова](https://meducation-ru.github.io/open-library/teachers/polina-shadrova/)** · [Бактериальный вагиноз](https://www.mymeducation.ru/bacterial-vaginosis)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

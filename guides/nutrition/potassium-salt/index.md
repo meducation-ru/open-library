@@ -38,6 +38,10 @@
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **[Анастасия Михайлова](https://meducation-ru.github.io/open-library/teachers/anastasiya-mikhaylova/)** · [Питание при артериальной гипертензии и дислипидемиях](https://www.mymeducation.ru/kursy-dlya-vrachey/dietologiya/dokazatelnaya-dietologiya)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/nutrition/potassium-salt.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/nutrition/potassium-salt.md)

@@ -22,9 +22,9 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Шазмим Хоссаин** · [Неотложная помощь: острая боль, удаление зубов и антибиотикотерапия](https://www.mymeducation.ru/dentistry-for-pregnant)
+- **[Шазмим Хоссаин](https://meducation-ru.github.io/open-library/teachers/shazmim-khossain/)** · [Неотложная помощь: острая боль, удаление зубов и антибиотикотерапия](https://www.mymeducation.ru/dentistry-for-pregnant)
 
-- **Камила Едиханова** · [Тактика лечения беременных на терапевтическом приеме](https://www.mymeducation.ru/dentistry-for-pregnant)
+- **[Камила Едиханова](https://meducation-ru.github.io/open-library/teachers/kamila-edikhanova/)** · [Тактика лечения беременных на терапевтическом приеме](https://www.mymeducation.ru/dentistry-for-pregnant)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

@@ -44,7 +44,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Анна Смирнова** · [Причины и диагностика бесплодия](https://www.mymeducation.ru/kursy-dlya-vrachey/reproduktologiya/besplodie)
+- **[Анна Смирнова](https://meducation-ru.github.io/open-library/teachers/anna-smirnova/)** · [Причины и диагностика бесплодия](https://www.mymeducation.ru/kursy-dlya-vrachey/reproduktologiya/besplodie)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

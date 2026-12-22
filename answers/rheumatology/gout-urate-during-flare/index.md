@@ -24,6 +24,10 @@
 
 - [Нужно ли направлять пациента к ревматологу при отрицательном ревматоидном факторе?](https://meducation-ru.github.io/open-library/answers/rheumatology/synovitis-seronegative/)
 
+## Кто читал лекции по теме в Медюкейшн
+
+- **[Анна Тарасова](https://meducation-ru.github.io/open-library/teachers/anna-tarasova/)** · [Подагра. Конференция «Гиперурикемия: мультидисциплинарный взгляд на проблему»](https://t.me/mymeducation/1101)
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/rheumatology/gout-urate-during-flare.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/rheumatology/gout-urate-during-flare.md)

@@ -38,9 +38,9 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Татьяна Румянцева** · [ВПЧ: простые истины и новые горизонты](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/infekcii-v-ginekologii)
+- **[Татьяна Румянцева](https://meducation-ru.github.io/open-library/teachers/tatyana-rumyantseva/)** · [ВПЧ: простые истины и новые горизонты](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/infekcii-v-ginekologii)
 
-- **Анастасия Минаева** · [Новые тренды в диагностике и лечении ВПЧ-ассоциированных заболеваний](https://www.mymeducation.ru/trends-hpv)
+- **[Анастасия Минаева](https://meducation-ru.github.io/open-library/teachers/minaeva/)** · [Новые тренды в диагностике и лечении ВПЧ-ассоциированных заболеваний](https://www.mymeducation.ru/trends-hpv)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 

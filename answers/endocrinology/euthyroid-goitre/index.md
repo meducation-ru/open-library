@@ -20,7 +20,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Виктория Садовская** · [Узловой зоб](https://www.mymeducation.ru/kursy-dlya-vrachey/endokrinologiya/shchitovidnaya-zheleza)
+- **[Виктория Садовская](https://meducation-ru.github.io/open-library/teachers/viktoriya-sadovskaya/)** · [Узловой зоб](https://www.mymeducation.ru/kursy-dlya-vrachey/endokrinologiya/shchitovidnaya-zheleza)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 

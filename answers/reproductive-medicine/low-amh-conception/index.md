@@ -24,9 +24,9 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Елена Кузнецова** · [Современный взгляд на тактику ведения пациентов со сниженным овариальным резервом до 40 и старше 40 лет. Разборы клинических случаев](https://www.mymeducation.ru/ovarian-reserve)
+- **[Елена Кузнецова](https://meducation-ru.github.io/open-library/teachers/elena-kuznetsova/)** · [Современный взгляд на тактику ведения пациентов со сниженным овариальным резервом до 40 и старше 40 лет. Разборы клинических случаев](https://www.mymeducation.ru/ovarian-reserve)
 
-- **Кирилл Дворцов** · [Сниженный овариальный резерв – приговор?](https://www.mymeducation.ru/repro-best-time)
+- **[Кирилл Дворцов](https://meducation-ru.github.io/open-library/teachers/kirill-dvortsov/)** · [Сниженный овариальный резерв – приговор?](https://www.mymeducation.ru/repro-best-time)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

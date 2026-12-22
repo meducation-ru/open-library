@@ -49,7 +49,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Анастасия Минаева** · [Кольпоскопия: от техники до заключения](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/patologii-vulvy-i-sheyki-matki)
+- **[Анастасия Минаева](https://meducation-ru.github.io/open-library/teachers/minaeva/)** · [Кольпоскопия: от техники до заключения](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/patologii-vulvy-i-sheyki-matki)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 

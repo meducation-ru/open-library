@@ -39,7 +39,7 @@
 
 ## Кто читал лекции по теме в Медюкейшн
 
-- **Юлия Глоба** · [Офисная гистероскопия. Что? Где? Когда?](https://www.mymeducation.ru/office-hysteroscopy)
+- **[Юлия Глоба](https://meducation-ru.github.io/open-library/teachers/globa/)** · [Офисная гистероскопия. Что? Где? Когда?](https://www.mymeducation.ru/office-hysteroscopy)
 
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
