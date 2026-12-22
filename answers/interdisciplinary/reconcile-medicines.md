@@ -21,3 +21,7 @@
 - [Что записать в карте при подозрении на лекарственную аллергию?](document-drug-allergy.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/interdisciplinary/reconcile-medicines/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Елена Семенова, Юлия Хабарова** · [Римские критерии V. Изучаем, разбираем, применяем. Часть 2](https://www.mymeducation.ru/roman-criteria-v-2-part)

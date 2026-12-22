@@ -21,3 +21,7 @@
 
 - **Дианна Геворгян** · [Аномальное маточное кровотечение](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)
 - **Оксана Богдашевская** · [Аномальные маточные кровотечения](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)
+
+**Проверено врачами** · Дианна Геворгян, Оксана Богдашевская
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.

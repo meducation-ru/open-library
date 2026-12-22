@@ -36,3 +36,7 @@
 [Другие вопросы по специальностям](../../pairs/README.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/guides/rheumatology/exercise-knee-osteoarthritis/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Ильдар Валиуллин** · [Тренировочные перекусы](https://www.mymeducation.ru/workout-snacks)

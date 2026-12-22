@@ -26,3 +26,7 @@
 
 - **Оксана Богдашевская** · [ГУМС – из пустыни в оазис](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/menopauza-i-perimenopauza)
 - **Юлия Будик** · [МГТ и рак молочной железы: онкологические риски, стратегии профилактики и тактика у женщин с РМЖ в анамнезе](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/menopauza-i-perimenopauza)
+
+**Проверено врачами** · Оксана Богдашевская, Юлия Будик
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.

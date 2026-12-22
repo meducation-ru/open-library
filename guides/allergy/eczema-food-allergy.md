@@ -40,3 +40,7 @@
 
 - **Мария Журавлёва** · [Атопический дерматит](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
 - **Дарья Левина** · [Пищевая аллергия у детей. Часть 1](https://www.mymeducation.ru/kursy-dlya-vrachey/allergologiya/allergiya-immunitet)
+
+**Проверено врачами** · Мария Журавлёва, Дарья Левина
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.

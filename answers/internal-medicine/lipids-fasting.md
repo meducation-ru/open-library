@@ -37,3 +37,7 @@
 - [Нужен ли перерыв в приёме ингибиторов протонной помпы перед тестом на Helicobacter pylori?](ppi-helicobacter-test.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/internal-medicine/lipids-fasting/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Олеся Набокова** · [Оценка сердечно-сосудистого риска у пациентов с дислипидемией согласно обновленным клиническим рекомендациям 2023 г.](https://t.me/mymeducation/512)

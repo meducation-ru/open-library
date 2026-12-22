@@ -32,3 +32,7 @@
 
 - **Арман Арасил** · [Ухо: отоскопия и эндоскопия среднего уха](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/endoskopiya)
 - **Дмитрий Якушев** · [Что такое отоскоп и как им пользоваться](https://www.mymeducation.ru/kursy-dlya-vrachey/otorinolaringologiya/otiatriya)
+
+**Проверено врачами** · Арман Арасил, Дмитрий Якушев
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.

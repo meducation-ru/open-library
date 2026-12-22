@@ -26,3 +26,7 @@
 
 - **Яна Исаева** · [Расшифровка спирометрии](https://www.mymeducation.ru/kursy-dlya-vrachey/pulmonologiya/spirometriya)
 - **Яна Исаева** · [Техника проведения спирометрии](https://www.mymeducation.ru/kursy-dlya-vrachey/pulmonologiya/spirometriya)
+
+**Проверено врачом** · Яна Исаева
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.

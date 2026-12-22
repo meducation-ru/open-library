@@ -16,3 +16,7 @@
 [Другие вопросы по специальностям](../../pairs/README.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/internal-medicine/vitamin-b12-normal-cbc/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Татьяна Денисова, Ольга Симоненко** · [Эра Оземпика: рацион пациента при терапии агонистами ГПП-1. Профилактика саркопении и нутритивных дефицитов](https://www.mymeducation.ru/intensiv-dietologia)

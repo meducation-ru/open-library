@@ -25,3 +25,7 @@
 ## Смежное занятие Медюкейшн
 
 - **Дарья Фёдорова** · [Подход к пациенту с жалобами на кровоточивость](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/ginekologicheskaya-endokrinologiya)
+
+**Проверено врачом** · Дарья Фёдорова
+
+Редакция Медюкейшн подтверждает, что эта версия проверена без замечаний.

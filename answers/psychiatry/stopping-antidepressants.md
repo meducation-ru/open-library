@@ -21,3 +21,7 @@
 - [Зачем при жалобах на депрессию спрашивать о периодах подъёма настроения?](depression-elevated-mood.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/psychiatry/stopping-antidepressants/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Надежда Ильина** · [Пациентка завершила курс лечения или не посещает психиатра: алгоритмы действий. Курс «Психиатрический светофор в практике гинеколога»](https://www.mymeducation.ru/psychiatric-fraffic-lights-disabled)

@@ -25,3 +25,7 @@
 - [Можно ли поставить диагноз СДВГ по результату опросника?](adhd-screening.md)
 
 [Читать на сайте библиотеки](https://meducation-ru.github.io/open-library/answers/psychiatry/depression-elevated-mood/) · [Как подготовлен материал](../../editorial.md)
+
+## Смежное занятие Медюкейшн
+
+- **Надежда Ильина** · [«Красный свет»: границы компетенций. Курс «Психиатрический светофор в практике гинеколога»](https://www.mymeducation.ru/psychiatric-fraffic-lights-disabled)
