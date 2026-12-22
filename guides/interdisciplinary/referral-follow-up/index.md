@@ -42,6 +42,12 @@
 
 - [Как передать коллеге клинический вопрос по схеме SBAR](https://meducation-ru.github.io/open-library/guides/interdisciplinary/sbar/)
 
+## Смежное занятие Медюкейшн
+
+- **[Юрий Кастрикин](https://meducation-ru.github.io/open-library/teachers/yuriy-kastrikin/)** · [Бесплодный брак: междисциплинарное взаимодействие (фрагмент)](https://rutube.ru/video/a1d4e6cf71ef7d66f12440b7092787b8/)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/interdisciplinary/referral-follow-up.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/interdisciplinary/referral-follow-up.md)

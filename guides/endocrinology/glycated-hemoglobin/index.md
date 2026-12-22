@@ -42,6 +42,12 @@
 
 - [Как уточнить приём биотина при неожиданных результатах анализов щитовидной железы](https://meducation-ru.github.io/open-library/guides/endocrinology/thyroid-biotin/)
 
+## Смежное занятие Медюкейшн
+
+- **[Маргарита Самсонова](https://meducation-ru.github.io/open-library/teachers/margarita-samsonova/)** · [Подходы к оценке гликемического контроля во время беременности. Роль и место непрерывного мониторинга глюкозы](https://www.mymeducation.ru/diabetes)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/endocrinology/glycated-hemoglobin.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/endocrinology/glycated-hemoglobin.md)

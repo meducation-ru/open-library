@@ -20,6 +20,12 @@
 
 - [Что означает вариант неопределённой значимости (VUS) в анализе на наследственный рак?](https://meducation-ru.github.io/open-library/answers/genetics/cancer-variant-uncertain/)
 
+## Смежное занятие Медюкейшн
+
+- **[Иван Луев](https://meducation-ru.github.io/open-library/teachers/ivan-luev/)** · [Здоровье молочной железы](https://www.mymeducation.ru/mammologicheskij-intensiv)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/genetics/cancer-family-first.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/genetics/cancer-family-first.md)

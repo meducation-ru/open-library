@@ -24,6 +24,12 @@
 
 - [Когда «мушки» перед глазами требуют срочного осмотра?](https://meducation-ru.github.io/open-library/answers/ophthalmology/new-floaters-flashes/)
 
+## Смежное занятие Медюкейшн
+
+- **[Влада Хасанова](https://meducation-ru.github.io/open-library/teachers/vlada-khasanova/)** · [Кто виноват в проблемах с глазом или на что обратить внимание, когда в соседнем кабинете нет офтальмолога](https://www.mymeducation.ru/konferencia-evident2026)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/ophthalmology/contact-lens-red-eye.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/ophthalmology/contact-lens-red-eye.md)

@@ -42,6 +42,12 @@
 
 - [Как уточнить жалобу на сухость во рту на стоматологическом приёме](https://meducation-ru.github.io/open-library/guides/dentistry/dry-mouth/)
 
+## Смежное занятие Медюкейшн
+
+- **[Айман Маканова](https://meducation-ru.github.io/open-library/teachers/ayman-makanova/)** · [Первичная консультация и документооборот на детском приеме глазами главного врача](https://www.mymeducation.ru/dental-discussion-club)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/dentistry/dental-note.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/dentistry/dental-note.md)

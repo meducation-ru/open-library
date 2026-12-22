@@ -20,6 +20,12 @@
 
 - [Что записать в карте при подозрении на лекарственную аллергию?](https://meducation-ru.github.io/open-library/answers/interdisciplinary/document-drug-allergy/)
 
+## Смежное занятие Медюкейшн
+
+- **[Антонина Обласова](https://meducation-ru.github.io/open-library/teachers/antonina-oblasova/)** · [Кто главный: разграничение полномочий при решении вопроса о противопоказаниях к вакцинации](https://www.mymeducation.ru/konferencia-proprivivki)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/interdisciplinary/cold-vaccination.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/interdisciplinary/cold-vaccination.md)

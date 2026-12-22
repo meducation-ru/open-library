@@ -42,6 +42,12 @@
 
 - [Как сверить лекарства после выписки, если списки расходятся](https://meducation-ru.github.io/open-library/guides/internal-medicine/medication-reconciliation/)
 
+## Смежное занятие Медюкейшн
+
+- **[Анна Хасина](https://meducation-ru.github.io/open-library/teachers/anna-khasina/)** · [Сложные пациенты и пациенты с хроническими заболеваниями](https://www.mymeducation.ru/communication)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/internal-medicine/treatment-burden.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/internal-medicine/treatment-burden.md)

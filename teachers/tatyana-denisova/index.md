@@ -8,9 +8,15 @@
 
 - [Level up стройности: от причин набора веса к снижению и стойким привычкам](https://www.mymeducation.ru/level-up-stroynosti)
 
+- [СПЯ. Гинекологический детектив: узнать и обезвредить. Клинический случай](https://www.mymeducation.ru/spya)
+
 ## Памятки по теме занятий
 
 - [Как восстановить рацион за прошедший день на консультации диетолога](https://meducation-ru.github.io/open-library/guides/nutrition/diet-recall/)
+
+## Памятки по смежным темам
+
+- [Нужно ли наполнять мочевой пузырь перед УЗИ малого таза у женщин?](https://meducation-ru.github.io/open-library/answers/ultrasound/pelvic-scan-preparation/)
 
 Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
 

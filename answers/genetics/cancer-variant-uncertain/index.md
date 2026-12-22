@@ -20,6 +20,12 @@
 
 - [Кого в семье обследовать первым при подозрении на наследственный рак?](https://meducation-ru.github.io/open-library/answers/genetics/cancer-family-first/)
 
+## Смежное занятие Медюкейшн
+
+- **[Мария Фишер](https://meducation-ru.github.io/open-library/teachers/mariya-fisher/)** · [Есть VOUS, а будет ли ПГТ-М?](https://www.mymeducation.ru/pgt)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/genetics/cancer-variant-uncertain.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/genetics/cancer-variant-uncertain.md)

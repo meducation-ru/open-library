@@ -16,6 +16,10 @@
 
 - [Нужно ли сокращать количество кальция в пище после обнаружения камня в почке?](https://meducation-ru.github.io/open-library/answers/urology/stones-dietary-calcium/)
 
+## Памятки по смежным темам
+
+- [Как перенести результат анализа мочевого камня в выписку](https://meducation-ru.github.io/open-library/guides/urology/stone-analysis/)
+
 Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/teachers/tatyana-frolova.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/teachers/tatyana-frolova.md)

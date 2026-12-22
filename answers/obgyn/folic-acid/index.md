@@ -22,6 +22,12 @@
 
 - [Исключает ли отрицательная микроскопия мазка вульвовагинальный кандидоз?](https://meducation-ru.github.io/open-library/answers/obgyn/candida-negative-microscopy/)
 
+## Смежное занятие Медюкейшн
+
+- **[Эмилия Гаврилова](https://meducation-ru.github.io/open-library/teachers/emiliya-gavrilova/)** · [Генетика и биохимия spina bifida](https://rutube.ru/video/2c9dcf498a3a82b1418363db4b009a5e/)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/obgyn/folic-acid.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/obgyn/folic-acid.md)

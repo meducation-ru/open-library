@@ -24,6 +24,12 @@
 
 - [Можно ли отменить вызов скорой помощи, если речь и сила в руке уже восстановились?](https://meducation-ru.github.io/open-library/answers/neurology/transient-stroke-symptoms/)
 
+## Смежное занятие Медюкейшн
+
+- **[Светлана Заболотная](https://meducation-ru.github.io/open-library/teachers/svetlana-zabolotnaya/)** · [Боль у беременных. Головная боль и мигрень. Боль в спине](https://www.mymeducation.ru/pain-pregnant-women)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/neurology/thunderclap-headache.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/neurology/thunderclap-headache.md)

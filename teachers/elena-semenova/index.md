@@ -20,6 +20,10 @@
 
 - [Как разобрать дневник стула при жалобе на запор](https://meducation-ru.github.io/open-library/guides/gastroenterology/bowel-diary/)
 
+## Памятки по смежным темам
+
+- [Как уточнить характер стула у ребёнка, если родители говорят «ходит каждый день»](https://meducation-ru.github.io/open-library/guides/pediatrics/stool-history/)
+
 Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/teachers/elena-semenova.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/teachers/elena-semenova.md)

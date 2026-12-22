@@ -38,6 +38,12 @@ NICE предлагает в первую очередь рассмотреть 
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
 
+## Смежное занятие Медюкейшн
+
+- **[Надежда Ильина](https://meducation-ru.github.io/open-library/teachers/nadezhda-ilina/)** · [Депрессия и аутоагрессия при РПП: как не пропустить опасность](https://www.mymeducation.ru/kursy-dlya-vrachey/dietologiya/kurs-po-rabote-s-pishchevym-povedeniem)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/psychiatry/mild-depression.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/psychiatry/mild-depression.md)

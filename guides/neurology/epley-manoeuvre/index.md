@@ -38,6 +38,12 @@
 
 [Другие вопросы по специальностям](https://meducation-ru.github.io/open-library/pairs/)
 
+## Смежное занятие Медюкейшн
+
+- **[Ольга Чернобаева](https://meducation-ru.github.io/open-library/teachers/olga-chernobaeva/)** · [Мастер-класс с использованием видеофрензеля «Обследование глазодвигательных реакций у пациента»](https://www.mymeducation.ru/konferencia-evident2026)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/)
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/neurology/epley-manoeuvre.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/neurology/epley-manoeuvre.md)

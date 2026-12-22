@@ -12,6 +12,10 @@
 
 - [Нужно ли откладывать лечение корневых каналов до родов?](https://meducation-ru.github.io/open-library/answers/dentistry/pregnancy-urgent-dental-care/)
 
+## Памятки по смежным темам
+
+- [Нужен ли антибиотик взрослому с болью из-за пульпита?](https://meducation-ru.github.io/open-library/answers/dentistry/pulpitis-antibiotics/)
+
 Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/teachers/shazmim-khossain.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/teachers/shazmim-khossain.md)

@@ -42,6 +42,12 @@
 
 - [Как проверить результат анализа мочи на альбумин перед сравнением с предыдущим](https://meducation-ru.github.io/open-library/guides/nephrology/urine-albumin/)
 
+## Смежное занятие Медюкейшн
+
+- **[Екатерина Семёнова](https://meducation-ru.github.io/open-library/teachers/ekaterina-semyonova/)** · [Особенности расчёта скорости клубочковой фильтрации у детей. Вопросы преемственности между взрослым и детским нефрологом](https://www.mymeducation.ru/conf-nephrology)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/nephrology/egfr-trend.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/nephrology/egfr-trend.md)

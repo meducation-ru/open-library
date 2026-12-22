@@ -26,6 +26,12 @@ NICE не рекомендует делать контрольный снимо�
 
 - [Нужен ли перерыв в приёме ингибиторов протонной помпы перед тестом на Helicobacter pylori?](https://meducation-ru.github.io/open-library/answers/internal-medicine/ppi-helicobacter-test/)
 
+## Смежное занятие Медюкейшн
+
+- **[Яна Исаева](https://meducation-ru.github.io/open-library/teachers/isaeva/)** · [Кашель при беременности](https://www.mymeducation.ru/lungs-pregnancy)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/internal-medicine/pneumonia-follow-up-radiograph.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/internal-medicine/pneumonia-follow-up-radiograph.md)

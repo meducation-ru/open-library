@@ -20,6 +20,12 @@
 
 - [Что проверить перед усилением терапии, если астма плохо контролируется?](https://meducation-ru.github.io/open-library/answers/pulmonology/asthma-inhaler-check/)
 
+## Смежное занятие Медюкейшн
+
+- **[Яна Исаева](https://meducation-ru.github.io/open-library/teachers/isaeva/)** · [Функциональная диагностика в пульмонологии](https://www.mymeducation.ru/kursy-dlya-vrachey/pulmonologiya/spirometriya)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/pulmonology/copd-chest-xray.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/pulmonology/copd-chest-xray.md)

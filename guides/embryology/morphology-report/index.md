@@ -44,6 +44,12 @@
 
 - [Как обсудить мозаичный результат ПГТ-А и границы его интерпретации](https://meducation-ru.github.io/open-library/guides/embryology/pgt-report/)
 
+## Смежное занятие Медюкейшн
+
+- **[Наталия Надарян](https://meducation-ru.github.io/open-library/teachers/nataliya-nadaryan/)** · [Параметры оценки качества эмбрионов. Выбор эмбриона на перенос](https://www.mymeducation.ru/embriony)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/embryology/morphology-report.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/embryology/morphology-report.md)

@@ -44,6 +44,12 @@
 
 - [Как собрать историю попыток зачатия на первой консультации пары](https://meducation-ru.github.io/open-library/guides/reproductive-medicine/fertility-timeline/)
 
+## Смежное занятие Медюкейшн
+
+- **[Надежда Гордеева](https://meducation-ru.github.io/open-library/teachers/nadezhda-gordeeva/)** · [Банкинг ооцитов. Оптимальное время для заморозки ооцитов](https://www.mymeducation.ru/oocyte-banking)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/reproductive-medicine/ivf-outcomes.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/reproductive-medicine/ivf-outcomes.md)

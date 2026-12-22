@@ -42,6 +42,12 @@
 
 - [Как передать терапевту план наблюдения после противоопухолевого лечения](https://meducation-ru.github.io/open-library/guides/oncology/follow-up-summary/)
 
+## Смежное занятие Медюкейшн
+
+- **[Мария Анисимова](https://meducation-ru.github.io/open-library/teachers/mariya-anisimova/)** · [Гинеколог и онколог – где проходит граница ответственности?](https://www.mymeducation.ru/gynecology-and-oncology-2)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/oncology/pathology-report.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/oncology/pathology-report.md)

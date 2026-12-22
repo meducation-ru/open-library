@@ -10,6 +10,8 @@
 
 - [Алгоритм аудиологического ведения детей с экссудативным средним отитом до и после операции](https://www.mymeducation.ru/exudative-otitis-media)
 
+- [Мастер-класс с использованием видеофрензеля «Обследование глазодвигательных реакций у пациента»](https://www.mymeducation.ru/konferencia-evident2026)
+
 ## Памятки по теме занятий
 
 - [Как оценить влияние шума в ушах на сон и повседневные дела](https://meducation-ru.github.io/open-library/guides/ent/tinnitus-impact/)
@@ -17,6 +19,12 @@
 - [Нужен ли антибиотик при экссудативном среднем отите у ребёнка?](https://meducation-ru.github.io/open-library/answers/ent/effusion-antibiotics/)
 
 - [Когда после острого среднего отита у ребёнка нужно проверить, осталась ли жидкость за барабанной перепонкой?](https://meducation-ru.github.io/open-library/answers/ent/otitis-hearing-follow-up/)
+
+## Памятки по смежным темам
+
+- [Нужно ли сразу делать манёвр Эпли при головокружении во время поворота головы?](https://meducation-ru.github.io/open-library/answers/neurology/epley-manoeuvre/)
+
+- [Как различить позиционные приступы и острое непрерывное головокружение](https://meducation-ru.github.io/open-library/guides/neurology/epley-manoeuvre/)
 
 Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
 

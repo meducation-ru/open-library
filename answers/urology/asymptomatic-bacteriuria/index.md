@@ -20,6 +20,12 @@
 
 - [Нужно ли сокращать количество кальция в пище после обнаружения камня в почке?](https://meducation-ru.github.io/open-library/answers/urology/stones-dietary-calcium/)
 
+## Смежное занятие Медюкейшн
+
+- **[Яна Комиссарова](https://meducation-ru.github.io/open-library/teachers/yana-komissarova/)** · [Инфекции мочевыводящих путей при беременности](https://www.mymeducation.ru/conf-nephrology)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/urology/asymptomatic-bacteriuria.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/urology/asymptomatic-bacteriuria.md)

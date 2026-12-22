@@ -20,6 +20,12 @@
 
 - [Что предложить при сухости влагалища в менопаузе после лечения рака молочной железы?](https://meducation-ru.github.io/open-library/answers/sexology/menopause-dryness-after-breast-cancer/)
 
+## Смежное занятие Медюкейшн
+
+- **[Надежда Ильина](https://meducation-ru.github.io/open-library/teachers/nadezhda-ilina/)** · [Особенности консультирования пациенток с сексуальной дисфункцией: взгляд психиатра](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/seksualnoe-zdorovye)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/sexology/antidepressants-libido.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/sexology/antidepressants-libido.md)

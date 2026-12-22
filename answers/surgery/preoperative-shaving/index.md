@@ -20,6 +20,12 @@
 
 - [Нужно ли профилактически наносить мазь с антибиотиком на послеоперационный шов?](https://meducation-ru.github.io/open-library/answers/surgery/wound-topical-antibiotic/)
 
+## Смежное занятие Медюкейшн
+
+- **[Анна Смирнова](https://meducation-ru.github.io/open-library/teachers/anna-smirnova/)** · [Трансабдоминальная пункция: пошаговый разбор](https://www.mymeducation.ru/kursy-dlya-vrachey/reproduktologiya/punkcii-yaichnikov-dlya-vrt)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/surgery/preoperative-shaving.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/surgery/preoperative-shaving.md)

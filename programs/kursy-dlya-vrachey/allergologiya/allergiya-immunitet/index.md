@@ -16,6 +16,7 @@
 - [Нужны ли всем детям младше 12 лет с атопическим дерматитом анализы на пищевую аллергию?](https://meducation-ru.github.io/open-library/answers/allergy/eczema-food-allergy/)
 - [Нужны ли панели IgG к продуктам для диагностики пищевой аллергии или непереносимости?](https://meducation-ru.github.io/open-library/answers/allergy/food-igg/)
 - [Обучение для врачей по специальностям](https://meducation-ru.github.io/open-library/directions/)
+- [Означает ли аллергия на креветки «аллергию на йод» и противопоказание к КТ с контрастом?](https://meducation-ru.github.io/open-library/answers/allergy/seafood-contrast/)
 - [Означает ли положительный анализ на специфический IgE к продукту пищевую аллергию?](https://meducation-ru.github.io/open-library/answers/allergy/specific-ige-food/)
 - [Пациент с астмой пользуется только сальбутамолом. Что пересмотреть](https://meducation-ru.github.io/open-library/guides/pulmonology/salbutamol-alone/)
 - [Реакция на еду у ребёнка. Как восстановить состав блюда и ход событий](https://meducation-ru.github.io/open-library/guides/allergy/food-reaction-child/)

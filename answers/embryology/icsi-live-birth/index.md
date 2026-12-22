@@ -20,6 +20,12 @@
 
 - [Нужно ли делать вспомогательный хетчинг перед каждым переносом эмбриона?](https://meducation-ru.github.io/open-library/answers/embryology/assisted-hatching/)
 
+## Смежное занятие Медюкейшн
+
+- **[Сергей Ладыгин](https://meducation-ru.github.io/open-library/teachers/sergey-ladygin/)** · [Стандартизация протокола ЭКО](https://rutube.ru/video/7a1d37dd46342a61610bc9000ccffd4c/)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/embryology/icsi-live-birth.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/embryology/icsi-live-birth.md)

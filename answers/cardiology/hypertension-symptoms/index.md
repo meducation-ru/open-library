@@ -20,6 +20,12 @@
 
 - [Что делать, если при вставании кружится голова, но измерения сидя и стоя не выявили падения давления?](https://meducation-ru.github.io/open-library/answers/cardiology/dizziness-on-standing/)
 
+## Смежное занятие Медюкейшн
+
+- **[Анна Постникова](https://meducation-ru.github.io/open-library/teachers/anna-postnikova/)** · [Хроническая АГ и беременность: планирование, ведение и безопасность терапии](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/zhenskoe-serdcze)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/answers/cardiology/hypertension-symptoms.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/answers/cardiology/hypertension-symptoms.md)

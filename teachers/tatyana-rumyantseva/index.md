@@ -14,6 +14,10 @@
 
 - [Положительный тест на ВПЧ. Как ответить на вопросы пары](https://meducation-ru.github.io/open-library/guides/sexology/hpv-partner-testing/)
 
+## Памятки по смежным темам
+
+- [Можно ли заразиться раком при бытовом контакте с пациентом?](https://meducation-ru.github.io/open-library/answers/oncology/cancer-contagious/)
+
 Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/teachers/tatyana-rumyantseva.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/teachers/tatyana-rumyantseva.md)

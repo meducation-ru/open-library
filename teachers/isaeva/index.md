@@ -14,9 +14,21 @@
 
 - [Техника проведения спирометрии](https://www.mymeducation.ru/kursy-dlya-vrachey/pulmonologiya/spirometriya)
 
+- [Кашель при беременности](https://www.mymeducation.ru/lungs-pregnancy)
+
+- [Функциональная диагностика в пульмонологии](https://www.mymeducation.ru/kursy-dlya-vrachey/pulmonologiya/spirometriya)
+
 ## Памятки по теме занятий
 
 - [Можно ли учитывать результат спирометрии, если пациент закашлялся в первую секунду выдоха?](https://meducation-ru.github.io/open-library/answers/functional-diagnostics/spirometry-cough/)
+
+## Памятки по смежным темам
+
+- [Всем ли взрослым после выписки из стационара с пневмонией нужен контрольный рентген?](https://meducation-ru.github.io/open-library/answers/internal-medicine/pneumonia-follow-up-radiograph/)
+
+- [Нужен ли антибиотик при остром бронхите у взрослого?](https://meducation-ru.github.io/open-library/answers/pulmonology/bronchitis-antibiotic/)
+
+- [Можно ли поставить диагноз ХОБЛ по рентгенограмме грудной клетки?](https://meducation-ru.github.io/open-library/answers/pulmonology/copd-chest-xray/)
 
 Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
 

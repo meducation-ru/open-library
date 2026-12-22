@@ -28,6 +28,10 @@
 
 - [Как описать кожные высыпания для консультации дерматолога](https://meducation-ru.github.io/open-library/guides/dermatology/lesion-description/)
 
+## Памятки по смежным темам
+
+- [Какие фотографии кожи попросить для дистанционной консультации](https://meducation-ru.github.io/open-library/guides/dermatology/skin-photography/)
+
 Материалы подобраны редакцией. Статус проверки указан в каждой памятке.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/teachers/mariya-zhuravlyova.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/teachers/mariya-zhuravlyova.md)

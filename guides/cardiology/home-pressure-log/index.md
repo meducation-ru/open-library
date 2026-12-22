@@ -44,6 +44,12 @@
 
 - [Как сопоставить дневник сердцебиений с холтеровским мониторированием ЭКГ](https://meducation-ru.github.io/open-library/guides/cardiology/holter-symptom-log/)
 
+## Смежное занятие Медюкейшн
+
+- **[Анна Постникова](https://meducation-ru.github.io/open-library/teachers/anna-postnikova/)** · [Хроническая АГ и беременность: планирование, ведение и безопасность терапии](https://www.mymeducation.ru/kursy-dlya-vrachey/akusherstvo-i-ginekologiya/zhenskoe-serdcze)
+
+Памятку подготовила редакция. Участие в занятии не означает рецензирования текста.
+
 [Как подготовлен материал](https://meducation-ru.github.io/open-library/editorial/) · С участием ИИ, пока без независимой врачебной рецензии.
 
 [Редакция и рецензирование](https://meducation-ru.github.io/open-library/authors/) [История текста](https://github.com/meducation-ru/open-library/commits/main/guides/cardiology/home-pressure-log.md) [Оригинал на GitHub](https://github.com/meducation-ru/open-library/blob/main/guides/cardiology/home-pressure-log.md)
