@@ -17,6 +17,29 @@
   const channels=new Set('share qr feed calendar teacher mail partner vk lecture clinic search tilda daily card yandex google github other unknown'.split(' '));
   const valid=id=>typeof id==='string' && /^[a-f0-9]{32}$/.test(id);
   const visitor=()=>{const value=stored();return !privacy && valid(value)?value:null;};
+
+  // The games issue a fresh, random handoff on each click. Never expose it as
+  // a referrer, copy it to a course URL or persist it without library consent.
+  const handoffKey='meducation.play.handoff.v1';
+  let handoff=null;
+  const token=/^#medu-play=([a-f0-9]{24})$/.exec(location.hash);
+  if(token){
+    try{history.replaceState(history.state,'',location.pathname+location.search);}catch{}
+    if(!privacy && stored()!=='off')handoff={code:token[1],until:Date.now()+7200000};
+  }
+  function clearHandoff(){
+    handoff=null;
+    try{sessionStorage.removeItem(handoffKey);}catch{}
+  }
+  try{
+    const from=document.referrer&&new URL(document.referrer);
+    const internal=from && from.origin===location.origin && from.pathname.startsWith('/open-library/');
+    if(!token && visitor() && internal){
+      const prev=JSON.parse(sessionStorage.getItem(handoffKey));
+      if(prev && /^[a-f0-9]{24}$/.test(prev.code) && prev.until>Date.now())handoff=prev;
+    }
+    sessionStorage.removeItem(handoffKey);
+  }catch{}
   const session=document.getElementById('session');
   const single=document.getElementById('single');
   if(session && location.hash==='#daily' && navigator.onLine!==false)return;
@@ -39,6 +62,10 @@
     if(disabled || !id || navigator.onLine===false || document.prerendering)return;
     const data={id,eid:random(16),name,via,topic,page};
     if(ticket)data.ticket=ticket;
+    if(handoff && Date.now()<handoff.until && (name==='open'||name==='course_click')){
+      data.bridge=handoff.code;
+      try{sessionStorage.setItem(handoffKey,JSON.stringify(handoff));}catch{}
+    }
     void post(data);
   };
   const open=()=>{
@@ -73,7 +100,7 @@
     else if(saved==='off')note.textContent='Сбор статистики отключён.';
   }
   sync(false);
-  window.addEventListener('storage',e=>{if(e.key===key||e.key===null)sync(false);});
+  window.addEventListener('storage',e=>{if(e.key===key||e.key===null){if(!visitor())clearHandoff();sync(false);}});
   manage.onclick=()=>{
     sync(true);choice.scrollIntoView({block:'center'});choice.focus({preventScroll:true});
   };
@@ -87,7 +114,7 @@
   };
   decline.onclick=async()=>{
     const id=stored()?.replace(/^remove:/,'');
-    disabled=true;
+    disabled=true;clearHandoff();
     try{localStorage.setItem(key,valid(id)?'remove:'+id:'off');}catch{}
     opened=null;
     if(valid(id)){
